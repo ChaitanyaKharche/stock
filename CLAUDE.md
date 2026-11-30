@@ -189,6 +189,30 @@ So:
     dated amendment; not done.**
   - Daily summary files are missing for 11-06, 11-09 and 11-19 in both arms (trades are all
     in `trades.jsonl`). `backfill_daily --apply` on the laptop rebuilds them, flagged.
+- **2026-11-30 was lost to the pre-open check, and the half day before it is a bad record.**
+  Friday 2026-11-27 closed at 13:00, the first half day in the lab's life.
+  - **11-30 ABORTED at 09:07 ET, both arms.** `preflight` wanted 300 one-minute bars from
+    each of the three prior sessions; a half day has 211 and that is all of them. Fixed the
+    same day (`preflight.min_bars`: 300 for a full day, 160 for a scheduled 13:00 close;
+    `preflight_warmup_test.py` fails on the old code for 11-30, 12-01 and 12-02). Not a
+    behaviour change: no setup, arm, fee or cap moved, hashes unchanged. Without the pull on
+    the laptop, 12-01 and 12-02 abort too.
+  - **11-27 shares reads −$7,160 and about −$3,885 of that is not a trading result.** The
+    shares arm finds a half day by noticing no bar for 12 minutes, so it flattened 26
+    positions at **13:13:12 on after-hours quotes** (XLY 5.4% below the 13:00 close, XLI
+    4.5% above it, XLP 4.0% below) and took **8 entries at 13:00:06**, six seconds after the
+    bell, one with a 4.5% spread. Re-priced at the public 13:00 close with those 8 entries
+    removed, the day is about **−$3,275**. Rows not edited; flag `exit_ts` or `entry_ts` at
+    or after 13:00 on that date at analysis.
+  - 11-27 options: ATM −$751 (all three strikes −$2,287). Six Crabel puts were marked out at
+    13:00:06 at a bid of 0 to 1 cent. They were out of the money at the bell, so that is
+    what expiry paid. Correct.
+  - **The morning after a half day, both arms take prior-day levels from two sessions
+    back.** `session.build_warmup` and `levels_live` drop any session under 300 bars. Same
+    in every replay, so live and replay agree. Preflight now prints a WARN naming the day.
+  - **Next half day: Thursday 2026-12-24**, and 12-28 is the morning after. Making the arms
+    read the calendar (no entries after 12:55, flatten at 12:55) **is a behaviour change to
+    the frozen test and needs a dated amendment; not done, owner's call.**
 - **Per-setup baseline, descriptive, not audited** (`research/setup_baseline_results.md`,
   2026-11-20): over the 2018–2022 shares replay no setup with real volume is positive; on
   options 2020–2022 only IntradayMomentumBoundary is (+$8.6 a session, all from 2022);

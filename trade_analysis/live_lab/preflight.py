@@ -27,6 +27,7 @@ import sys
 from . import options as opt
 from .clock import is_rth, now_et, offset_hours
 from .feed import FeedOutage, ThetaLiveFeed
+from .nyse_calendar import early_close as _early_close
 
 # The exchange calendar, for the warmup lookback. A weekday test is not a session test.
 try:
@@ -38,6 +39,11 @@ except Exception:                                        # pragma: no cover
 RTH_OPEN, RTH_CLOSE = dt.time(9, 30), dt.time(16, 0)
 DELAYED_THRESHOLD_SEC = 120.0     # anything staler than this during RTH is not real-time
 FUTURE_QUOTE_SEC = 5.0            # and anything this far AHEAD of us is clock skew
+
+# One-minute bars a completed prior session must have. A full day is 390; a scheduled
+# 13:00 close is 210, and its floor is the same 77% of that.
+FULL_DAY_MIN_BARS = 300
+EARLY_CLOSE_MIN_BARS = 160
 
 OK, WARN, FAIL = "  [OK]  ", "  [WARN]", "  [FAIL]"
 # Stable token for callers to key on. autostart used to grep the PROSE
@@ -245,6 +251,73 @@ def check_options(feed, symbol, day, now) -> list[str]:
     return out
 
 
+def prior_sessions(day: dt.date, n: int = 3) -> list[dt.date]:
+    """The `n` sessions before `day`, newest first. SESSIONS, not weekdays.
+
+    This was `if d.weekday() < 5`, which silently includes market holidays. On
+    2026-09-08 -- the first session after Labor Day -- it picked 09-07 (a Monday, and
+    a full closure), read 0 bars for it, and failed EVERY symbol with 'thin prior
+    sessions [0, 390, 390]'. Preflight then aborted the entire session. That is not a
+    once-off: it would take out the first trading day after every holiday, roughly ten
+    sessions a year, in a forward test whose whole value is an unbroken record.
+
+    trading_days.py already knows the calendar and every downloader uses it. There was
+    never a reason for this loop to guess.
+    """
+    prior, d = [], day - dt.timedelta(days=1)
+    guard = 0
+    while len(prior) < n and guard < 40:
+        if _is_session(d):
+            prior.append(d)
+        d -= dt.timedelta(days=1)
+        guard += 1
+    return prior
+
+
+def min_bars(d: dt.date) -> int:
+    """How many one-minute bars session `d` must have to count as complete.
+
+    The Labor Day fix above taught this check which days are sessions and left it
+    believing every session is 390 minutes long. On 2026-11-30 -- the first session after
+    the 13:00 close of 2026-11-27 -- it read 211 bars for that Friday, which is ALL of
+    them, and failed every symbol with 'thin prior sessions [211, 390, 390]'. Autostart
+    aborted both arms at 09:07 ET and the session was lost. Unfixed it would have lost
+    12-01 and 12-02 as well, because 11-27 stays among the three prior sessions until
+    12-03. Same shape as Labor Day: a gate that cannot pass is broken, not strict.
+
+    A short history for a FULL day still fails. That is the case the check exists for:
+    the arms' warmup drops any session under 300 bars, so a half-served day would move
+    the prior-day levels back a session without a word.
+    """
+    return EARLY_CLOSE_MIN_BARS if _early_close(d) else FULL_DAY_MIN_BARS
+
+
+def check_warmup(feed, symbol: str, prior: list[dt.date]) -> list[str]:
+    try:
+        counts = [len(feed.minute_bars(symbol, p)) for p in prior]
+    except FeedOutage as exc:
+        return [f"{FAIL} {symbol}: historical bars unavailable ({exc})"]
+    need = [min_bars(p) for p in prior]
+    if any(c < n for c, n in zip(counts, need)):
+        return [f"{FAIL} {symbol}: thin prior sessions {counts}, need {need} "
+                f"-- indicator seeding will be short"]
+    return [f"{OK} {symbol}: prior sessions {counts} bars"]
+
+
+def early_close_note(prior: list[dt.date]) -> list[str]:
+    """Say out loud what the arms do the morning after a 13:00 close.
+
+    `session.build_warmup` keeps only sessions with 300 or more bars, so it skips a half
+    day and takes the prior-day open, high, low and close from the session before it.
+    That is the frozen behaviour of both arms and of every replay; this line only makes
+    it visible in the log. Advisory, never a failure.
+    """
+    if len(prior) < 2 or not _early_close(prior[0]):
+        return []
+    return [f"{WARN} {prior[0]} closed at 13:00: the arms' warmup skips sessions under "
+            f"{FULL_DAY_MIN_BARS} bars, so today's prior-day levels come from {prior[1]}"]
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Preflight checks for the live lab.")
     ap.add_argument("--symbols", nargs="+", default=["QQQ", "SPY"])
@@ -289,36 +362,13 @@ def main(argv=None) -> int:
             fails += line.startswith(FAIL)
 
     print("\n-- warmup bars --")
-    # The three prior SESSIONS, not the three prior weekdays.
-    #
-    # This was `if d.weekday() < 5`, which silently includes market holidays. On
-    # 2026-09-08 -- the first session after Labor Day -- it picked 09-07 (a Monday, and
-    # a full closure), read 0 bars for it, and failed EVERY symbol with 'thin prior
-    # sessions [0, 390, 390]'. Preflight then aborted the entire session. That is not a
-    # once-off: it would take out the first trading day after every holiday, roughly ten
-    # sessions a year, in a forward test whose whole value is an unbroken record.
-    #
-    # trading_days.py already knows the calendar and every downloader uses it. There was
-    # never a reason for this loop to guess.
-    prior, d = [], day - dt.timedelta(days=1)
-    guard = 0
-    while len(prior) < 3 and guard < 40:
-        if _is_session(d):
-            prior.append(d)
-        d -= dt.timedelta(days=1)
-        guard += 1
+    prior = prior_sessions(day)
     for sym in args.symbols:
-        try:
-            counts = [len(feed.minute_bars(sym, p)) for p in prior]
-        except FeedOutage as exc:
-            print(f"{FAIL} {sym}: historical bars unavailable ({exc})")
-            fails += 1
-            continue
-        if min(counts) < 300:
-            print(f"{FAIL} {sym}: thin prior sessions {counts} -- indicator seeding will be short")
-            fails += 1
-        else:
-            print(f"{OK} {sym}: prior sessions {counts} bars")
+        for line in check_warmup(feed, sym, prior):
+            print(line)
+            fails += line.startswith(FAIL)
+    for line in early_close_note(prior):
+        print(line)                 # advisory only; never counted as a failure
 
     print("\n" + "=" * 78)
     if fails:
