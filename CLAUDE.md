@@ -221,6 +221,15 @@ So:
     two-sessions-back levels above, and the replay, which still skips half days. The shares
     arm can still take a one-minute trade on the 12:55 to 12:58 bars, as it does at 15:55
     on a full day (10 of 9,253 live trades, net −$14).
+  - **11-30 replayed 2026-11-30 into `live_lab_backfill/lost_2026-11-30/` (BACKFILL, never
+    counted; the ledger stays ABORTED).** Options ATM −$1,532.86 on 23 trades, 4 winners,
+    all 10 setups that traded lost, all 8 puts lost (−$1,047); all three strikes −$4,611.
+    Shares +$2,279.66 on 168 trades: GOOGL (+5.3% open to close) is +$2,301 on 9 longs, the
+    other 14 symbols net −$21. Fills 336/336 and 138/138 inside public minute bars.
+    **The stale reference, measured:** warm-up took 2026-11-25 as the prior day, so the lab
+    read QQQ as gapping +3.44% (real +0.74%) and SPY +2.10% (real +0.48%). All 13 Gap_Fade
+    decisions targeted Wednesday's close and could not reach it (options ATM −$365, shares
+    −$139); 5 of the 11 share symbols had a real gap under the setup's 0.5% minimum.
 - **Per-setup baseline, descriptive, not audited** (`research/setup_baseline_results.md`,
   2026-11-20): over the 2018–2022 shares replay no setup with real volume is positive; on
   options 2020–2022 only IntradayMomentumBoundary is (+$8.6 a session, all from 2022);
