@@ -14307,3 +14307,6 @@
 {"seq":724845,"ts":"2026-11-27T13:01:05.181115","kind":"stale_quote","detail":"XLP age=61.5s"}
 {"seq":724846,"ts":"2026-11-27T13:01:05.183107","kind":"stale_quote","detail":"XLE age=34.4s"}
 {"seq":724847,"ts":"2026-11-27T13:01:05.190105","kind":"stale_quote","detail":"XLF age=62.9s"}
+{"seq":728678,"ts":"2026-12-01T11:35:06.463805","kind":"degraded_bar","detail":"1m gap before 11:34","symbol":"DIA"}
+{"seq":729056,"ts":"2026-12-01T11:43:05.699632","kind":"degraded_bar","detail":"1m gap before 11:42","symbol":"DIA"}
+{"seq":730223,"ts":"2026-12-01T12:07:03.794507","kind":"degraded_bar","detail":"1m gap before 12:06","symbol":"DIA"}

@@ -1,0 +1,911 @@
+{
+ "session": "2026-11-30",
+ "fetched_at_et": "2026-11-30T07:30:18",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-11-27T16:00:00",
+ "window_to": "2026-11-30T07:30:18.152871",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "3 Australian Dividend Stocks With Yield Up To 3%",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-dividend-stocks-yield-001324151.html",
+   "publishDate": "2026-11-30T00:13:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Central banks around the world are talking about further interest rate hikes as they try to keep inflation in check, which puts every income stream under a brighter spotlight. Reliable Australian dividend stocks can appear more attractive when cash rates and bond yields move. This article walks through three large, long established dividend growers from our screener that combine size, consistency and payout discipline for investors who want income without chasing headlines. The three dividend...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Our Pick Of The Best Canadian Founder Led Stocks In November 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/pick-best-canadian-founder-led-001308913.html",
+   "publishDate": "2026-11-30T00:13:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Global central banks are pushing interest rates higher again as renewed energy costs keep inflation under pressure. In this kind of stop start cycle, many investors look for leadership they can actually see and understand. Founder led Canadian companies often come with executives whose own wealth is tied to long term outcomes. This article highlights three such stocks that show how that alignment can shape decision making. The three stocks highlighted here offer a compelling starting point if...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "After a big rebound, tech stocks face ‘another moment of truth’ as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
+   "link": "https://finance.yahoo.com/technology/articles/big-rebound-tech-stocks-face-001044830.html",
+   "publishDate": "2026-11-30T00:10:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Huang is due for a serious grilling on Capitol Hill where he will testify behind closed doors on Tuesday and in open session on Thursday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
+   "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+   "publishDate": "2026-11-30T00:02:36+00:00",
+   "source": "www.france24.com",
+   "summary": "After eight years at the helm of minority governments, Spain's great political survivor finally conceded defeat in a general election on Sunday after failing to hold off a challenge from the right and far right. Pedro Sanchez's defeat strips the European left of one of its last leaders; an outspoken critics of US President Donald Trump and a rare advocate of the benefits of immigration to Europe's economies.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "PetroChina plans to build two ethylene plants for a total $6.3 billion",
+   "link": "https://www.reuters.com/business/energy/petrochina-plans-build-two-ethylene-plants-total-63-billion-2026-11-30/",
+   "publishDate": "2026-11-30T00:01:20.226000+00:00",
+   "source": "www.reuters.com",
+   "summary": "PetroChina , Asia's biggest gas producer, plans to build two multibillion-dollar ethylene plants by 2030, ​two company officials said, doubling down on turning natural gas liquids into the plastics building block in a crowded ‌market.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "OPEC+ fails to agree on how to handle an oil market that doesn't exist",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/opec-fails-agree-how-handle-an-oil-market-that-doesnt-exist-2026-11-29/",
+   "publishDate": "2026-11-29T23:27:21.719000+00:00",
+   "source": "www.reuters.com",
+   "summary": "OPEC+ appears to have spent the weekend arguing about an oil market that doesn't yet exist, and one they have very little power to bring about.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+   "publishDate": "2026-11-29T23:19:35+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Nov. 30",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+   "publishDate": "2026-11-29T23:08:36+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Oil headed for its first monthly decline since June as supply from the Middle East recovers to near pre-Iran war levels, raising the possibility of a glut later this year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
+   "link": "https://finance.yahoo.com/energy/articles/airlines-sell-own-jets-survive-230000549.html",
+   "publishDate": "2026-11-29T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Airlines are facing severe financial pressure from elevated jet fuel prices, which remain more than 50% above pre-war levels despite the recent decline in crude oil prices.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated",
+   "link": "https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/",
+   "publishDate": "2026-11-29T22:39:42.579000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Pedro Sanchez's loss in Spain's election removes from power the last centre-left leader of a major euro zone economy and a champion of progressive policies in the EU who clashed with Donald Trump and became one of Europe's most vocal ​critics of Israel's war in Gaza.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australia's Challenger gets revised takeover offer from Japan's Daiichi Life unit",
+   "link": "https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-6591301",
+   "publishDate": "2026-11-29T22:26:57+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Nov 30 : Australia's Challenger on Monday received a revised takeover offer tabled by a unit of Japan's Daiichi Life for the remaining 79.5 per cent stake the Japanese insurer does not already own, valuing the firm at A$8.31 billion ($5.52 billion).The investment manager earlier this month rejected Daiichi Li",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australia's Challenger gets revised takeover offer from Japan's Daiichi Life unit, shares rise",
+   "link": "https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-shares-rise-6591301",
+   "publishDate": "2026-11-29T22:26:57+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Nov 30 : Australia's Challenger on Monday received a revised takeover offer from a unit of Japan's Daiichi Life, valuing the firm at A$8.31 billion ($5.52 billion).The investment manager earlier this month rejected Daiichi Life's A$8.17 billion offer for the remaining 79.5 per cent stake, saying it did not \"",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Australian Value Stocks Trading Up To 45% Below Fair Value",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-value-stocks-trading-220719850.html",
+   "publishDate": "2026-11-29T22:07:19+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "With the US Federal Reserve widely expected to lift rates again in December and inflation pressures spreading, expensive growth stories have less room for error. Australian cash rich companies that already generate solid cash flows yet trade below independent fair value estimates can appear more resilient when money costs more. This article highlights three such undervalued Australian stocks and explains why their cash generation might appeal to patient value hunters. The three stocks...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+   "link": "https://www.reuters.com/business/boj-likely-raise-rates-december-may-reach-225-next-year-maeda-says-2026-11-29/",
+   "publishDate": "2026-11-29T22:04:15.813000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The Bank of Japan is ​likely to raise interest rates in December barring a severe stock market pullback and could push ‌borrowing costs as high as 2.25% next year, the central bank's former executive Eiji Maeda told Reuters.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+   "link": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256",
+   "publishDate": "2026-11-29T22:04:03+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Nov 30 : The Bank of Japan is likely to raise interest rates in December barring a severe stock market pullback and could push borrowing costs as high as 2.25 per cent next year, the central bank's former executive Eiji Maeda told Reuters.Maeda's comments underscore growing expectations that the BOJ wi",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+   "link": "https://finance.yahoo.com/economy/policy/articles/boj-likely-raise-rates-december-220403146.html",
+   "publishDate": "2026-11-29T22:04:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Leika Kihara and Yoshifumi Takemoto TOKYO, Nov 30 (Reuters) - The Bank of Japan is likely to raise interest rates in December barring a severe stock market pullback and could push borrowing costs",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+   "publishDate": "2026-11-29T22:03:00+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Stocks in Asia were poised to climb, tracking Friday’s moves on Wall Street as a rebound in the artificial-intelligence trade gathered pace, reducing demand for Treasuries.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+   "link": "https://finance.yahoo.com/energy/articles/qatar-lng-recovery-falls-short-220000958.html",
+   "publishDate": "2026-11-29T22:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Persian Gulf LNG exports remain severely disrupted, with Qatar's shipments still roughly 50% below pre-war levels, keeping gas prices elevated across Europe and Asia.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Black Friday 2026 sales up despite slower foot traffic",
+   "link": "https://finance.yahoo.com/economy/articles/black-friday-2026-sales-despite-212330322.html",
+   "publishDate": "2026-11-29T21:23:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Black Friday sales grew year over year led by spending on tech, a new report shows.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guidance for December 2026 Quarter",
+   "link": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html",
+   "publishDate": "2026-11-29T21:15:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "CHANDLER, Ariz., Nov. 29, 2026 (GLOBE NEWSWIRE) -- (NASDAQ: MCHP) - Microchip Technology Incorporated, a leading provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Business Unit (DCS) into a standalone business. This action is designed to provide DCS with the autonomy and flexibility it needs to more fully accelerate its growth and more effectively compete in the fast-growing data center markets that it serves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Indian Growth Stocks With Revenue Growth Up To 29%",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-revenue-210939701.html",
+   "publishDate": "2026-11-29T21:09:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Global trade rules are being rewritten as new US tariffs reach major partners including India. That kind of shock can reward investors who focus on Indian businesses with their own growth engines and owners who have real skin in the game. This article looks at three fast growing Indian stocks where insiders hold meaningful stakes, and explains why that combination of expansion and alignment may be especially relevant in the current environment. The three stocks highlighted here offer a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Economist warns Americans will never afford homes without this policy change — as mortgage costs hit 30% of income",
+   "link": "https://finance.yahoo.com/real-estate/articles/economist-warns-americans-never-afford-210500059.html",
+   "publishDate": "2026-11-29T21:05:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Kathryn Anne Edwards says building more homes won't be enough. Unless the lowest earners start making more, half of Americans will stay priced out.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dear Dollar General Stock Fans, Mark Your Calendars for December 3",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dear-dollar-general-stock-fans-203931564.html",
+   "publishDate": "2026-11-29T20:39:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Dollar General is gearing up for its Q3 earnings report as investors look for another solid quarter.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Is AI Debt Flashing Red? Here’s Two Ways To Check",
+   "link": "https://www.benzinga.com/news/26/11/63690427/is-ai-debt-flashing-red-heres-two-ways-to-check",
+   "publishDate": "2026-11-29T20:35:20.040000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Oracle’s rising default-swap spreads put AI debt in the spotlight: Here’s how to use bond yields and cash flow to tell a crowded trade from weakening credit.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Huang 2.0, AI Stocks Yo-Yo, Oh My",
+   "link": "https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f",
+   "publishDate": "2026-11-29T20:27:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The Nvidia selloff could be an early warning of financial trouble ahead.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Jensen Huang Bails Out Zohran Mamdani",
+   "link": "https://www.wsj.com/opinion/jensen-huang-bails-out-zohran-mamdani-6ea0aa7d",
+   "publishDate": "2026-11-29T20:23:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The securities industry accounts for roughly a quarter of New York City income tax revenue.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Australian Insider Owned Growth Stocks To Own In November 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-insider-owned-growth-200649116.html",
+   "publishDate": "2026-11-29T20:06:49+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rising energy prices and renewed inflation worries are pushing global central banks back toward interest rate hikes. That kind of backdrop can punish weak balance sheets, yet it often shines a light on Australian companies where founders and executives still own a lot of stock and are focused on profitable expansion. This article walks through three fast growing, high insider ownership stocks from our screener that fit that profile. The three stocks highlighted here offer a compelling...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Xcel Energy (XEL) Stock Could Be 14% Stretched Despite $70b Spending Plans",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/xcel-energy-xel-stock-could-200519125.html",
+   "publishDate": "2026-11-29T20:05:19+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Xcel Energy has delivered a 46.8% share price return over the past five years, which naturally raises a question for income oriented investors who are focused on what they are paying for its future dividend stream. With the stock recently closing at US$81.47, the issue is whether that price lines up with the cash distributions the utility is expected to send back to shareholders over time. A 46.8% gain over five years puts real capital at work for holders, so the core issue is how that track...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+   "link": "https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175",
+   "publishDate": "2026-11-29T19:59:46+00:00",
+   "source": "abcnews.com",
+   "summary": "Seven major oil-exporting countries have expressed concerns about ongoing interruptions to global energy flows but not specified their production plans for 2027",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+   "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+   "publishDate": "2026-11-29T19:55:37+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+   "link": "https://finance.yahoo.com/energy/articles/major-opec-members-end-meeting-195203573.html",
+   "publishDate": "2026-11-29T19:52:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Seven major oil-exporting countries warned Sunday of ongoing interruptions to worldwide energy flows but didn't immediately specify their production plans for 2027.Members of the OPEC+ subgroup — Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman — said they were concerned by “attacks on energy infrastructure” and other actions affecting the world's oil supply, including “disruption of international maritime routes.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+   "link": "https://apnews.com/article/opec-oil-production-iran-russia-2027-e5c80bd54ebd8c28e051ccdc209a0baa",
+   "publishDate": "2026-11-29T19:52:03+00:00",
+   "source": "apnews.com",
+   "summary": "Seven major oil-exporting countries have expressed concerns about ongoing interruptions to global energy flows but not specified their production plans for 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
+   "link": "https://finance.yahoo.com/technology/ai/articles/25-old-ai-investor-lost-194137862.html",
+   "publishDate": "2026-11-29T19:41:37+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Leopold Aschenbrenner, whose hedge fund lost an estimated $30 billion in July, says AI could bring the kind of upheaval Edmund Burke warned about.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+   "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate",
+   "publishDate": "2026-11-29T19:30:23+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Top Nuclear Stocks To Watch With Up To 68% Revenue Growth",
+   "link": "https://finance.yahoo.com/energy/articles/3-top-nuclear-stocks-watch-190654168.html",
+   "publishDate": "2026-11-29T19:06:54+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Energy prices are back in the spotlight after the International Energy Agency warned that a harsh European winter could push power costs even higher, at the same time as the Iran war weighs on oil and gas supplies. That puts steady, low carbon electricity in a brighter light for investors who care about resilience as much as returns. This article walks through three nuclear focused stocks from our screener that may be worth a closer look. The three stocks highlighted here offer a compelling...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Which strategies performed best and worst in Q3 2026?",
+   "link": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+   "publishDate": "2026-11-29T18:41:41+00:00",
+   "source": "www.investing.com",
+   "summary": "Hedge funds expanded their technology allocations in the third quarter, yet remain deeply underweight the sector relative to the S&P 500 as top managers split sharply over artificial intelligence and megacap tech names, according to an analysis of Q3 13F filings by Pictet Trading & Sales.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+   "link": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882",
+   "publishDate": "2026-11-29T18:32:19+00:00",
+   "source": "abcnews.com",
+   "summary": "Leaders on the Caribbean island of Nevis are mulling a $1 billion deal that would award a private developer nearly 12% of the country’s territory",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Solar Mandates Are the Real Energy Burden",
+   "link": "https://www.wsj.com/opinion/solar-mandates-are-the-real-energy-burden-e028541e",
+   "publishDate": "2026-11-29T18:16:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "State legislators should stop asking ratepayers to pay a premium for the privilege of buying solar from local panels.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Lundin Gold And 2 Other Canadian Quality Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/lundin-gold-2-other-canadian-180727237.html",
+   "publishDate": "2026-11-29T18:07:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Fresh US tariffs are shaking up global trade again, which keeps costs and uncertainty elevated for many businesses that rely on complex supply chains. Canadian companies with strong balance sheets, resilient profitability and disciplined capital allocation can be better placed to handle these shocks. This article looks at three Canadian stocks from a high quality fundamentals screen and explains why their financial strength may appeal to long term investors. The three stocks below are just a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
+   "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html",
+   "publishDate": "2026-11-29T18:07:22+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tariffs are back on the front page, and this new round of U.S. import taxes is colliding directly with the AI and data center buildout that has gripped markets. Some companies now face rising hardware costs, while others benefit from exemptions that keep key AI chips flowing. This article explains how that divide could affect your portfolio and profiles 3 U.S.-listed AI and data center infrastructure stocks exposed to this policy shock. The three stocks highlighted next are just a small...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week",
+   "link": "https://finance.yahoo.com/economy/policy/articles/rate-hike-bets-nvidia-testimony-180002642.html",
+   "publishDate": "2026-11-29T18:00:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rate hike bets and Nvidia's trip to Capitol Hill set the stage for a busy week. Persistent inflation and resilient labor data have traders pricing a possible Fed hike in December.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+   "link": "https://apnews.com/article/nevis-destiny-development-brantley-olivier-cbi-626eecbe2fae34762127b19aebdbd436",
+   "publishDate": "2026-11-29T17:58:51+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+   "link": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html",
+   "publishDate": "2026-11-29T17:58:46+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "After a whirlwind week, a five-day stretch headlined by Friday's jobs report should prove a bit calmer for investors.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "United Fidelity Bank's $5.9B collapse costs the FDIC $1.83B — the 7th US bank failure of 2026",
+   "link": "https://finance.yahoo.com/economy/policy/articles/united-fidelity-banks-5-9b-173000820.html",
+   "publishDate": "2026-11-29T17:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "United Fidelity Bank is no longer with us, as First Citizens wins a bid to take over the failed bank’s assets and deposit accounts.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump’s crypto collapses as billionaire former backer turns on project",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/trump-crypto-collapses-billionaire-former-173000836.html",
+   "publishDate": "2026-11-29T17:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A former backer of Donald Trump’s crypto venture has accused insiders of unfairly “cashing out” after its flagship token crashed.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Great Dividend Stocks To Own In November 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-170806996.html",
+   "publishDate": "2026-11-29T17:08:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Global central banks are talking about rate hikes again as energy costs pressure inflation, and that puts dependable income front and center for many investors. Reliable dividend payers can feel like a paycheck that shows up even when markets wobble. This article looks at three large, mature businesses with long records of raising their dividends and compares their yields, dividend growth and payout ratios to help you assess which might fit your portfolio. The three dividend aristocrats...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+   "link": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0",
+   "publishDate": "2026-11-29T17:07:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-shatter-monthly-outflow-170102171.html",
+   "publishDate": "2026-11-29T17:01:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "British households are hoarding emergency supplies and more than $900 million in cash as doomsday prepping goes mainstream",
+   "link": "https://finance.yahoo.com/economy/articles/british-households-hoarding-emergency-supplies-165536569.html",
+   "publishDate": "2026-11-29T16:55:36+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "“Supermarkets have told us that sales of long-life food items such as tinned food and UHT milk were boosted by the government’s Be Ready campaign.”",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
+   "publishDate": "2026-11-29T16:39:26+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 million, the former Merrill Lynch and Allen & Company veteran has grown his reported U.S. equity portfolio to roughly $3.88 billion […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "OPEC+ set to keep Q1 2027 oil output targets unchanged - Reuters",
+   "link": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+   "publishDate": "2026-11-29T16:06:46+00:00",
+   "source": "www.investing.com",
+   "summary": "OPEC+ is set to hold oil output targets steady for the first quarter of 2027 at its Sunday meeting, Reuters reported, citing people familiar with the discussions, as the U.S.-Iran war disrupts Gulf exports and internal rifts over production capacity persist.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Kioxia Holdings And 2 Japanese Growth Stocks To Watch",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kioxia-holdings-2-japanese-growth-160630607.html",
+   "publishDate": "2026-11-29T16:06:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Fresh US tariffs on Japanese exports are forcing investors to rethink where future growth might come from. Trade friction can put pressure on mature giants, which turns attention toward financially solid Japanese companies that analysts expect to lift earnings over the next few years. This article highlights three such high growth candidates from our “healthy balance sheet, strong earnings potential” list so you can judge whether they fit your portfolio. The three stocks highlighted here...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Canadian FM: We’re entering this new world in a position of strength",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength",
+   "publishDate": "2026-11-29T16:04:53+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "4 big things we're watching in the stock market in the week ahead",
+   "link": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "publishDate": "2026-11-29T15:49:19+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "link": "https://finance.yahoo.com/technology/ai/articles/rocket-indian-rival-lovable-replit-153600501.html",
+   "publishDate": "2026-11-29T15:36:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Lowe’s makes a competitive move to improve customer loyalty",
+   "link": "https://finance.yahoo.com/real-estate/articles/lowe-makes-competitive-move-improve-151700181.html",
+   "publishDate": "2026-11-29T15:17:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Lowe’s navigates a challenging retail environment as it makes a significant decision that could reshape its relationship with customers.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Japanese Undervalued Stocks To Own In November 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-undervalued-stocks-own-150928590.html",
+   "publishDate": "2026-11-29T15:09:28+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Fresh US tariffs on Japanese goods are pushing global money to rethink supply chains. When trade rules change, smaller Japanese companies that quietly run tight operations can move from the sidelines into the spotlight. That is where high quality but overlooked Japanese stocks come in. This article walks through three of the candidates from our hidden gems list so you can see what bigger investors may be missing. The three stocks in this piece are just a starting sample, and the full screen...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Penny Stocks With Up To 96% Discount To Estimated Fair Value",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-penny-stocks-96-discount-150903253.html",
+   "publishDate": "2026-11-29T15:09:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tariffs are rewriting the rules of global trade, and higher costs on imported goods are pushing investors to look harder for value at home. That is where a tight group of low priced companies with healthier balance sheets, limited dilution and strong insider skin in the game becomes interesting. This article highlights three such US penny stocks that have already gained over the past year and come screened with quality as the first filter. The three stocks highlighted below are only a sample...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak?",
+   "link": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+   "publishDate": "2026-11-29T15:00:11+00:00",
+   "source": "www.theguardian.com",
+   "summary": "It seems inevitable that AI will force companies like Gund’s in St Louis to cut staff. But tech replaces jobs, not peopleThe Gund Company, a St Louis manufacturer that has gone more than 75 years without laying off an employee, according to a recent Wall Street Journal story. It’s a heartwarming tale about how management’s commitment to their people and their dedication to doing what’s right by their employees can create a sustainable, profitable organization. The company’s success in retaining its workforce while growing has attracted hundreds of visitors – managers and leaders of other similar companies – to learn their secrets.And the secret isn’t so secret. According to the company’s third-generation CEO, Steve Gund, the “sustainable way” is “building a business around a larger sense of mission, both for its workers and future generations of family owners”.Gene Marks is a columnist, author and small business owner. His company, the Marks Group PC, provides technology and financial management services to SMBs in the US and abroad Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A peek at Proto-Town: where robotic construction is an reviving ancient building practice",
+   "link": "https://finance.yahoo.com/real-estate/articles/peek-proto-town-where-robotic-150000271.html",
+   "publishDate": "2026-11-29T15:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Danny Weddle of Terran Robotics with Proto-town (LinkedIn, Terran Robotics)Proto-Town is further from Austin than I thought. Getting there on Friday for an open house hosted by Terran Robotics, a company that uses automated construction equipment to build adobe homes, required passing through Lockhart — dubbed the state’s barbecue capital — and continuing for another 15 minutes or so along winding, two-lane country roads. Joshua Farahzad and Merle Nye established the innovation camp in 2024 as a",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-jersey-mike-companies-finally-150000418.html",
+   "publishDate": "2026-11-29T15:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Everyday investors are getting a bigger slice of IPOs as companies look for shareholders willing to stick around.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "France slips into recession: What next for ailing economy as elections loom",
+   "link": "https://www.aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom",
+   "publishDate": "2026-11-29T14:40:04+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "France's national statistics office, INSEE, found that the economy had contracted by 0.2 percent.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitmine Immersion earnings up next as ETH staking model eyes profit",
+   "link": "https://www.investing.com/news/earnings/bitmine-immersion-earnings-up-next-as-eth-staking-model-eyes-profit-93CH-5054520",
+   "publishDate": "2026-11-29T14:37:46+00:00",
+   "source": "www.investing.com",
+   "summary": "Bitmine Immersion Technologies Set to Report Monday With Ethereum Strategy in Focus Bitmine Immersion Technologies (NYSE:BMNR) is scheduled to report quarterly earnings on Monday, November 30, with investors bracing for the first signs of a potential earnings inflection point.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Global markets rise as AI stocks rebound",
+   "link": "https://seekingalpha.com/news/4677127-global-markets-rise-as-ai-stocks-rebound",
+   "publishDate": "2026-11-29T14:35:00+00:00",
+   "source": "seekingalpha.com",
+   "summary": "US stocks finish higher for the week, with Nvidia up more than 30% after Jensen Huang’s CEO reinstatement; Trump plans tariffs up to 20% next year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Diversification Dilemma: How the AI Trade Has Changed Investing",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/diversification-dilemma-ai-trade-changed-143000233.html",
+   "publishDate": "2026-11-29T14:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "As artificial intelligence seeps through the economy and private AI companies become public, advisors have an added challenge when diversifying portfolios.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "50-Somethings Today: How Prepared Are They for Retirement Compared to Past Generations?",
+   "link": "https://finance.yahoo.com/markets/articles/50-somethings-today-prepared-retirement-142000160.html",
+   "publishDate": "2026-11-29T14:20:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Families in their 50s have bigger retirement accounts than past generations, but fewer pensions and more debt, new Fed data show.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tatton Asset Management And 2 Other British Defensive Stocks To Own",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tatton-asset-management-2-other-140731283.html",
+   "publishDate": "2026-11-29T14:07:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rising energy costs and renewed inflation pressure have pushed major central banks, including the Bank of England, back toward rate hikes. That kind of backdrop often rewards strong, low risk UK companies with solid balance sheets and manageable debt. Investors looking for calm in a choppy market may find these steady operators appealing. This article highlights three such London listed stocks from our quality focused, low volatility screen. The three stocks covered below are only a sample of...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Canadian Pacific Kansas City Stock And 2 Cross Border Logistics Picks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-pacific-kansas-city-stock-140717010.html",
+   "publishDate": "2026-11-29T14:07:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tariffs are creeping higher, Chinese automakers are pushing harder into global markets, and North American trade rules are back under the microscope. That mix is reshaping how goods move across the U.S., Mexico and Canada, creating fresh winners and new pressure points for cross-border logistics and transport stocks. This article walks through three stocks tied to that nearshoring story, and explains why their exposure to these headlines might matter for your portfolio. The three stocks...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+   "link": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+   "publishDate": "2026-11-29T14:00:12+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year planBritain’s manufacturers are calling for a “big bang” reform of electricity prices, claiming it would reduce inflation and increase economic growth, as well as cutting bills for industry.Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock £350 off the average household bill and save £500,000 a year for a medium-sized manufacturer. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+   "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8",
+   "publishDate": "2026-11-29T14:00:00+00:00",
+   "source": "www.marketwatch.com",
+   "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+   "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar",
+   "publishDate": "2026-11-29T13:45:06+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "I’m 65, just retired and my portfolio’s in the toilet — I’m worried I’ll never recover from this. What should I do?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/m-65-just-retired-portfolio-133000018.html",
+   "publishDate": "2026-11-29T13:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Experts say trying to time the market is a recipe for disaster.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why the 60/40 portfolio feels broken in the AI age: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/why-the-6040-portfolio-feels-broken-in-the-ai-age-chart-of-the-day-132431758.html",
+   "publishDate": "2026-11-29T13:24:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bonds have rallied on stocks' best days this year. Inflation is the reason.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Sumitomo Mitsui Financial Group, Inc. (SMFG): A Top Japanese Banking Stock Trading at an Attractive Valuation",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sumitomo-mitsui-financial-group-inc-131816558.html",
+   "publishDate": "2026-11-29T13:18:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our list, 10 Best Undervalued Stocks To Buy Now, and Sumitomo Mitsui Financial Group, Inc. ranked 10th on this list. Stock prices have pulled back significantly amid heightened market volatility, economic uncertainty, and changing investor sentiment. Following the recent artificial intelligence (AI) stock sell-off and broader market volatility, opportunities are increasingly cropping […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+   "link": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+   "publishDate": "2026-11-29T13:16:20+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Bank analysis suggests two elements of Andy Burnham’s deal will add 0.16% to GDP by 2040, compared with government claim of 0.34%Andy Burnham’s EU reset deal is likely to generate about half the economic benefit the government claims, according to a leading City bank.After a landmark agreement with Brussels this month, the prime minister said the reset would cut costs for businesses, keep prices down for households and create opportunities for young people worth as much as £17bn a year. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
+   "link": "https://www.reuters.com/world/middle-east/most-gulf-equities-gain-global-rally-gold-rebound-houthi-threats-keep-caution-2026-11-29/",
+   "publishDate": "2026-11-29T13:11:12.408000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Most Middle East markets closed higher on Sunday, tracking Friday's global equity rally and a gold ​rebound that lifted miners, although Houthi threats against Saudi ‌Red Sea ports, including Jeddah, kept caution high.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TJX Companies And 2 Other Quality Stocks To Own",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tjx-companies-2-other-quality-130807069.html",
+   "publishDate": "2026-11-29T13:08:07+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "New US tariff plans on major trading partners have put quality balance sheets back in the spotlight. When global trade rules feel fluid and supply chains keep adjusting, companies with strong finances, high return on equity and a proven record of running a tight ship can be better positioned to handle surprises. This article highlights three such stocks drawn from a focused screener of robust, resilient businesses. The three stocks that follow are only a small sample from this idea, and the...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tariffs Put Supply Chain Stocks In Focus With ACS, SOLV Energy And Fluor",
+   "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-put-supply-chain-stocks-130718770.html",
+   "publishDate": "2026-11-29T13:07:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Trade war risks are back in focus as proposed new US tariffs on selected EU imports put cross Atlantic supply chains under fresh pressure. Policy uncertainty can unsettle broad markets, yet it can also reward investors who understand which companies could gain from more local sourcing and supply-chain resilience. This article walks through three stocks from our onshoring screener that appear positioned to benefit from these shifting trade rules. The three stocks below are just a small sample,...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Whispers of heightened regulations dilute upside for landlords amid rising rents in San Francisco",
+   "link": "https://finance.yahoo.com/real-estate/articles/whispers-heightened-regulations-dilute-upside-130000297.html",
+   "publishDate": "2026-11-29T13:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "RMC President JJ Panzer, Mayor Daniel Lurie and Marcus and Millichap Senior Managing Director Eymon Binesh (RMC, Getty, Marcus and Millichap, Getty)Looking at San Francisco’s surging rental market, the obvious conclusion is that landlords are celebrating. But the industry is discovering that Isaac Newton’s third law of motion — every action has an equal and opposite reaction — applies to real estate, too. Rents are through the roof, and listings are flying off the market in an AI-powered rebound",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "This Colorado Republican sees himself as ‘low drama’ and hard-working. It might have saved his job",
+   "link": "https://apnews.com/article/midterms-congress-republicans-colorado-jeff-hurd-trump-dad8e779f9b128942ea1c7a3beffad0a",
+   "publishDate": "2026-11-29T12:58:20+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds",
+   "link": "https://finance.yahoo.com/healthcare/articles/5-best-healthcare-stocks-buy-123720741.html",
+   "publishDate": "2026-11-29T12:37:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services’ actuaries project that U.S. healthcare spending grew 6.3% in 2026, down from an estimated 7.3% in 2025. They also expect 3.7 million fewer people to buy insurance directly in 2026, largely […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cardinal Health Raised Its Outlook as Jim Cramer’s Trust Took Profits",
+   "link": "https://finance.yahoo.com/healthcare/articles/cardinal-health-raised-outlook-jim-123610456.html",
+   "publishDate": "2026-11-29T12:36:10+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Cardinal Health, Inc. (NYSE:CAH) ranked 9th on this list. U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services’ actuaries project […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Hinge Health Is Expanding Beyond the Physical Therapy Business Jim Cramer Backed",
+   "link": "https://finance.yahoo.com/healthcare/articles/hinge-health-expanding-beyond-physical-123559447.html",
+   "publishDate": "2026-11-29T12:35:59+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds, and Hinge Health, Inc. (NYSE:HNGE) ranked 10th on this list. U.S. healthcare spending kept rising in 2026 as federal policy changed insurance coverage and prescription drug pricing. The Centers for Medicare & Medicaid Services’ actuaries project […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Scaramucci's JPMorgan Bitcoin Claims, Trump's Memecoin Gala and More: This Week in Crypto",
+   "link": "https://www.benzinga.com/crypto/26/11/63689989/weekly-crypto-recap-bitcoin-trump-memecoin-xrp-market-outlook",
+   "publishDate": "2026-11-29T12:15:17+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Crypto markets navigated Bitcoin banking claims, Trump's memecoin controversy and fresh warnings of financial instability.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+   "publishDate": "2026-11-29T12:12:46+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Louis Vuitton is preparing to part ways with its regional head for China less than two years into the job, according to people familiar with the matter, a change of guard at a time when the luxury giant is grappling with a steep sales decline in the key market.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australian AI Healthcare Stocks To Watch In November 2026",
+   "link": "https://finance.yahoo.com/healthcare/articles/australian-ai-healthcare-stocks-watch-121121528.html",
+   "publishDate": "2026-11-29T12:11:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Artificial intelligence is racing into healthcare just as US tariffs and supply chain reshuffles push companies to rethink where and how they operate. Australian AI healthcare stocks sit at the crossroads of medical need and smarter software, which can matter when costs and trade routes are in flux. This article walks through three AI driven healthcare stocks from our screener and outlines why they may warrant a closer look at this time. The three stocks below are just a sample from the idea...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Will US jobs data ease calls for higher interest rates?",
+   "link": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261",
+   "publishDate": "2026-11-29T12:00:00+00:00",
+   "source": "www.ft.com",
+   "summary": "Market Questions is the FT’s guide to the week ahead",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The AI jobs crisis is a retirement crisis arriving decades early",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-jobs-crisis-retirement-crisis-120000230.html",
+   "publishDate": "2026-11-29T12:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Studies of retirees show what happens when the work goes away and money isn't the problem. Employers and the AI companies should start planning for it now.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "link": "https://finance.yahoo.com/economy/policy/articles/borderlands-mexico-tariffs-squeeze-north-120000733.html",
+   "publishDate": "2026-11-29T12:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from China. The post Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground appeared first on FreightWaves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The leader of billion-dollar Gillette only planned to stick around for two years—instead she spent 30 years climbing the ladder from intern to CEO",
+   "link": "https://finance.yahoo.com/small-business/articles/leader-billion-dollar-gillette-only-114800205.html",
+   "publishDate": "2026-11-29T11:48:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Juliana Azevedo, CEO of shaving giant Gillette, says workers need to have “self-awareness” in strategizing what’s best for their careers.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+   "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+   "publishDate": "2026-11-29T11:26:44+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of changeLast week’s bleak news of a 26% rise in the energy price cap in January, announced as a cold snap swept Britain, will have sparked anxiety in many households.Even with John Healey’s £100 rebate, many consumers will fret about the costs of the chilly months ahead – particularly with mortgage rates set to rise. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Neutral Swiss vote to decide whether to ease restrictions on arms exports",
+   "link": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
+   "publishDate": "2026-11-29T11:21:19+00:00",
+   "source": "www.france24.com",
+   "summary": "Swiss voters cast their ballots Sunday on a referendum deciding whether the neutral country would ease restrictions on arms exports that currently prevent Switzerland selling weapons to countries actively engaged in armed conflicts. An exit poll released shortly after voting finished suggested the amendment had been approved.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘You Can Tell They’re Lying If Their Mouth Is Moving’: Ramsey Tells Amazon Driver to Settle $24,000 in Debt for Pennies",
+   "link": "https://finance.yahoo.com/markets/articles/tell-lying-mouth-moving-ramsey-111906041.html",
+   "publishDate": "2026-11-29T11:19:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Jake drives for Amazon, has $300 in the bank and a new teaching job a month away. Dave Ramsey's plan to shrink his debt sounds like a win, but one overlooked detail could turn it into an April surprise.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
+   "link": "https://finance.yahoo.com/technology/ai/articles/big-short-steve-eisman-70-110527610.html",
+   "publishDate": "2026-11-29T11:05:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Key TakeawaysSteve Eisman says 70% of Microsoft, Amazon and Alphabet’s AI revenue comes from Anthropic and OpenAI. That makes the hyperscalers’ AI growth a concentrated bet on whether two customers can keep raising money.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Who will reap the riches of the AI Gilded Age?",
+   "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+   "publishDate": "2026-11-29T11:00:07+00:00",
+   "source": "www.theguardian.com",
+   "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each.By Bloomberg’s count, there are more than 100 billionaires richer than Amodei – people such as Elon Musk, Jeff Bezos and Bill Gates, who made much of their money in earlier technological disruptions. Nvidia’s Jensen Huang made his fortune in chips. Zara’s Amancio Ortega makes clothes. Rupert Murdoch owns rightwing TV. The heirs of Sam Walton’s Walmart empire made their billions from groceries. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+   "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+   "publishDate": "2026-11-29T11:00:06+00:00",
+   "source": "www.theguardian.com",
+   "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15mIf the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was oblivious.Trump’s dramatic intervention to pressure the company’s board into reinstalling Jensen Huang as chief executive sent Nvidia’s stock market value soaring by 33% – and increased his personal wealth by $15m, according to Democracy Defenders Fund, an ethics watchdog. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+   "link": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/",
+   "publishDate": "2026-11-29T10:43:42.678000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The war in Yemen could end \"tomorrow\" if the Iran-aligned Houthis agree to a UN-backed peace plan, but the Saudi-led coalition will sustain military pressure for as long as needed to bring ​them to the negotiating table, coalition spokesperson Major General Turki al-Maliki said.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "OPEC+ agrees in principle to keep oil quotas unchanged in Q1 2027 - Bloomberg",
+   "link": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
+   "publishDate": "2026-11-29T10:37:24+00:00",
+   "source": "www.investing.com",
+   "summary": "- OPEC+ has reached a preliminary agreement to maintain oil production quotas through the first quarter of 2027, Bloomberg reported Sunday in an exclusive, citing two delegates.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+   "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy",
+   "publishDate": "2026-11-29T10:29:24+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘Godmother of AI’ Fei-Fei Li once said weaponizing AI went against her principles. Now she says war will use it",
+   "link": "https://finance.yahoo.com/technology/ai/articles/godmother-ai-fei-fei-li-102900496.html",
+   "publishDate": "2026-11-29T10:29:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In an exclusive clip from Walter Isaacson's podcast, AMD's new chief scientist, who in 2018 called weaponized AI against her principles, says war has always used the latest tools.",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}

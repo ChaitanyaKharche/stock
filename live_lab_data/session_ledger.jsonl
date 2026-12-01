@@ -167,3 +167,20 @@
 {"date": "2026-11-26", "outcome": "NOT_A_SESSION", "reason": "no bars well after the open; market holiday", "attempts": 14, "is_session": false, "recorded_at_et": "2026-11-26T15:00:15", "utc_offset_hours": null}
 {"date": "2026-11-27", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-11-27T09:07:08", "utc_offset_hours": null, "started_et": "09:07:08", "late_start": false, "arms": ["options", "shares"]}
 {"date": "2026-11-27", "outcome": "PARTIAL", "reason": "lab not running during RTH (13:13-13:19): host suspend or dead feed, entries frozen; exits of positions open across it are recovered from history", "attempts": 2, "is_session": true, "recorded_at_et": "2026-11-27T16:00:05", "utc_offset_hours": null, "supervisor_rc": 0}
+{"date": "2026-11-28", "outcome": "NOT_A_SESSION", "reason": "market holiday or weekend", "attempts": 1, "is_session": false, "recorded_at_et": "2026-11-30T07:30:16", "utc_offset_hours": null}
+{"date": "2026-11-29", "outcome": "NOT_A_SESSION", "reason": "market holiday or weekend", "attempts": 1, "is_session": false, "recorded_at_et": "2026-11-30T07:30:16", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 1, "is_session": true, "recorded_at_et": "2026-11-30T09:07:00", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 2, "is_session": true, "recorded_at_et": "2026-11-30T09:31:47", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 3, "is_session": true, "recorded_at_et": "2026-11-30T10:01:45", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 4, "is_session": true, "recorded_at_et": "2026-11-30T10:31:38", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 5, "is_session": true, "recorded_at_et": "2026-11-30T11:01:46", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 6, "is_session": true, "recorded_at_et": "2026-11-30T11:32:03", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 7, "is_session": true, "recorded_at_et": "2026-11-30T12:01:43", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 8, "is_session": true, "recorded_at_et": "2026-11-30T12:31:46", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 9, "is_session": true, "recorded_at_et": "2026-11-30T13:01:46", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 10, "is_session": true, "recorded_at_et": "2026-11-30T13:31:47", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 11, "is_session": true, "recorded_at_et": "2026-11-30T14:02:03", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 12, "is_session": true, "recorded_at_et": "2026-11-30T14:31:42", "utc_offset_hours": null}
+{"date": "2026-11-30", "outcome": "ABORTED", "reason": "structural preflight failed", "attempts": 13, "is_session": true, "recorded_at_et": "2026-11-30T15:01:37", "utc_offset_hours": null}
+{"date": "2026-12-01", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-01T09:06:31", "utc_offset_hours": null, "started_et": "09:06:31", "late_start": false, "arms": ["options", "shares"]}
+{"date": "2026-12-01", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-01T16:00:15", "utc_offset_hours": null, "supervisor_rc": 0}

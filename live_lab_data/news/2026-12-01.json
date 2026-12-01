@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-01",
+ "fetched_at_et": "2026-12-01T07:30:17",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-11-30T16:00:00",
+ "window_to": "2026-12-01T07:30:17.548160",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "EU pushes back on proposed US curbs on chip sales to China",
+   "link": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
+   "publishDate": "2026-12-01T00:18:47+00:00",
+   "source": "www.france24.com",
+   "summary": "The European Union on Monday urged Washington to reconsider proposed legislation that would force Dutch semiconductor equipment maker ASML to restrict sales to China. EU trade ministers discussed the proposal with US Trade Representative Jamieson Greer, while EU trade chief Maros Sefcovic stressed shared concerns over the misuse of advanced technologies.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand",
+   "link": "https://finance.yahoo.com/economy/articles/japan-q3-corporate-capex-5-235854824.html",
+   "publishDate": "2026-12-01T00:14:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Makiko Yamazaki TOKYO, Dec 1 (Reuters) - Japanese corporate spending on plant and equipment rose 5.4% year-on-year in the July-September quarter, government data showed on Tuesday, signalling that",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "MariMed Stock And Smaller Cannabis Rivals Facing A Hemp Rule Reset",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/marimed-stock-smaller-cannabis-rivals-001300276.html",
+   "publishDate": "2026-12-01T00:13:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Federal rules tightening around hemp intoxicants have turned a quiet corner of the cannabis sector into a live experiment in how regulation can reshape demand. A potential clampdown on a US$38.7b hemp market may squeeze some businesses while handing an opening to others. This article breaks down three U.S. Licensed Cannabis Producers exposed to that news so you can decide whether these shifts belong on your watchlist or your avoid list. The three U.S. Licensed Cannabis Producers covered next...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says",
+   "link": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9",
+   "publishDate": "2026-12-01T00:11:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Canada’s resource policy is focused on securing increased sales of oil and gas to Asia, with China as a key buyer, and transforming the forest sector to reduce its dependence on lumber sales to the U.S., the country’s energy minister said",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand",
+   "link": "https://www.channelnewsasia.com/business/japan-q3-corporate-capex-up-54-yryr-points-solid-domestic-demand-6594326",
+   "publishDate": "2026-11-30T23:58:54+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Dec 1 : Japanese corporate spending on plant and equipment rose 5.4 per cent year-on-year in the July-September quarter, government data showed on Tuesday, signalling that solid investment is supporting the country's uneven economic recovery.The expenditure data, which will be used to calculate revised",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's corporate capex accelerates in Q3 on AI-led investment strength",
+   "link": "https://www.channelnewsasia.com/business/japans-corporate-capex-accelerates-in-q3-ai-led-investment-strength-6594326",
+   "publishDate": "2026-11-30T23:58:54+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Dec 1 : Japanese companies increased their pace of spending on ‌plant and equipment in the July-September quarter, government data showed on Tuesday, signalling that solid investment is supporting an uneven economic recovery.Capital spending in the third quarter rose 5.4 per cent year-on-year, accele",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
+   "publishDate": "2026-11-30T23:56:33+00:00",
+   "source": "www.investing.com",
+   "summary": "- U.S. stock index futures rose on Monday evening, with Wall Street seen extending a rebound from deep losses logged in November. Focus was now squarely on top chipmaker NVIDIA Corporation (NASDAQ:NVDA), whose CEO Jensen Huang will testify before lawmakers in the coming days over potential security ...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Abishai Financial Asia: Dollar Pressure Hits Copper",
+   "link": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/abishai-financial-asia-dollar-pressure-hits-copper-1547661",
+   "publishDate": "2026-11-30T23:25:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Copper falls to an eight-month low this week as a firm US dollar and hawkish Federal Reserve signals force speculators to unwind positions tied to artificial intelligence (AI) infrastructure demand. The physical market points the other way, with Chinese import premiums surging to a record $360 a tonne over the same period. Analysis from Abishai Financial Asia Pte. Ltd. identifies that split between falling futures and scarce physical metal as...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "EVN (WBAG:EVN) Stock May Trade At A Discount After Power Supply Warnings",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/evn-wbag-evn-stock-may-232116378.html",
+   "publishDate": "2026-11-30T23:21:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "EVN has quietly built a solid track record over the past few years, leaving investors asking whether the current share price is still grounded in what the business earns. With fresh concerns about Vietnam's future power supply in the headlines, the question now is how much of that story is already reflected in EVN's earnings profile. Over the past 5 years EVN has returned 40.5%, which puts real pressure on the current earnings multiple to justify that kind of long term performance. Only 5%...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "FLEX LNG (FLNG) Stock Looks About Right Given Its Earnings Outlook",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/flex-lng-flng-stock-looks-232016927.html",
+   "publishDate": "2026-11-30T23:20:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "FLEX LNG has rewarded long term shareholders with a very strong run over the past few years, which now puts the spotlight squarely on whether its current share price lines up with the earnings the business produces. After that kind of performance, the key issue for any new money is simple: Are you paying a price that its profit stream can reasonably support? Over the past 5 years the stock has gained 106.5%, which raises a clear question about how much of that move is backed by sustainable...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
+   "link": "https://www.channelnewsasia.com/world/nvidia-ai-factory-israel-chips-6593686",
+   "publishDate": "2026-11-30T23:20:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Nvidia on Monday (Nov 30) announced a “massive” build-out of its artificial intelligence infrastructure in Israel, deepening the chipmaker's already-expansive reach in the country.The California-based tech giant is committing more than 200,000 of its Blackwell and Rubin graphics processing units - or GPUs",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 US Stocks Built To Handle Higher Rates Better Than Most",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-handle-231904162.html",
+   "publishDate": "2026-11-30T23:19:04+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Fed policy is back in the driver’s seat, and rate decisions are now reshaping which U.S. stocks feel pressure and which ones quietly gain an edge. Higher for longer borrowing costs, recession risk and the chance of a sharp policy pivot create a rare crossroads for investors who care about resilience as much as returns. This article unpacks three U.S. rate sensitive and defensive stocks exposed to this story and explains why each may warrant closer attention. The three U.S. stocks highlighted...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What Coforge Doubters Missed",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coforge-doubters-missed-231605153.html",
+   "publishDate": "2026-11-30T23:16:05+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "If Coforge sat on your watchlist instead of in your portfolio, the move over this year may feel like a missed shot. Holding Coforge from the start of the year would have returned 27.4%, including dividends. That gain invites a tougher question. What in the early 2025 debate about AI driven margin expansion versus wage inflation and regulation gave investors enough confidence that higher future profit margins were more likely than not? The useful thing about a Narrative is that the reasoning...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nvidia puts new compliance chief under CEO Jensen Huang, sparking governance concerns before Capitol Hill hearings",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-puts-compliance-chief-under-231500733.html",
+   "publishDate": "2026-11-30T23:15:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Nvidia is putting a new compliance chief under CEO Jensen Huang, sparking governance concerns and investor uneasiness ahead of hearings.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/could-buying-bitcoin-under-60-230925887.html",
+   "publishDate": "2026-11-30T23:09:25+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A $778 bet in 2016 turned into a fortune, and Bitcoin now sits near $60,000 after a brutal month. Forecasters, ETF flows, and a bigger market cap all complicate whether history can repeat itself.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "In November, she nailed the market bottom; Now the former Goldman Sachs analyst has another gutsy call on stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/november-she-nailed-market-bottom-230700190.html",
+   "publishDate": "2026-11-30T23:07:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Ex-Goldman Sachs technical analyst Helene Meisler has updated her stock market prediction.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Strategy CEO says STRC may never have gone daily without Strive",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-ceo-says-strc-may-230551177.html",
+   "publishDate": "2026-11-30T23:05:51+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Phong Le says Strategy watched how investors responded to Strive’s daily SATA dividends before adopting the feature for STRC, and argues smaller treasury firms help the whole model.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stock of the Day: Why Did Vertex Pharmaceuticals Sell Off?",
+   "link": "https://www.benzinga.com/trading-ideas/technicals/26/11/63731573/stock-of-the-day-why-did-vertex-pharmaceuticals-sell-off",
+   "publishDate": "2026-11-30T23:01:38.745000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Vertex shares fall after repeatedly showing how shifting supply-demand triggers sell-offs and why traders react to market signals.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "CNBC's The China Connection newsletter: World after Nvidia",
+   "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+   "publishDate": "2026-11-30T23:00:01+00:00",
+   "source": "www.cnbc.com",
+   "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Big Oil Turns Electricity Supplier to Big Tech",
+   "link": "https://finance.yahoo.com/energy/articles/big-oil-turns-electricity-supplier-230000911.html",
+   "publishDate": "2026-11-30T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Chevron, ExxonMobil and European oil majors are expanding into data center power generation, with Chevron securing a 20-year agreement to supply Microsoft through a 2.67 GW gas-fired project.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Iran’s Currency Hits the Skids",
+   "link": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa",
+   "publishDate": "2026-11-30T22:59:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "How many rials does it take to buy $1? Do you have three million?",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-banks-tap-fed-repo-225055870.html",
+   "publishDate": "2026-11-30T22:50:55+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Gertrude Chavez-Dreyfuss NEW YORK, Nov 30 (Reuters) - US banks tapped nearly $65 billion from the Federal Reserve's Standing Repo Facility (SRF) at month-end on Monday and last Friday, central bank",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cathie Wood buys $14.8 million of surging tech stock",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-14-8-225000388.html",
+   "publishDate": "2026-11-30T22:50:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Here are Cathie Wood’s latest moves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "UnitedHealth Group Incorporated (UNH) is Officially the #22 Stock Among Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-incorporated-unh-officially-224916867.html",
+   "publishDate": "2026-11-30T22:49:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and UnitedHealth Group Incorporated (UNH) ranks #22. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/spacex-tesla-near-record-merger-224900870.html",
+   "publishDate": "2026-11-30T22:49:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "SpaceX (NASDAQ: $SPCX) and Tesla (NASDAQ: $TSLA) are getting closer to an all-stock merger that would be the larges...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Capital One Financial Corporation (COF) is Officially the #20 Stock Among Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-corporation-cof-224846673.html",
+   "publishDate": "2026-11-30T22:48:46+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Capital One Financial Corporation (COF) ranks #20. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Uber Technologies (UBER) is Officially the #14 Stock Among Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-officially-14-224550532.html",
+   "publishDate": "2026-11-30T22:45:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Uber Technologies, Inc. (UBER) ranks #14. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-businessweek-daily-11-30-2026-video",
+   "publishDate": "2026-11-30T22:45:01+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "A rally in technology stocks gathered momentum at the start of a busy week that will test investors’ confidence in the artificial-intelligence trade and the economy. Nvidia is overhauling its export control and national-security-related compliance procedures on the eve of CEO Jensen Huang’s appearance before Congress. Plus - a look at how tariffs and export controls will complicate logistics this holiday shopping season. All on the latest edition of Bloomberg Businessweek Daily. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘I already wrote it off to zero’: Trump-backed crypto plunges by 50% in a weekend — most investors can’t sell until 2028",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/already-wrote-off-zero-trump-224500741.html",
+   "publishDate": "2026-11-30T22:45:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Trump-backed crypto crashed, but investors may be stuck holding the bag for years. With $WLFI locked until 2028, some are already writing off their investments.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Micron Technology (MU) is Officially the #10 Stock Among Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-officially-10-224340092.html",
+   "publishDate": "2026-11-30T22:43:40+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Micron Technology, Inc. (MU) ranks #10. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Mastercard Incorporated (MA) is Officially the #9 Stock Among Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-officially-9-224318320.html",
+   "publishDate": "2026-11-30T22:43:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Mastercard Incorporated (MA) ranks #9. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before Wall Street fully […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Does Your Net Worth Compare? New Federal Data Breaks It Down by Education",
+   "link": "https://finance.yahoo.com/economy/articles/does-net-worth-compare-federal-224000834.html",
+   "publishDate": "2026-11-30T22:40:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The College Wealth Gap Is Widening, but Not for the Reason You’d Expect",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brookfield Renewable named among TD Cowen’s best stock ideas for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/brookfield-renewable-named-among-td-cowens-best-stock-ideas-for-2027-5057053",
+   "publishDate": "2026-11-30T22:38:21+00:00",
+   "source": "www.investing.com",
+   "summary": "- Brookfield Renewable Partners has been named among TD Cowen’s Best Ideas for 2027, with the brokerage citing its large renewable energy portfolio, strong funding capabilities and potential benefits from a planned corporate restructuring.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+   "link": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4",
+   "publishDate": "2026-11-30T22:32:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend training starting in January.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cyber Monday spending expected to hit $15.7 billion as buy-now-pay-later crosses $1 billion for the first time",
+   "link": "https://finance.yahoo.com/economy/articles/cyber-monday-spending-expected-hit-223000301.html",
+   "publishDate": "2026-11-30T22:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Cyber Monday will surpass Adobe’s initial forecast of $15.1 billion, despite inflation woes. More consumers are choosing to buy now and pay later.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "S&P upgrades TJX Companies to ‘A+’ on low leverage and steady store growth",
+   "link": "https://www.investing.com/news/stock-market-news/sp-upgrades-tjx-companies-to-a-on-low-leverage-and-steady-store-growth-5057024",
+   "publishDate": "2026-11-30T22:29:26+00:00",
+   "source": "www.investing.com",
+   "summary": "- S&P Global Ratings upgraded The TJX Companies' (NYSE:TJX) issuer and unsecured note ratings to ‘A+’ from ‘A’ on Monday, citing the off-price retailer’s conservative balance sheet and sustained operational momentum. The agency assigned a stable outlook to the parent of T.J.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-222303852.html",
+   "publishDate": "2026-11-30T22:23:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Strategy shares slipped after MSCI pulled the Bitcoin treasury firm from its global equity indexes.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-survived-affair-scandal-221934919.html",
+   "publishDate": "2026-11-30T22:19:34+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trading Day: AI trade ends bruising month on a high",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trading-day-ai-trade-ends-220844707.html",
+   "publishDate": "2026-11-30T22:08:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Jamie McGeever ORLANDO, Florida, Nov 30 (Reuters) - US stocks ended a bruising month on a high note on Monday, as confidence in the AI trade lifted the Nasdaq 1.4%, while the dollar hit a 19-month",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What Investors Got Wrong About Oncoclínicas Before A 76% Slide",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-oncocl-nicas-220730505.html",
+   "publishDate": "2026-11-30T22:07:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "If you only glanced at the early 2025 optimism around Oncoclínicas do Brasil Serviços Médicos, the later damage might come as a surprise. For Oncoclínicas do Brasil Serviços Médicos shareholders, the loss from the start of the year was 75.7%, including dividends. Revenue later came in at R$1,047.748 million for Q2 2026, with a much deeper quarterly loss and a far weaker net margin than a year earlier. If you were weighing an investment back in January, what clues were already on the...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Barratt Redrow (LSE:BTRW) Stock Looks Pricey As Shares Fell 47% Over 5 Years",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/barratt-redrow-lse-btrw-stock-220649518.html",
+   "publishDate": "2026-11-30T22:06:49+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Barratt Redrow has seen its share price fall sharply in recent years, which puts fresh focus on whether the current market value lines up with the cash the business can realistically generate. With the stock under pressure, the real puzzle for investors is how its future cash flows stack up against the price on screen today. The share price has fallen 46.6% over the past 5 years, which puts long term holders squarely focused on whether the underlying cash generation still supports owning...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ariake Capital grows to $1.9 billion on Japan regional bank bets - Bloomberg",
+   "link": "https://www.investing.com/news/stock-market-news/ariake-capital-grows-to-19-billion-on-japan-regional-bank-bets--bloomberg-5056976",
+   "publishDate": "2026-11-30T22:04:21+00:00",
+   "source": "www.investing.com",
+   "summary": "- Ariake Capital founder Katsunori Tanaka is deploying capital into Japanese regional banking stocks during market pullbacks, signaling continued conviction in the sector's structural recovery. Supported by inflows from U.S.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TRADING DAY AI trade ends bruising month on a high",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-30/",
+   "publishDate": "2026-11-30T22:00:38.684000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US stocks ended a bruising month on a high note on Monday, as confidence in the AI trade lifted the Nasdaq 1.4%, while the dollar hit a 19-month high after surprisingly strong regional US manufacturing data kept alive expectations that the Fed remains on track to raise interest rates.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tom Lee Sees Potential for S&P500 to Hit 8,900 in 2027—But How Reliable Are His Calls?",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/11/63730572/tom-lee-2027-stock-market-forecast",
+   "publishDate": "2026-11-30T22:00:06.709000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Tom Lee predicts 20% stock market gains in 2027, but his forecasting record is mixed and Kalshi traders are less bullish",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Analyst pushes back on investors declaring crypto 'dead'",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/analyst-pushes-back-investors-declaring-220000486.html",
+   "publishDate": "2026-11-30T22:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A popular crypto trader sees capitulation as a buying signal, while a Bloomberg strategist warns a commodity slump is spilling into crypto.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
+   "link": "https://finance.yahoo.com/energy/articles/corn-farmers-want-more-ethanol-220000156.html",
+   "publishDate": "2026-11-30T22:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Independent refiners oppose the measure without reforms to renewable fuel mandates, arguing that compliance costs could push gasoline and diesel prices higher.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Commentary: America’s power is eroding, one bad decision at a time",
+   "link": "https://www.channelnewsasia.com/commentary/commentary-americas-power-eroding-one-bad-decision-time-6592441",
+   "publishDate": "2026-11-30T21:59:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Foreigners are still investing in the United States. But the country’s economic standing is still eroding, says Christopher Smart for the New York Times.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+   "link": "https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946",
+   "publishDate": "2026-11-30T21:54:29+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "NEW YORK: Wall Street closed higher on Monday (Nov 30), with sharp gains in Alphabet as it and other AI stocks extended their recovery from a recent selloff.It was the second straight session of gains in the S&P 500 following recent losses in AI-related sto",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "GE Aerospace (GE) Shares Face Fuel Price Concerns Despite Long-Term Aerospace Growth Outlook",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-ge-shares-face-215329479.html",
+   "publishDate": "2026-11-30T21:53:29+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Durable Growth ETF (GRW)”. A copy of the letter can be downloaded here. The ETF returned -4.41%, underperforming the S&P 500 Index, which gained 2.30%, as the benchmark’s gains were largely driven by AI-related semiconductors and hardware, areas where the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html",
+   "publishDate": "2026-11-30T21:53:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In this article, we will be looking at Billionaire Steve Cohen’s 5 Biggest Stock Bets for 2027. Steve Cohen’s Point72 Asset Management filed its Q3 2026 13F with the SEC on November 16, reporting approximately $90 billion in holdings as of September 30, including options. Unlike traditional long-term investment strategies, Point72 turns over its portfolio […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TransDigm (TDG) Faces Airline Demand Concerns Despite Long-Term Aerospace Growth Prospects",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/transdigm-tdg-faces-airline-demand-215130736.html",
+   "publishDate": "2026-11-30T21:51:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Durable Growth ETF (GRW)”. A copy of the letter can be downloaded here. The ETF returned -4.41%, underperforming the S&P 500 Index, which gained 2.30%, as the benchmark’s gains were largely driven by AI-related semiconductors and hardware, areas where the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Noble Roman's, Inc. to Present at Sidoti's Year-End Virtual Investor Conference",
+   "link": "https://www.accessnewswire.com/newsroom/en/food-and-beverage-products/noble-romans-inc.-to-present-at-sidotis-year-end-virtual-investor-confer-1547608",
+   "publishDate": "2026-11-30T21:51:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Noble Roman's, Inc. (OTCQB:NROM), the Indianapolis based operator and franchisor of Noble Roman's Pizza and Noble Roman's Craft Pizza & Pub, today announced that its President & CEO, Scott Mobley, will present at Sidoti's Year-End Virtual Investor Conference on Wednesday, December 9th at 10:45 am Eastern Time. The company's presentation will be followed by an informal Q&A session led by Sidoti & Company with questions welcome from the live...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Microsoft (MSFT) Surges as Azure Growth Accelerates 43% and Free Cash Flow Outlook Improves",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-surges-azure-growth-215039392.html",
+   "publishDate": "2026-11-30T21:50:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Durable Growth ETF (GRW)”. A copy of the letter can be downloaded here. The ETF returned -4.41%, underperforming the S&P 500 Index, which gained 2.30%, as the benchmark’s gains were largely driven by AI-related semiconductors and hardware, areas where the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-expanding-buyback-program-215026906.html",
+   "publishDate": "2026-11-30T21:50:26+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TCW Funds, an investment management firm, published its third-quarter 2026 investor letter for the “TCW Durable Growth ETF (GRW)”. A copy of the letter can be downloaded here. The ETF returned -4.41%, underperforming the S&P 500 Index, which gained 2.30%, as the benchmark’s gains were largely driven by AI-related semiconductors and hardware, areas where the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Point72 More Than Doubles Its Stake in Mastercard (MA)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/point72-more-doubles-stake-mastercard-214744459.html",
+   "publishDate": "2026-11-30T21:47:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our list of Billionaire Steve Cohen’s 10 Biggest New Buys for 2027 and Mastercard Incorporated (NYSE:MA) ranked 7th on this list. Steve Cohen’s Point72 Asset Management filed its Q3 2026 13F with the SEC on November 16, reporting approximately $90 billion in holdings as of September 30, including options. Unlike traditional long-term […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TSX closes higher as AI optimism offsets rate concerns after strong GDP data",
+   "link": "https://www.investing.com/news/stock-market-news/tsx-closes-higher-as-ai-optimism-offsets-rate-concerns-after-strong-gdp-data-5056924",
+   "publishDate": "2026-11-30T21:44:09+00:00",
+   "source": "www.investing.com",
+   "summary": "- Canada’s main stock index recovered to positive territory on Monday as renewed optimism around artificial intelligence shares and gains in global equities helped offset concerns over the outlook for interest rates following stronger-than-expected domestic economic growth.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Stocks Rise as AI Rebound Continues",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d",
+   "publishDate": "2026-11-30T21:38:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "U.S. stocks rose as the artificial-intelligence rebound continued following one of the biggest bouts of tech-stock volatility of the year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stock Indices Settle Higher on Tech Stock Strength",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-indices-settle-higher-tech-213715802.html",
+   "publishDate": "2026-11-30T21:37:15+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.65% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.10%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.27%. December E-mini S&P futures (ESZ26 ) rose +0.67%, and December E-mini Nasdaq futures...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin and gold investors have never seen a year like this",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-gold-investors-never-seen-212800571.html",
+   "publishDate": "2026-11-30T21:28:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin is down 32% and gold is down 16% in 2026, and strategist Charlie Bilello says no calendar year has ever ranked the two at the bottom together.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How major US stock indexes fared Monday 11/30/2026",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212542926.html",
+   "publishDate": "2026-11-30T21:25:42+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "More gains for technology stocks helped a mixed U. market trim the losses for its manic November.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon",
+   "link": "https://finance.yahoo.com/technology/ai/articles/amazon-ai-chip-plan-won-212300728.html",
+   "publishDate": "2026-11-30T21:23:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The real threat may arrive much later.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "AI Needs Corporate Data. Is NetApp (NTAP) the Data Storage Stock to Own?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-needs-corporate-data-netapp-211904548.html",
+   "publishDate": "2026-11-30T21:19:04+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our list of the 10 Best Data Storage Stocks To Buy for 2027, and NetApp, Inc. (NASDAQ:NTAP) rounds it out at No. 10. Data is piling up faster than ever. AI models are trained on enormous data sets, and every chatbot answer, AI agent task, and generated video creates more data that […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Everpure (P) is Winning Hyperscaler Deals. But Is It a Top Data Storage Stock?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/everpure-p-winning-hyperscaler-deals-211806497.html",
+   "publishDate": "2026-11-30T21:18:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Everpure, Inc. (NYSE:P) earned 9th place in our latest list of the 10 Best Data Storage Stocks To Buy for 2027. Data is piling up faster than ever. AI models are trained on enormous data sets, and every chatbot answer, AI agent task, and generated video creates more data that has to be stored somewhere. […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ransomware Can’t Touch Its Backups. Is Rubrik (RBRK) a Top Data Storage Stock?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ransomware-t-touch-backups-rubrik-211617182.html",
+   "publishDate": "2026-11-30T21:16:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We recently published our list of the 10 Best Data Storage Stocks To Buy for 2027, and Rubrik, Inc. (NYSE:RBRK) came in at No. 7. Data is piling up faster than ever. AI models are trained on enormous data sets, and every chatbot answer, AI agent task, and generated video creates more data that has […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Saipem (BIT:SPM) Stock Trades At A Premium That Looks About Right",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/saipem-bit-spm-stock-trades-211531691.html",
+   "publishDate": "2026-11-30T21:15:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Saipem has delivered a powerful share price run in recent years, which puts a spotlight on whether the current valuation lines up with what the business is earning. After such a strong climb, the key issue for anyone looking at Saipem stock today is whether the recent gains are adequately backed by its profit profile or whether expectations have simply moved ahead of the numbers. Over the past 3 years the share price has risen about 257%, which raises the question of how much of that move...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Grant Cardone Targets 20% ROI With Bitcoin-Real Estate 'Trojan Horse' Strategy",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63729330/grant-cardone-targets-20-roi-with-bitcoin-real-estate-trojan-horse-strategy",
+   "publishDate": "2026-11-30T21:15:07.653000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Grant Cardone pairs Bitcoin with income-producing real estate, targeting 20%-30% returns; Gary warns weak treasury firms may face major BTC liquidations.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Best Data Storage Stocks To Buy for 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-data-storage-stocks-211421582.html",
+   "publishDate": "2026-11-30T21:14:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Data is piling up faster than ever. AI models are trained on enormous data sets. And every chatbot answer, AI agent task, and generated video creates more data that has to be stored somewhere. That has turned storage into one of the market’s hottest trades. Memory makers sold out their capacity, hard drive makers locked […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Terra Drone And 2 More Japanese Founder Run Stocks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/terra-drone-2-more-japanese-211126349.html",
+   "publishDate": "2026-11-30T21:11:26+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Japan’s central bank now expects core inflation could top 3% by early 2027, after finally hitting its 2% goal for the first time in 13 years. That puts pricing power and disciplined capital allocation under a brighter spotlight. Founder led Japanese companies can be especially interesting here, with leaders whose own reputations are on the line. This article highlights three stocks from this group that merit a closer look. The three stocks highlighted here offer a compelling starting point if...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bill Ackman makes bold stock market prediction for December",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-makes-bold-stock-211054072.html",
+   "publishDate": "2026-11-30T21:10:54+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The billionaire investor sees a major buying opportunity as hedge funds cut their stock market exposure.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SpaceX (SPCX) Was Renaissance’s Biggest New Bet. Is It Worth the Risk?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-renaissance-biggest-bet-210916064.html",
+   "publishDate": "2026-11-30T21:09:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Space Exploration Technologies Corp. (NASDAQ:SPCX) earned 9th place in our latest list of the 10 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance. Jim Simons proved that a computer could beat Wall Street. The mathematician founded Renaissance Technologies in 1982 and built models that sift huge data sets for small, repeatable patterns […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Renaissance Is Trimming Exelixis (EXEL). Can Its Next Cancer Drug Change That?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/renaissance-trimming-exelixis-exel-next-210808386.html",
+   "publishDate": "2026-11-30T21:08:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We recently published our list of the 10 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance, and Exelixis, Inc. (NASDAQ:EXEL) came in at No. 7. Jim Simons proved that a computer could beat Wall Street. The mathematician founded Renaissance Technologies in 1982 and built models that sift huge data sets for small, […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-210715642.html",
+   "publishDate": "2026-11-30T21:07:15+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Jim Simons proved that a computer could beat Wall Street. A mathematician and former codebreaker, he founded Renaissance Technologies in 1982 and replaced human judgment with models that sift huge data sets for small, repeatable patterns in prices. He staffed the firm with mathematicians, physicists, and computer scientists rather than MBAs. Simons died on May […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
+   "link": "https://www.prnewswire.com/news-releases/brixmor-property-group-announces-fourth-quarter-2026-earnings-release-and-teleconference-dates-302953000.html",
+   "publishDate": "2026-11-30T21:05:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Brixmor Property Group Inc. (NYSE: BRX) today announced that it will release its 2026 fourth quarter earnings on Wednesday, February 3, 2027 after the market close. Brixmor will host a teleconference on Thursday, February 4, 2027 at 10:00 AM ET....",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Enphase Energy Turns to AI and Automation After Announcing 320 Job Cuts",
+   "link": "https://finance.yahoo.com/energy/articles/enphase-energy-turns-ai-automation-210359968.html",
+   "publishDate": "2026-11-30T21:03:59+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The solar technology company is cutting 12% of its workforce while focusing on AI, automation, and manufacturing efficiency ahead of 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "PowerBank Expands Nova Scotia Solar Portfolio with Five New Projects",
+   "link": "https://www.prnewswire.com/news-releases/powerbank-expands-nova-scotia-solar-portfolio-with-five-new-projects-302953038.html",
+   "publishDate": "2026-11-30T21:03:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "New projects add 25.9 MW DC, growing PowerBank's Nova Scotia portfolio to eight community solar projects totaling more than 38 MW Expected to power the equivalent of 2,370 homes annually and deliver up to $14 million in lifetime electricity savings Supports Nova Scotia's goal of 80%...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/11/63728274/michael-burry-shorts-apple-costco-jpmorgan",
+   "publishDate": "2026-11-30T21:01:56.681000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Michael Burry shorts 10 “safe” stocks, including Apple and Costco, citing high valuations, while adding longs in Lululemon, Adobe and others.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "NioCorp Strengthens Executive Team in Preparation for Full-Scale Construction and Operations",
+   "link": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/niocorp-strengthens-executive-team-in-preparation-for-full-scale-construction-and-1547205",
+   "publishDate": "2026-11-30T21:00:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "NioCorp Developments Ltd. (\"NioCorp,\" \"our,\" or the \"Company\") (NASDAQ:NB), a leading U.S. critical minerals developer, today announced a series of executive leadership appointments designed to strengthen the Company's operational, engineering, technical, and strategic capabilities as it works to finalize project financing and prepare for full-scale construction and operations at its Elk Creek Critical Minerals Project (the \"Elk Creek Project\")...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "DeFi Development Corp.’s CHAD Preferred Stock Completes 40 Consecutive Daily Dividend Payments",
+   "link": "https://www.globenewswire.com/news-release/2026/11/30/3412436/0/en/defi-development-corp-s-chad-preferred-stock-completes-40-consecutive-daily-dividend-payments.html",
+   "publishDate": "2026-11-30T21:00:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "BOCA RATON, FL, Nov. 30, 2026 (GLOBE NEWSWIRE) -- DeFi Development Corp. (Nasdaq: DFDV) (the “Company”), the first public company with a treasury strategy built to accumulate and compound Solana (“SOL”), today announced that CHAD, its Variable Rate Series C Perpetual Preferred Stock listed on Nasdaq, has completed 40 consecutive business-day dividend payments. CHAD’s first regular dividend payment was made on October 1, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "REI Nation Names The Uptown Agency as Agency of Record",
+   "link": "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html",
+   "publishDate": "2026-11-30T20:56:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "Dallas-based agency to lead brand strategy, website, and marketing for one of the largest turnkey, single-family investment and management companies in the U.S. DALLAS, Nov. 30, 2026 /PRNewswire/ -- REI Nation, one of the largest turnkey real estate investment companies in the U.S., has...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Key economic data to watch the week of Nov 30–Dec 4, 2026",
+   "link": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html",
+   "publishDate": "2026-11-30T20:51:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- The week of Nov 30–Dec 4, 2026 is a data gauntlet. The Fed is in its pre-meeting blackout, so there’s no policymaker guidance. Data is the only input. A quarter-point December hike is nearly fully priced in per CME FedWatch, and markets also price a back-to-back hike in January (Read more, Nov 30, 2026). So the question is whether the data challenges that path, not whether a hike is coming.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
+   "link": "https://finance.yahoo.com/economy/policy/articles/odds-fed-hike-benchmark-rate-205043128.html",
+   "publishDate": "2026-11-30T20:50:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "“If the Fed really wants to slow underlying inflation, recession is unavoidable,” Brookings Institution Senior Fellow Robin Brooks said.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "MercadoLibre (MELI) Could Be One of Latin America’s Biggest Wealth-Creating Stocks. Here’s Why.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-meli-could-one-latin-204252171.html",
+   "publishDate": "2026-11-30T20:42:52+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Stocks That Will Make You Rich in 10 Years, and MercadoLibre, Inc. (NASDAQ:MELI) ranked 6th on this list. The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let short-term market noise get the better of you. […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "AppLovin’s (APP) AI Advertising Engine Could Be Much Bigger Than Mobile Gaming",
+   "link": "https://finance.yahoo.com/media-advertising/articles/applovin-app-ai-advertising-engine-204010021.html",
+   "publishDate": "2026-11-30T20:40:10+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Stocks That Will Make You Rich in 10 Years, and AppLovin Corporation (NASDAQ:APP) ranked 9th on this list. The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let short-term market noise get the better of you. […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nu Holdings (NU) Is Expanding Fast and Wall Street May Underestimate It",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-expanding-fast-203911810.html",
+   "publishDate": "2026-11-30T20:39:11+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Stocks That Will Make You Rich in 10 Years, and Nu Holdings, Ltd. (NYSE:NU) ranked 7th on this list. The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let short-term market noise get the better of […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "November Was the Most Volatile Month for Stocks Since April 2025",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/november-was-the-most-volatile-month-for-stocks-since-april-2025-44XvZfwZ5ICHSbZonHFo",
+   "publishDate": "2026-11-30T20:39:07.686000+00:00",
+   "source": "www.wsj.com",
+   "summary": "Major U.S. indexes are closing out their bumpiest month since President Trump’s tariff rollout in April 2025.  Heading into Monday, the S&P 500 moved an average of 1.5% a day this month, up or down, while the tech-heavy Nasdaq-100 posted a 2.2% average daily move.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Key earnings reports to watch: AI chips, enterprise software and consumer health",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-ai-203739446.html",
+   "publishDate": "2026-11-30T20:37:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- The calendar is light on mega-caps but heavy on read-throughs. We get AI infrastructure on Tuesday, enterprise software on Wednesday and a consumer-health check on Thursday. Consensus figures are from the calendar as of Mon, Nov 30, 2026, 3:02 PM EST.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin, Gold Look to End 2026 in the Red—And the Fed May Make Things Worse",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63726408/bitcoin-gold-look-to-end-2026-in-the-red-and-the-fed-may-make-things-worse",
+   "publishDate": "2026-11-30T20:37:05.411000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Bitcoin and gold suffer record 2026 losses as Daniel Lacalle calls the Fed’s looming December rate hike a grave mistake",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Toast (TOST) Is Betting on AI to Transform Restaurants. Its Growth Potential Could Be Much Bigger Than POS",
+   "link": "https://finance.yahoo.com/technology/ai/articles/toast-tost-betting-ai-transform-203658868.html",
+   "publishDate": "2026-11-30T20:36:58+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Stocks That Will Make You Rich in 10 Years, and Toast, Inc. (NYSE:TOST) ranked 10th on this list. The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let short-term market noise get the better of you. […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
+   "link": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a",
+   "publishDate": "2026-11-30T20:35:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The company’s expansion is the latest move in a race among exchanges and brokerages to offer traders nonstop access to stocks.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dollar Gains on the Outlook for Tighter Fed Policy",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-gains-outlook-tighter-fed-203430277.html",
+   "publishDate": "2026-11-30T20:34:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The dollar index (DXY00 ) rose by +0.36% on Monday. The dollar moved higher Monday on expectations that the Fed will raise the fed funds rate by 25 bp at next week’s FOMC meeting. The dollar extended its gains Monday after the Nov MNI Chicago PMI unexpectedly rose. Gains in...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Stocks That Will Make You Rich in 10 Years",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html",
+   "publishDate": "2026-11-30T20:34:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let the short-term market noise get the better of you. UBS’ Chief Investment Office is telling investors to stick to their long-term plan through the market noise, pointing out that if you get out of […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-heads-worst-month-since-202602346.html",
+   "publishDate": "2026-11-30T20:26:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Anthropic IPO Isn’t Why Bitcoin Is Falling: Abra CEO",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/anthropic-ipo-isn-t-why-201700384.html",
+   "publishDate": "2026-11-30T20:17:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Did investors sell Bitcoin to buy into the SpaceX and Anthropic IPOs? Abra CEO Bill Barhydt is skeptical.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Advanced Energy Industries (AEIS) Raises Guidance but Faces AI Sentiment Headwinds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-energy-industries-aeis-raises-201428700.html",
+   "publishDate": "2026-11-30T20:14:28+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tributary Capital Management released its Q3 2026 investor letter, titled “Small Cap Equity Strategy”. A copy of the letter can be downloaded here. Tributary Capital Management’s Small Cap Equity Strategy declined 5.4% net of fees in the third quarter of 2026, outperforming the Russell 2000’s 7.2% loss but slightly underperforming the Russell 2000 Value Index, […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Recovery in Middle East Energy Exports Knocks Crude Oil Prices Lower",
+   "link": "https://finance.yahoo.com/energy/articles/recovery-middle-east-energy-exports-201420471.html",
+   "publishDate": "2026-11-30T20:14:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "January WTI crude oil (CLF27 ) closed down -0.68 (-0.82%) on Monday, and January RBOB gasoline (RBF27 ) closed down -0.0258 (-1.06%). Crude oil and gasoline prices gave up an early advance on Monday and settled lower as a continued recovery in Middle East crude exports boosts the possibility of...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Enpro (NPO) Reports Strong Results as Semiconductor Sales Rebound",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/enpro-npo-reports-strong-results-201302497.html",
+   "publishDate": "2026-11-30T20:13:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tributary Capital Management released its Q3 2026 investor letter, titled “Small Cap Equity Strategy”. A copy of the letter can be downloaded here. Tributary Capital Management’s Small Cap Equity Strategy declined 5.4% net of fees in the third quarter of 2026, outperforming the Russell 2000’s 7.2% loss but slightly underperforming the Russell 2000 Value Index, […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Onsemi bought a data center chip. Now hybrid cars want it",
+   "link": "https://finance.yahoo.com/technology/articles/onsemi-bought-data-center-chip-201300045.html",
+   "publishDate": "2026-11-30T20:13:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Nidec Mobility and Toyota Industries signed with Onsemi back to back, and neither deal touches the part EV investors usually track.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Top 3 Dividend Stocks To Watch In November 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-201150322.html",
+   "publishDate": "2026-11-30T20:11:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Global markets are wrestling with inflation worries and frequent central bank rate moves, so regular income is back in the spotlight for many investors. Reliable cash payouts can feel like a financial anchor when prices, currencies and headlines keep shifting. This article looks at a small group of companies that currently offer dividend yields above 3%, and highlights three options from that universe. The three stocks highlighted here offer a compelling starting point if you want exposure to...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "ESCO Technologies (ESE) Raises Guidance Despite Uneven Orders and Defense Stock Weakness",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/esco-technologies-ese-raises-guidance-201141354.html",
+   "publishDate": "2026-11-30T20:11:41+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tributary Capital Management released its Q3 2026 investor letter, titled “Small Cap Equity Strategy”. A copy of the letter can be downloaded here. Tributary Capital Management’s Small Cap Equity Strategy declined 5.4% net of fees in the third quarter of 2026, outperforming the Russell 2000’s 7.2% loss but slightly underperforming the Russell 2000 Value Index, […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "CONMED (CNMD) Draws Takeover Interest as Investors React to Quarterly Results",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/conmed-cnmd-draws-takeover-interest-201032807.html",
+   "publishDate": "2026-11-30T20:10:32+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Tributary Capital Management released its Q3 2026 investor letter, titled “Small Cap Equity Strategy”. A copy of the letter can be downloaded here. Tributary Capital Management’s Small Cap Equity Strategy declined 5.4% net of fees in the third quarter of 2026, outperforming the Russell 2000’s 7.2% loss but slightly underperforming the Russell 2000 Value Index, […]",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}
