@@ -58,6 +58,7 @@ from pathlib import Path
 
 from . import backfill as BF
 from . import store as S
+from .clock import eod_flat, session_close
 
 ROOT = Path(__file__).resolve().parents[2]
 LAB = ROOT / "live_lab_data"
@@ -66,6 +67,16 @@ MIN_CHECKS = 20     # fewer checkable exits than this cannot vouch for a replay
 MATCH_MINUTES = 1
 RTH_OPEN, RTH_CLOSE = dt.time(9, 30), dt.time(16, 0)
 LAST_JOIN = dt.time(15, 54)      # a deferred position joining later would miss the 15:55 flatten
+
+
+def _close(day: dt.date) -> dt.datetime:
+    """The session's end on `day` -- 13:00 on a scheduled half day (amendment 2026-11-30)."""
+    return dt.datetime.combine(day, session_close(day))
+
+
+def _last_join(day: dt.date) -> dt.datetime:
+    """One minute before the day's flatten: LAST_JOIN on a full day, 12:54 on a half day."""
+    return dt.datetime.combine(day, eod_flat(day)) - dt.timedelta(minutes=1)
 TICK = dt.timedelta(minutes=1)
 GAP_RE = re.compile(r"between (\d\d:\d\d:\d\d) and (\d\d:\d\d:\d\d)")
 ARM_DIR = {"options": LAB, "shares": LAB / "shares"}
@@ -105,7 +116,7 @@ def find_gaps(arm_dir: Path, day: dt.date) -> list[tuple[dt.datetime, dt.datetim
             merged[-1][1] = max(merged[-1][1], b)
         else:
             merged.append([a, b])
-    open_, close = (dt.datetime.combine(day, t) for t in (RTH_OPEN, RTH_CLOSE))
+    open_, close = dt.datetime.combine(day, RTH_OPEN), _close(day)
     return [(a, b) for a, b in merged if a < close and b > open_]
 
 
@@ -232,7 +243,7 @@ def affected(trades: list[dict], gaps) -> dict[int, tuple]:
                 out[i] = g
                 break
         else:
-            if x.time() >= RTH_CLOSE or "stale_mark" in str(t.get("exit_reason")):
+            if x.time() >= session_close(x.date()) or "stale_mark" in str(t.get("exit_reason")):
                 out[i] = (x, x)
     return out
 
@@ -271,11 +282,11 @@ def _drive(lab, clock, day, tick_fn, flatten_reason, deferred):
     their entry would let a vendor-revised bar exit them earlier than live did -- a
     'recovery' that contradicts the record it is meant to complete."""
     t = dt.datetime.combine(day, RTH_OPEN) + BF.TICK_OFFSET
-    close = dt.datetime.combine(day, RTH_CLOSE)
+    close = _close(day)
     # CORRECTED 2026-10-08: a position due to join at or after 16:00 (a live exit after the
     # close, or a stranded book managed past 15:55) never entered the book, was never
     # flattened, and always came back "not replayable". It joins by LAST_JOIN instead.
-    last = dt.datetime.combine(day, LAST_JOIN)
+    last = _last_join(day)
     while t < close:
         clock.now = t
         if hasattr(lab, "_chain_cache"):
@@ -376,7 +387,7 @@ def replay_shares(day: dt.date, trades: list[dict], arm_dir: Path,
         t = next((x for x in trades if x["signal_id"] == sid), None)
         if t is None:
             continue
-        clock.now = dt.datetime.combine(day, SR.EOD_FLAT) + TICK + BF.TICK_OFFSET
+        clock.now = dt.datetime.combine(day, eod_flat(day)) + TICK + BF.TICK_OFFSET
         q = lab.feed.stock_quote(t["symbol"])
         if q is None:
             continue
@@ -486,7 +497,7 @@ def recover(day: dt.date, arm: str, write: bool = False, lab_dir: Path | None = 
     trades = [t for t in _jsonl(arm_dir / "trades.jsonl") if t["entry_ts"][:10] == day.isoformat()]
     suspends = find_gaps(arm_dir, day)
     caught_up = catchup_windows(arm_dir, day)
-    open_, close = (dt.datetime.combine(day, x) for x in (RTH_OPEN, RTH_CLOSE))
+    open_, close = dt.datetime.combine(day, RTH_OPEN), _close(day)
     gaps = [(max(a, open_), min(b, close)) for g in suspends for a, b in uncovered(g, caught_up)
             if a < close and b > open_]
     hit = affected(trades, gaps)
@@ -613,7 +624,7 @@ GRADE_OF = {"recovered": "exact", "recovered_approximate": "approximate", "estim
 def _day_gaps(arm_dir: Path, day: dt.date) -> list[tuple]:
     """The day's unmanaged stretches, exactly as recover() computes them."""
     caught_up = catchup_windows(arm_dir, day)
-    open_, close = (dt.datetime.combine(day, x) for x in (RTH_OPEN, RTH_CLOSE))
+    open_, close = dt.datetime.combine(day, RTH_OPEN), _close(day)
     return [(max(a, open_), min(b, close)) for g in find_gaps(arm_dir, day)
             for a, b in uncovered(g, caught_up) if a < close and b > open_]
 

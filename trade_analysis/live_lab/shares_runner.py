@@ -47,7 +47,7 @@ import sys
 import time
 from pathlib import Path
 
-from .clock import now_et, today_et
+from .clock import eod_flat, now_et, session_close, today_et
 from .feed import (UPSTREAM_WAIT_SEC, FeedOutage, ThetaLiveFeed,
                    UpstreamUnreachable)
 from .lock import SingleInstance
@@ -319,7 +319,7 @@ class SharesLab:
                     time.sleep(self.poll_idle)
                     continue
                 now = now_et()
-            if now.time() >= RTH_CLOSE:
+            if now.time() >= session_close(day):
                 break
             try:
                 self._tick(now, day)
@@ -490,7 +490,7 @@ class SharesLab:
                             reason = "trail"
                     except Exception:                        # noqa: BLE001
                         pass
-            if reason is None and bar["ts"].time() >= EOD_FLAT:
+            if reason is None and bar["ts"].time() >= eod_flat(bar["ts"].date()):
                 reason = "eod"
             if reason:
                 self._close(p, quote, now, reason)
@@ -624,7 +624,7 @@ class SharesLab:
         # 76.66, 6.2% below entry, on a day XLP did not fall 6% -- -$1,254 that described a
         # laptop lid, not a rule. After RTH_CLOSE the last in-session NBBO is used and the
         # row is flagged; gap_recovery.py then resolves the real exit from history.
-        after_close = now.time() >= RTH_CLOSE
+        after_close = now.time() >= session_close(now.date())
         for p in list(self.open_pos):
             quote = None
             r = reason

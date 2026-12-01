@@ -183,3 +183,70 @@ never mixes it into the prospective record).
 - It is computed after the fact, so the decision-before-price guarantee in §1 does not
   hold for it, however faithfully the code path is reused.
 - It exists to show what the new config would have done, not to shorten the clock.
+
+## Amendment 2026-11-30 — a scheduled half day ends at 13:00
+
+Appended, never substituted. Approved by the owner 2026-11-30. Written before any session
+has run under it; the first one it touches is Thursday 2026-12-24.
+
+**What changes.** On a scheduled NYSE 13:00 close the session is three hours shorter, and
+every rule tied to the close moves three hours earlier with it. Nothing else moves.
+
+| rule | full session | scheduled half day |
+|---|---|---|
+| end-of-day flatten | 15:55 | **12:55** |
+| options: last moment a new entry is taken | before 15:55:00 | before **12:55:00** (`past_eod_flat` after it) |
+| loop ends, no further ticks | 16:00 | **13:00** |
+| a position still open at the bell | closed on its last in-session mark, flagged `_after_close_mark`, never a fresh quote | the same, from **13:00** |
+| supervisor: an arm exiting is a normal end, not a crash | from 15:55, backstop 16:10 | from **12:55**, backstop **13:10** |
+| supervisor: too late in the day to start the arms | from 15:30 | from **12:30** |
+| recovery (`catchup`, `gap_recovery`, `stranded`) | replays to 16:00, estimates at the 15:55 flatten | replays to **13:00**, estimates at the **12:55** flatten |
+
+Which days: the day after Thanksgiving, and July 3 and December 24 when they fall Monday to
+Thursday. They come from a rule (`nyse_calendar.early_close`), not a table, so no year has
+to be typed in. That is one to three sessions a year. An unscheduled early close is not
+covered; the shares arm's no-bar detector is still the only thing that sees one.
+
+One function holds this: `clock.session_close(day)`, with `clock.eod_flat(day)` five
+minutes before it. Both arms, the options position clock exit, the supervisor and the
+recovery tools read it instead of holding 16:00 and 15:55 as constants.
+
+**Why.** 2026-11-27 was the first half day in the lab's life and neither arm knew.
+- The shares arm finds a half day by noticing no bar for 12 minutes. It took **8 entries at
+  13:00:06**, six seconds after the bell, one with a 4.5% spread, and flattened **26
+  positions at 13:13:12 on after-hours quotes**: XLY 5.4% below the 13:00 close, XLI 4.5%
+  above it, XLP 4.0% below. The day reads −$7,160. Re-priced at the public 13:00 close with
+  the 8 after-bell entries removed it is about −$3,275, so about $3,885 of the recorded
+  loss was produced by the clock, not by any setup.
+- The options arm ran on to 16:00 over a dead tape (691 stale-quote rows after 13:00). Its six open
+  puts were marked at a bid of 0 to 1 cent at 13:00:06; they were out of the money at the
+  bell, so that is what expiry paid and those rows are right.
+- The supervisor read the shares arm's 13:13 exit as a crash before the close, restarted
+  it, and the ledger labelled the day PARTIAL for 13:13 to 13:19, when there was no market.
+
+**What does not change.**
+- Every setup definition, the three strike arms, fees, caps, the fill rule and the family
+  of 15 are byte-identical. **Both config hashes are unchanged** (`ccd00ac71f8243e9`
+  options, `7c6414fc549315f3` shares; tested in `six_lines_setup_test`). The shares hash
+  covers `eod_flat: 15:55:00`, which still describes every full session.
+- The counters do not reset and no session is excluded. **2026-11-27 stays in the record as
+  it was traded.** Section 5 forbids removing a day, and a bad clock is not an exception to
+  it. Its rows are not edited; the after-bell rows are identifiable by `entry_ts` or
+  `exit_ts` at or after 13:00 on that date.
+- **Dated, not retroactive.** `clock.EARLY_CLOSE_RULE_FROM = 2026-11-30`. Anything that
+  replays or re-reads 2026-11-27 sees the 16:00 rule it ran under.
+- On a full session nothing moves by a second. `early_close_rule_test` pins both
+  directions: 14 tests that fail on the code of 2026-11-27, 4 that hold a full day still.
+
+**Stated before any session under it, so none of it can be discovered later.**
+- The shares arm has no entry cutoff at the flatten on a full day and gets none here. A
+  signal on the 12:55 to 12:58 bars can still open a position that the next bar closes, as
+  one on the 15:55 to 15:58 bars does now (10 of 9,253 live shares trades through
+  2026-11-27, net −$14).
+- The morning after a half day, both arms still take prior-day levels from two sessions
+  back, because `session.build_warmup` drops any session under 300 bars. Every replay does
+  the same. Not changed here.
+- The replay (`backfill.py`) still skips half days, as it always has. A live half day
+  therefore has no replay counterpart, and the news_arms replays stay reproducible.
+- There is no prior about P&L. This is not a hypothesis. It removes prices that nobody
+  could have traded at the moment the rule intended.

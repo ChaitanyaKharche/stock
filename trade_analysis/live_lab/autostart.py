@@ -44,7 +44,7 @@ import threading
 import time
 from pathlib import Path
 
-from .clock import now_et
+from .clock import now_et, session_close
 from .clockcheck import ClockWatch
 from .feed import UPSTREAM_WAIT_SEC, FeedOutage, ThetaLiveFeed
 from . import ledger
@@ -95,6 +95,28 @@ RUNNER_DONE_AFTER = dt.time(15, 55)  # an exit at/after this is a normal end of 
                                      # sessions (2026-09-01..03).
 HARD_STOP = dt.time(16, 10)          # backstop only: by now a healthy runner has long since
                                      # exited, so anything still alive is wedged
+
+
+def session_end_times(day: dt.date) -> tuple[dt.time, dt.time]:
+    """(done_after, hard_stop) for `day`: RUNNER_DONE_AFTER and HARD_STOP on a full day,
+    and the same two offsets from the 13:00 bell on a scheduled half day.
+
+    On 2026-11-27 the supervisor still held 15:55. The shares arm exited at 13:13, which
+    read as a crash 'before the close', so it was restarted and the day went into the
+    ledger as PARTIAL for a gap that was the market being shut.
+    """
+    return _on_session_clock(day, RUNNER_DONE_AFTER), _on_session_clock(day, HARD_STOP)
+
+
+def _on_session_clock(day: dt.date, t: dt.time) -> dt.time:
+    """`t` as written for a full session, moved three hours earlier on a scheduled half day."""
+    full = dt.time(16, 0)
+    if session_close(day) == full:
+        return t
+    earlier = dt.datetime.combine(day, full) - dt.datetime.combine(day, session_close(day))
+    return (dt.datetime.combine(day, t) - earlier).time()
+
+
 # --- host suspend guard --------------------------------------------------------------
 # 2026-09-10: the host idle-slept at 15:41:57 ET and woke at 17:35:47. The session lost
 # its last 18 minutes, EOD_FLAT never ran, 32 positions were abandoned open and no daily
@@ -352,8 +374,11 @@ def wait_for_open(target: dt.time) -> bool:
     """Sleep until `target` exchange time today. False if that moment has passed."""
     while True:
         now = now_et()
-        if now.time() >= GIVE_UP_AFTER:
-            log(f"it is already {now:%H:%M} ET, past the {GIVE_UP_AFTER:%H:%M} cutoff")
+        # 15:30, or 12:30 on a scheduled half day. Without this the 13:30 to 15:00
+        # invocations on a half day would each start both arms on a shut market.
+        cutoff = _on_session_clock(now.date(), GIVE_UP_AFTER)
+        if now.time() >= cutoff:
+            log(f"it is already {now:%H:%M} ET, past the {cutoff:%H:%M} cutoff")
             return False
         if now.time() >= target:
             return True
@@ -645,8 +670,9 @@ def _session_gaps(day: dt.date, lab_dir) -> list:
     written no host_suspend row that day. A runner that had to catch up is a runner that
     was not running; its own event is evidence enough.
     """
-    from .gap_recovery import catchup_windows, find_gaps, RTH_CLOSE, RTH_OPEN
-    open_, close = (dt.datetime.combine(day, t) for t in (RTH_OPEN, RTH_CLOSE))
+    from .gap_recovery import catchup_windows, find_gaps, RTH_OPEN
+    open_ = dt.datetime.combine(day, RTH_OPEN)
+    close = dt.datetime.combine(day, session_close(day))     # 13:00 on a half day
     out = []
     for d in _arm_dirs(lab_dir).values():
         out += find_gaps(d, day)
@@ -667,7 +693,7 @@ def _needs_recovery(day: dt.date, lab_dir) -> bool:
     for d in dirs:
         for t in _jsonl(d / "trades.jsonl"):
             if str(t.get("entry_ts", "")).startswith(day.isoformat()) and (
-                    str(t.get("exit_ts", ""))[11:16] >= "16:00"
+                    str(t.get("exit_ts", ""))[11:16] >= f"{session_close(day):%H:%M}"
                     or "mark" in str(t.get("exit_reason"))):
                 return True
     return False
@@ -977,6 +1003,7 @@ def supervise(args, day: dt.date, specs=None, child_cls=None, post_open=None) ->
     # only; never sets the clock and never changes what the arms do. Same enable flag as
     # the watchdog, so tests and hand runs stay offline.
     clockwatch = ClockWatch(day, log=log, enabled=bool(getattr(args, "start_terminal", False)))
+    done_after, hard_stop = session_end_times(day)
     while True:
         now = now_et()
         watchdog.check(now)
@@ -999,7 +1026,7 @@ def supervise(args, day: dt.date, specs=None, child_cls=None, post_open=None) ->
         # Past RUNNER_DONE_AFTER we stop RESTARTING, but we do NOT kill: each runner still
         # has to flatten at 15:55, write its daily summary and exit at 16:00. Killing it
         # here loses every position that was open at the close, and the summary with it.
-        if now.date() != day or now.time() >= HARD_STOP:
+        if now.date() != day or now.time() >= hard_stop:
             if alive:
                 # A runner that has just woken from a host suspend breaks its own loop
                 # (now >= RTH_CLOSE), then flattens and writes its summary in seconds.
@@ -1007,7 +1034,7 @@ def supervise(args, day: dt.date, specs=None, child_cls=None, post_open=None) ->
                 # it mid-recovery -- costing the EOD flatten, 32 positions and the daily
                 # summary. Killing a healthy shutdown is the more expensive mistake, so
                 # wait for it before reaching for terminate().
-                log(f"{now:%H:%M:%S} ET -- past the {HARD_STOP:%H:%M} backstop and "
+                log(f"{now:%H:%M:%S} ET -- past the {hard_stop:%H:%M} backstop and "
                     f"{len(alive)} arm(s) are still alive; giving them "
                     f"{HARD_STOP_GRACE_SEC}s to flatten and write before terminating")
                 deadline = time.monotonic() + HARD_STOP_GRACE_SEC
@@ -1022,7 +1049,7 @@ def supervise(args, day: dt.date, specs=None, child_cls=None, post_open=None) ->
             for ch in children:
                 ch.terminate()
             break
-        if now.time() >= RUNNER_DONE_AFTER:
+        if now.time() >= done_after:
             if alive:
                 _sleep_watched(args.lab_dir, 5)   # let them flatten and write the summary
                 continue

@@ -73,7 +73,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import gap_recovery as G
-from .clock import now_et
+from .clock import eod_flat, now_et
 
 EXIT_MODE = "reconstructed_from_history"
 ESTIMATE_MODE = "estimated_from_history"
@@ -217,13 +217,12 @@ def estimate(arm: str, day: dt.date, positions: list[dict], config_hash=None
     hist, clock, close = _history(day)
     rows, unpriced = [], []
     try:
+        flat = dt.datetime.combine(day, eod_flat(day))     # 15:55, or 12:55 on a half day
         if arm == "shares":
-            from .shares_runner import EOD_FLAT
             # shares closes on the 15:55 BAR, which is admitted at 15:56:02
-            clock.now = dt.datetime.combine(day, EOD_FLAT) + G.TICK + BF.TICK_OFFSET
+            clock.now = flat + G.TICK + BF.TICK_OFFSET
         else:
-            from .runner import EOD_FLAT
-            clock.now = dt.datetime.combine(day, EOD_FLAT) + BF.TICK_OFFSET
+            clock.now = flat + BF.TICK_OFFSET
         at = clock.now
         for p in positions:
             try:

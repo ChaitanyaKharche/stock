@@ -21,6 +21,8 @@ import datetime as dt
 import uuid
 from dataclasses import dataclass, field, asdict
 
+from .clock import eod_flat
+
 FEE_PER_CONTRACT_SIDE = 0.0404      # the trader's real broker rate, measured from his tape
 CONTRACT_MULTIPLIER = 100.0
 EOD_FLAT = dt.time(15, 55)
@@ -114,7 +116,7 @@ class Position:
         return None
 
     def check_clock_exit(self, now: dt.datetime) -> str | None:
-        if now.time() >= EOD_FLAT:
+        if now.time() >= eod_flat(now.date()):     # 15:55, or 12:55 on a half day
             return "eod"
         if self.time_exit_min is not None:
             entered = dt.datetime.fromisoformat(self.entry_ts)

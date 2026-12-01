@@ -27,7 +27,7 @@ import time
 from pathlib import Path
 
 from . import options as opt
-from .clock import now_et, today_et
+from .clock import eod_flat, now_et, session_close, today_et
 from .feed import (UPSTREAM_WAIT_SEC, FeedOutage, ThetaLiveFeed,
                    UpstreamUnreachable)
 from .lock import SingleInstance
@@ -293,7 +293,7 @@ class LiveLab:
                     time.sleep(self.poll_idle)
                     continue
                 now = now_et()
-            if now.time() >= RTH_CLOSE:
+            if now.time() >= session_close(day):
                 break
             try:
                 self._tick(now, day)
@@ -410,7 +410,7 @@ class LiveLab:
                 self.store.write_skip(setup_id=setup.id, config_hash=self.config_hash,
                                       symbol=sym, bar_ts=bar_ts, reason="already_open")
                 continue
-            if now.time() >= EOD_FLAT:
+            if now.time() >= eod_flat(day):
                 self.store.write_skip(setup_id=setup.id, config_hash=self.config_hash,
                                       symbol=sym, bar_ts=bar_ts, reason="past_eod_flat")
                 continue
@@ -568,7 +568,7 @@ class LiveLab:
         # host slept through 15:55 and the shares arm, waking at 16:19, closed two XLP longs
         # at an after-hours bid 6.2% below entry. So after RTH_CLOSE the last in-session
         # mark is used and the row says so; gap_recovery.py then resolves the real exit.
-        after_close = now.time() >= RTH_CLOSE
+        after_close = now.time() >= session_close(now.date())
         for p in list(self.open_pos):
             quote = None
             r = reason

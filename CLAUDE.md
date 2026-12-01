@@ -210,9 +210,17 @@ So:
   - **The morning after a half day, both arms take prior-day levels from two sessions
     back.** `session.build_warmup` and `levels_live` drop any session under 300 bars. Same
     in every replay, so live and replay agree. Preflight now prints a WARN naming the day.
-  - **Next half day: Thursday 2026-12-24**, and 12-28 is the morning after. Making the arms
-    read the calendar (no entries after 12:55, flatten at 12:55) **is a behaviour change to
-    the frozen test and needs a dated amendment; not done, owner's call.**
+  - **Amended 2026-11-30, owner approved: a scheduled half day ends at 13:00.** Flatten
+    12:55, options take no entry from 12:55, both loops stop at 13:00, the supervisor and
+    the recovery tools use the same times. One function, `clock.session_close(day)`. Text in
+    `research/forward_test_preregistration.md` and both `FREEZE.json` files. **Hashes
+    unchanged, no session excluded, 11-27 not re-priced, not retroactive**
+    (`clock.EARLY_CLOSE_RULE_FROM`). `early_close_rule_test.py`: 14 tests fail on the old
+    code, 4 pin that a full day does not move. First session under it: **Thursday
+    2026-12-24**; 12-28 is the morning after. Not covered: unscheduled early closes, the
+    two-sessions-back levels above, and the replay, which still skips half days. The shares
+    arm can still take a one-minute trade on the 12:55 to 12:58 bars, as it does at 15:55
+    on a full day (10 of 9,253 live trades, net −$14).
 - **Per-setup baseline, descriptive, not audited** (`research/setup_baseline_results.md`,
   2026-11-20): over the 2018–2022 shares replay no setup with real volume is positive; on
   options 2020–2022 only IntradayMomentumBoundary is (+$8.6 a session, all from 2022);

@@ -105,6 +105,17 @@
       "what_did_not_change": "The 13 original setup definitions are BYTE-IDENTICAL (tested: six_lines_setup_test). Their trade counters do not reset -- trades under the previous hash keep counting. The two new setups start from zero on 2026-09-25.",
       "family": "m grows 13 -> 15. It only ever grows; the bar rises slightly for every setup, it never falls.",
       "backfill": "A replay of the new config over 2026-08-28..2026-09-24 is kept SEPARATELY under live_lab_backfill/ (outside live_lab_data/, so the nightly archive never mixes it into the prospective record) and is NEVER counted here: it is computed after the fact, so the prospective guarantee does not hold for it."
+    },
+    {
+      "date": "2026-11-30",
+      "by": "research/forward_test_preregistration.md, Amendment 2026-11-30 (owner approved 2026-11-30)",
+      "rule": "On a scheduled NYSE 13:00 close (nyse_calendar.early_close: the day after Thanksgiving; July 3 and December 24 when Monday-Thursday) the session ends at 13:00 and the end-of-day flatten is 12:55. Every rule tied to the close moves three hours earlier; nothing else moves. Held in clock.session_close(day) and clock.eod_flat(day).",
+      "why": "2026-11-27, the first half day in the lab's life: this arm took 8 entries at 13:00:06 and flattened 26 positions at 13:13:12 on after-hours quotes (XLY 5.4% below the 13:00 close, XLI 4.5% above, XLP 4.0% below). The day reads -$7,160; at the public 13:00 close without those 8 entries it is about -$3,275.",
+      "effective_from": "2026-11-30",
+      "first_session_affected": "2026-12-24",
+      "not_retroactive": "clock.EARLY_CLOSE_RULE_FROM = 2026-11-30. 2026-11-27 ran under the 16:00 rule, stays in the record as traded, and is replayed or re-read under that rule. No session is excluded and no row is edited.",
+      "what_did_not_change": "Setup definitions, arms, fees, caps, fill rule and family_size are byte-identical and the config hash is UNCHANGED. Trade counters do not reset. A full session does not move by a second (tested: early_close_rule_test).",
+      "not_covered": "Unscheduled early closes. The morning after a half day still takes prior-day levels from two sessions back (build_warmup drops sessions under 300 bars). backfill.py still skips half days."
     }
   ]
 }

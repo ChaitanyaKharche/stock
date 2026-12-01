@@ -16,12 +16,43 @@ from __future__ import annotations
 import datetime as dt
 from zoneinfo import ZoneInfo
 
+from .nyse_calendar import early_close as _early_close
+
 ET = ZoneInfo("America/New_York")
 
 RTH_OPEN = dt.time(9, 30)
 RTH_LAST_BAR = dt.time(15, 59)
 RTH_CLOSE = dt.time(16, 0)
 EOD_FLAT = dt.time(15, 55)
+# Amendment 2026-11-30 (research/forward_test_preregistration.md). On a scheduled 13:00
+# close the session is three hours shorter and every rule tied to the close moves with it.
+EARLY_CLOSE = dt.time(13, 0)
+EARLY_EOD_FLAT = dt.time(12, 55)
+# Dated, not retroactive: 2026-11-27 ran under the old rule, and anything that replays or
+# re-reads that day (gap_recovery, stranded, the ledger label) must see the rule it ran under.
+EARLY_CLOSE_RULE_FROM = dt.date(2026, 11, 30)
+
+
+def _half_day(day: dt.date) -> bool:
+    return day >= EARLY_CLOSE_RULE_FROM and _early_close(day)
+
+
+def session_close(day: dt.date) -> dt.time:
+    """When the regular session ends on `day`: 13:00 on a scheduled half day, else 16:00.
+
+    2026-11-27 was the first half day in the lab's life. Neither arm knew. The shares arm
+    found out by noticing no bar for 12 minutes: it opened 8 trades at 13:00:06 and
+    flattened 26 positions at 13:13:12 on after-hours quotes up to 5.4% from the close,
+    which put about $3,885 into the day's record that no rule produced. The options arm
+    ran on to 15:55 over a dead tape. Both arms now ask this function instead of holding
+    16:00 as a constant.
+    """
+    return EARLY_CLOSE if _half_day(day) else RTH_CLOSE
+
+
+def eod_flat(day: dt.date) -> dt.time:
+    """The end-of-day flatten on `day`: five minutes before `session_close(day)`."""
+    return EARLY_EOD_FLAT if _half_day(day) else EOD_FLAT
 
 
 def now_et() -> dt.datetime:

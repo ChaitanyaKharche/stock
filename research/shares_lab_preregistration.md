@@ -163,3 +163,21 @@ Same amendment as `forward_test_preregistration.md` (2026-09-25).
   byte-identical to it.
 - The counters of the original setups continue across the change.
 - On shares the six lines are built per symbol from that symbol's own premarket.
+
+### Amendment 2026-11-30 — a scheduled half day ends at 13:00
+
+Same amendment as `forward_test_preregistration.md` (2026-11-30), approved by the owner
+that day. First session it touches: 2026-12-24.
+- On a scheduled NYSE 13:00 close a position exits `eod` on the **12:55 bar** (admitted
+  about 12:56:02) at the live NBBO, the loop stops at **13:00**, and anything still open
+  then closes on the last in-session NBBO, flagged `eod_after_close_mark`.
+- Why: on 2026-11-27 this arm took 8 entries at 13:00:06 and flattened 26 positions at
+  13:13:12 on after-hours quotes. The day reads −$7,160; at the 13:00 close without those 8
+  entries it is about −$3,275.
+- Hash `7c6414fc549315f3` is unchanged. Its `eod_flat: 15:55:00` still describes every full
+  session; the half-day time is derived from the calendar by `clock.eod_flat(day)`.
+- The no-bar detector (`_early_close`, 12 minutes without a bar after 12:30 on a healthy
+  feed) stays as it is, for an early close the calendar does not know about.
+- No entry cutoff is added: as in the last five minutes of a full day, a signal on the
+  12:55 to 12:58 bars can open a position that the next bar closes.
+- 2026-11-27 is not removed or re-priced. Dated from 2026-11-30, not retroactive.

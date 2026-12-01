@@ -45,6 +45,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
+from .clock import session_close
 from .feed import FeedOutage
 
 CATCHUP_AFTER_SEC = 90.0          # longer than any normal poll jitter (5-15s) plus a
@@ -94,7 +95,7 @@ class CatchUp:
         vendor's history is still unreachable, in which case the runner stays frozen."""
         from .backfill import HistoryFeed, SimClock
         r, live, start = self.r, self.r.feed, self.last_good
-        close = dt.datetime.combine(day, RTH_CLOSE)
+        close = dt.datetime.combine(day, session_close(day))   # 13:00 on a half day
         end = min(now, close)
         clock = SimClock()
         hist = HistoryFeed(live, clock, day, disk_cache=False)

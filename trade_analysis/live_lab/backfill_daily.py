@@ -34,11 +34,20 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from .clock import eod_flat
 from .store import DEFAULT_LAB_DIR, LabStore
 
 REASON_UNKNOWN = ("the arm did not reach write_daily; rebuilt from trades.jsonl. "
                   "Cause NOT determinable from the durable record")
 EOD_FLAT_HHMM = "15:55"
+
+
+def _flat_hhmm(day: str) -> str:
+    """The flatten time on `day` (ISO date): EOD_FLAT_HHMM, or 12:55 on a half day."""
+    try:
+        return f"{eod_flat(dt.date.fromisoformat(day[:10])):%H:%M}"
+    except ValueError:
+        return EOD_FLAT_HHMM
 
 
 def diagnose(store: LabStore, day: str) -> tuple[str, dict]:
@@ -76,9 +85,9 @@ def diagnose(store: LabStore, day: str) -> tuple[str, dict]:
     elif end_events:
         reason = (f"session recorded '{end_events[0]}' but no summary was written; "
                   f"rebuilt from trades.jsonl")
-    elif last_activity and last_activity[11:16] < EOD_FLAT_HHMM:
+    elif last_activity and last_activity[11:16] < _flat_hhmm(day):
         reason = (f"the arm stopped producing records at {last_activity[11:19]} ET, "
-                  f"before the {EOD_FLAT_HHMM} flatten; cause not in the record")
+                  f"before the {_flat_hhmm(day)} flatten; cause not in the record")
     else:
         reason = REASON_UNKNOWN
     return reason, evidence
