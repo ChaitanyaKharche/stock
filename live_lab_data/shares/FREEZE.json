@@ -116,6 +116,17 @@
       "not_retroactive": "clock.EARLY_CLOSE_RULE_FROM = 2026-11-30. 2026-11-27 ran under the 16:00 rule, stays in the record as traded, and is replayed or re-read under that rule. No session is excluded and no row is edited.",
       "what_did_not_change": "Setup definitions, arms, fees, caps, fill rule and family_size are byte-identical and the config hash is UNCHANGED. Trade counters do not reset. A full session does not move by a second (tested: early_close_rule_test).",
       "not_covered": "Unscheduled early closes. The morning after a half day still takes prior-day levels from two sessions back (build_warmup drops sessions under 300 bars). backfill.py still skips half days."
+    },
+    {
+      "date": "2026-12-01",
+      "by": "research/forward_test_preregistration.md, Amendment 2026-12-01 (owner approved)",
+      "rule": "The morning after a scheduled half day, the half day is the previous session, on its one-minute bars before 13:00 and only with at least 160 of them: prior-day open/high/low/close, the six lines' yesterday, and the bars that seed the indicators. Held in clock.half_day and clock.half_day_bars.",
+      "why": "Both arms kept only sessions with 300 bars, so the morning after a half day they reached back one session further. The replay of 2026-11-30 read QQQ as gapping +3.44% (real +0.74%) and aimed all 13 Gap_Fade decisions at Wednesday's close.",
+      "effective_from": "half days from 2026-11-30 on (clock.half_day); the first is 2026-12-24",
+      "first_session_affected": "2026-12-28",
+      "not_retroactive": "2026-11-27 is never used as a previous session. 12-01 and 12-02 read 11-25 exactly as before. No session is excluded and no row is edited.",
+      "what_did_not_change": "Setup definitions, arms, fees, caps and the config hash are UNCHANGED. The multi-day baselines (relative volume, IMB sigma, Crabel stretch, 60-minute range average) still use full sessions only. A full session still needs 300 bars (tested: half_day_prior_test).",
+      "not_covered": "Unscheduled early closes. backfill.py still skips half days as trading days."
     }
   ]
 }

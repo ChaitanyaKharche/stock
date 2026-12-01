@@ -181,3 +181,16 @@ that day. First session it touches: 2026-12-24.
 - No entry cutoff is added: as in the last five minutes of a full day, a signal on the
   12:55 to 12:58 bars can open a position that the next bar closes.
 - 2026-11-27 is not removed or re-priced. Dated from 2026-11-30, not retroactive.
+
+### Amendment 2026-12-01 — the morning after a half day, the half day is yesterday
+
+Same amendment as `forward_test_preregistration.md` (2026-12-01), approved by the owner.
+First morning it touches: 2026-12-28.
+- A scheduled half day counts as the previous session on its bars before 13:00 (at least
+  160 of them): prior-day open, high, low and close, the six lines' yesterday, and the
+  indicator seed. Before, all three reached back one session further.
+- Why: the replay of 2026-11-30 read every symbol against Wednesday 11-25. 11 `Gap_Fade`
+  trades here aimed at Wednesday's close; 5 of them had a real gap under the 0.5% minimum.
+- The relative-volume, IMB-sigma, Crabel-stretch and opening-range baselines still use full
+  sessions only. Hash `7c6414fc549315f3` unchanged.
+- Dated: half days from 2026-12-24 on. 2026-11-27 is never used.

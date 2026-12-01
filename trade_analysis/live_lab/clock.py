@@ -33,8 +33,29 @@ EARLY_EOD_FLAT = dt.time(12, 55)
 EARLY_CLOSE_RULE_FROM = dt.date(2026, 11, 30)
 
 
-def _half_day(day: dt.date) -> bool:
+# One-minute bars before 13:00 that a half day must have to count as complete: 77% of its
+# 210, the same share as 300 of a full session's 390.
+EARLY_CLOSE_MIN_BARS = 160
+
+
+def half_day(day: dt.date) -> bool:
+    """A scheduled 13:00 close that the lab runs under the amended clock (2026-11-30 on)."""
     return day >= EARLY_CLOSE_RULE_FROM and _early_close(day)
+
+
+def half_day_bars(bars):
+    """A completed half day's bars before 13:00, or None if there are too few to be all of it.
+
+    Amendment 2026-12-01. A full session needs 300 one-minute bars, as it always has. A
+    half day used to fail that test with 211, so the morning after it both arms reached
+    back a further session: the replay of 2026-11-30 read QQQ as gapping +3.44% when the
+    real gap from Friday's close was +0.74%, and aimed all 13 Gap_Fade trades at
+    Wednesday's close. A half day now counts on its bars BEFORE 13:00 only, so its close is
+    the last regular minute, as a full day's is, and nothing printed after the bell can
+    become yesterday's high or low.
+    """
+    reg = [b for b in bars if b["ts"].time() < EARLY_CLOSE]
+    return reg if len(reg) >= EARLY_CLOSE_MIN_BARS else None
 
 
 def session_close(day: dt.date) -> dt.time:
@@ -47,12 +68,12 @@ def session_close(day: dt.date) -> dt.time:
     ran on to 15:55 over a dead tape. Both arms now ask this function instead of holding
     16:00 as a constant.
     """
-    return EARLY_CLOSE if _half_day(day) else RTH_CLOSE
+    return EARLY_CLOSE if half_day(day) else RTH_CLOSE
 
 
 def eod_flat(day: dt.date) -> dt.time:
     """The end-of-day flatten on `day`: five minutes before `session_close(day)`."""
-    return EARLY_EOD_FLAT if _half_day(day) else EOD_FLAT
+    return EARLY_EOD_FLAT if half_day(day) else EOD_FLAT
 
 
 def now_et() -> dt.datetime:

@@ -230,6 +230,15 @@ So:
     read QQQ as gapping +3.44% (real +0.74%) and SPY +2.10% (real +0.48%). All 13 Gap_Fade
     decisions targeted Wednesday's close and could not reach it (options ATM −$365, shares
     −$139); 5 of the 11 share symbols had a real gap under the setup's 0.5% minimum.
+  - **Amended 2026-12-01, owner approved: the morning after a half day, the half day is
+    yesterday.** Prior-day open, high, low and close, the six lines' yesterday and the
+    indicator seed come from its bars before 13:00 (at least 160). He approved "close, high
+    and low"; the six lines and the seed follow from the same rule and are in, stated in
+    the amendment. **The four multi-day baselines still use full sessions only. Hashes
+    unchanged. Half days from 2026-12-24 on; 11-27 is never used** (`clock.half_day`).
+    `half_day_prior_test.py`: 4 tests fail on the old code, 5 pin what must not move. First
+    morning under it: **2026-12-28**. This replaces "two sessions back" above for dates
+    from then on.
 - **Per-setup baseline, descriptive, not audited** (`research/setup_baseline_results.md`,
   2026-11-20): over the 2018–2022 shares replay no setup with real volume is positive; on
   options 2020–2022 only IntradayMomentumBoundary is (+$8.6 a session, all from 2022);
