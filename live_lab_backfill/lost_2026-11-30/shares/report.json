@@ -1,0 +1,151 @@
+{
+  "days": [
+    {
+      "day": "2026-11-30",
+      "live_n": 0,
+      "live_net": 0,
+      "replay_scope_n": 168,
+      "replay_scope_net": 2279.66,
+      "replay_n": 168,
+      "replay_net": 2279.66,
+      "live_idx_net": 0,
+      "replay_idx_net": -408.27,
+      "replay_other_net": 2687.93,
+      "live_corrected_net": 0,
+      "recon": {
+        "same": {
+          "n": 0,
+          "live": 0.0,
+          "replay": 0.0
+        },
+        "moved": {
+          "n": 0,
+          "live": 0.0,
+          "replay": 0.0
+        },
+        "shifted": {
+          "n": 0,
+          "live": 0.0,
+          "replay": 0.0
+        },
+        "live_only": {
+          "n": 0,
+          "live": 0.0,
+          "replay": 0.0
+        },
+        "replay_only": {
+          "n": 168,
+          "live": 0.0,
+          "replay": 2279.66
+        }
+      }
+    }
+  ],
+  "recon_total": {
+    "same": {
+      "n": 0,
+      "live": 0.0,
+      "replay": 0.0
+    },
+    "moved": {
+      "n": 0,
+      "live": 0.0,
+      "replay": 0.0
+    },
+    "shifted": {
+      "n": 0,
+      "live": 0.0,
+      "replay": 0.0
+    },
+    "live_only": {
+      "n": 0,
+      "live": 0.0,
+      "replay": 0.0
+    },
+    "replay_only": {
+      "n": 168,
+      "live": 0.0,
+      "replay": 2279.66
+    }
+  },
+  "by_setup": {
+    "Crabel_Stretch": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 13,
+      "back_net": 802.99
+    },
+    "Gap_Fade": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 11,
+      "back_net": -138.75
+    },
+    "IntradayMomentumBoundary": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 6,
+      "back_net": 445.74
+    },
+    "MOMO_CHASE": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 27,
+      "back_net": 141.37
+    },
+    "ORB_15min": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 12,
+      "back_net": 52.4
+    },
+    "ORB_5min": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 13,
+      "back_net": 232.72
+    },
+    "PDH_PDL_Breakout": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 13,
+      "back_net": 245.54
+    },
+    "PDH_PDL_FailedBreak": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 1,
+      "back_net": 68.14
+    },
+    "Six_Lines": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 13,
+      "back_net": 17.12
+    },
+    "Six_Lines_NoCap": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 13,
+      "back_net": 307.31
+    },
+    "TTM_Squeeze": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 21,
+      "back_net": 140.31
+    },
+    "VWAP_2sigma_Fade": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 1,
+      "back_net": 20.87
+    },
+    "VWAP_Reclaim": {
+      "live_n": 0,
+      "live_net": 0.0,
+      "back_n": 24,
+      "back_net": -56.08
+    }
+  }
+}
