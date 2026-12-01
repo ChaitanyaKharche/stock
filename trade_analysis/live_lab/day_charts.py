@@ -137,6 +137,7 @@ def prior_session(sym: str, day: dt.date, cache: Path, feed=None, now=None) -> t
     """The most recent earlier weekday with a full market-hours session -- the rule of
     levels_live.LevelsLoader.at_warmup (>= MIN_RTH_BARS). None if a day it needs is
     neither cached nor fetchable."""
+    from .clock import EARLY_CLOSE, half_day, half_day_bars
     d = day
     for _ in range(10):
         d -= dt.timedelta(days=1)
@@ -145,6 +146,10 @@ def prior_session(sym: str, day: dt.date, cache: Path, feed=None, now=None) -> t
         bars = load_bars(sym, d, cache, feed, now)
         if bars is None:
             return None
+        if half_day(d):                  # amendment 2026-12-01, as levels_live does it
+            if half_day_bars(_rth(bars)) is not None:
+                return d, [b for b in bars if b["ts"].time() < EARLY_CLOSE]
+            continue
         if len(_rth(bars)) >= MIN_RTH_BARS:
             return d, bars
     return None

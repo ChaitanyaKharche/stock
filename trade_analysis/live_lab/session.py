@@ -16,6 +16,7 @@ from dataclasses import dataclass, field
 from typing import Sequence
 
 from . import indicators as ind
+from .clock import half_day, half_day_bars
 
 RTH_OPEN = dt.time(9, 30)
 RTH_LAST_BAR = dt.time(15, 59)
@@ -269,11 +270,21 @@ def build_warmup(feed, symbol: str, day: dt.date, prior_days: list[dt.date]) -> 
 
     Nothing here touches `day` itself -- every input is a completed prior session.
     """
+    # `sessions`: FULL sessions only. Every multi-day baseline below is built from these,
+    # exactly as before. `recent`: those plus a scheduled half day (amendment 2026-12-01),
+    # for the two things that mean "the previous session" -- the prior-day open, high, low
+    # and close, and the bars that seed the indicators.
     sessions: dict[dt.date, list[dict]] = {}
+    recent: dict[dt.date, list[dict]] = {}
     for d in prior_days:
         bars = feed.minute_bars(symbol, d)
-        if len(bars) >= 300:
+        if half_day(d):
+            reg = half_day_bars(bars)
+            if reg is not None:
+                recent[d] = reg
+        elif len(bars) >= 300:
             sessions[d] = bars
+            recent[d] = bars
 
     # --- time-of-day cumulative volume baseline (last 20 sessions) ---
     rvol_base: dict[str, list[float]] = {}
@@ -313,9 +324,9 @@ def build_warmup(feed, symbol: str, day: dt.date, prior_days: list[dt.date]) -> 
     or60_avg = (sum(or60) / len(or60)) if or60 else None
 
     prior = None
-    if sessions:
-        d = sorted(sessions)[-1]
-        bars = sessions[d]
+    if recent:
+        d = sorted(recent)[-1]
+        bars = recent[d]
         prior = {
             "date": d,
             "open": bars[0]["open"],
@@ -328,9 +339,9 @@ def build_warmup(feed, symbol: str, day: dt.date, prior_days: list[dt.date]) -> 
     # Aggregated PER SESSION so a 5m bucket never straddles two days.
     prefix_1m: list[dict] = []
     prefix_5m: list[dict] = []
-    for d in sorted(sessions)[-PREFIX_SESSIONS:]:
-        prefix_1m.extend(sessions[d])
-        prefix_5m.extend(aggregate_5m(sessions[d], d))
+    for d in sorted(recent)[-PREFIX_SESSIONS:]:
+        prefix_1m.extend(recent[d])
+        prefix_5m.extend(aggregate_5m(recent[d], d))
 
     return {
         "rvol_cum_by_minute": rvol_cum,

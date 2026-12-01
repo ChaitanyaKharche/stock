@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import datetime as dt
 
+from .clock import EARLY_CLOSE, half_day, half_day_bars
 from .feed import FeedOutage
 from .six_lines import build_six
 
@@ -69,6 +70,15 @@ class LevelsLoader:
                 self._once(sym, "levels_warmup", f"yesterday's extended bars failed: {exc!r}")
                 return False
             rth = [b for b in bars if dt.time(9, 30) <= b["ts"].time() < dt.time(16, 0)]
+            if half_day(d):
+                # Amendment 2026-12-01: a scheduled half day is yesterday. Everything from
+                # 13:00 on is dropped first, so an after-hours print cannot become
+                # "yesterday's market high" (build_six reads market hours as 09:30-16:00).
+                if half_day_bars(rth) is None:
+                    continue
+                self.yday[sym] = [b for b in bars if b["ts"].time() < EARLY_CLOSE]
+                self.yday_date[sym] = d
+                return True
             if len(rth) >= MIN_RTH_BARS:
                 self.yday[sym], self.yday_date[sym] = bars, d
                 return True

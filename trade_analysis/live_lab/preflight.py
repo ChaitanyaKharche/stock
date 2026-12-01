@@ -25,7 +25,7 @@ import subprocess
 import sys
 
 from . import options as opt
-from .clock import is_rth, now_et, offset_hours
+from .clock import EARLY_CLOSE_MIN_BARS, half_day, is_rth, now_et, offset_hours
 from .feed import FeedOutage, ThetaLiveFeed
 from .nyse_calendar import early_close as _early_close
 
@@ -42,8 +42,7 @@ FUTURE_QUOTE_SEC = 5.0            # and anything this far AHEAD of us is clock s
 
 # One-minute bars a completed prior session must have. A full day is 390; a scheduled
 # 13:00 close is 210, and its floor is the same 77% of that.
-FULL_DAY_MIN_BARS = 300
-EARLY_CLOSE_MIN_BARS = 160
+FULL_DAY_MIN_BARS = 300      # EARLY_CLOSE_MIN_BARS (160) lives in clock.py, with the rule it serves
 
 OK, WARN, FAIL = "  [OK]  ", "  [WARN]", "  [FAIL]"
 # Stable token for callers to key on. autostart used to grep the PROSE
@@ -307,13 +306,17 @@ def check_warmup(feed, symbol: str, prior: list[dt.date]) -> list[str]:
 def early_close_note(prior: list[dt.date]) -> list[str]:
     """Say out loud what the arms do the morning after a 13:00 close.
 
-    `session.build_warmup` keeps only sessions with 300 or more bars, so it skips a half
-    day and takes the prior-day open, high, low and close from the session before it.
-    That is the frozen behaviour of both arms and of every replay; this line only makes
-    it visible in the log. Advisory, never a failure.
+    Until the amendment of 2026-12-01 `session.build_warmup` kept only sessions with 300 or
+    more bars, so it skipped a half day and took the prior-day open, high, low and close
+    from the session before it. That is what 2026-11-27 did to 2026-11-30, and what every
+    replay of an earlier year does. A half day from 2026-11-30 on is used as yesterday, on
+    its bars before 13:00. Either way this line says which. Advisory, never a failure.
     """
     if len(prior) < 2 or not _early_close(prior[0]):
         return []
+    if half_day(prior[0]):
+        return [f"{OK} {prior[0]} closed at 13:00: today's prior-day levels and the six "
+                f"lines come from its bars before 13:00"]
     return [f"{WARN} {prior[0]} closed at 13:00: the arms' warmup skips sessions under "
             f"{FULL_DAY_MIN_BARS} bars, so today's prior-day levels come from {prior[1]}"]
 

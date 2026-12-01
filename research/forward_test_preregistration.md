@@ -250,3 +250,57 @@ recovery tools read it instead of holding 16:00 and 15:55 as constants.
   therefore has no replay counterpart, and the news_arms replays stay reproducible.
 - There is no prior about P&L. This is not a hypothesis. It removes prices that nobody
   could have traded at the moment the rule intended.
+
+## Amendment 2026-12-01 — the morning after a half day, the half day is yesterday
+
+Appended, never substituted. Approved by the owner. Written before any session has run
+under it; the first morning it touches is Monday 2026-12-28.
+
+**What changes.** A scheduled half day now counts as "the previous session", on its
+one-minute bars **before 13:00** and only if there are at least 160 of them (of 210; the
+same 77% as 300 of a full session's 390).
+
+| what reads "yesterday" | before | from the half day of 2026-12-24 on |
+|---|---|---|
+| prior-day open, high, low, close (`Gap_Fade`, `PDH_PDL_Breakout`, `PDH_PDL_FailedBreak`, the anchor of `IntradayMomentumBoundary`) | the last session with 300 bars, so two sessions back | **the half day**: close is its 12:59 bar, as a full day's is its 15:59 bar |
+| the six lines' yesterday (premarket and market-hours high and low) | the same, two sessions back | **the half day**, with everything from 13:00 on dropped first |
+| the bars that seed the indicators (the last 2 completed sessions) | full sessions only | the half day is one of the two |
+
+The owner approved "the half day's own close, high and low". The six lines and the
+indicator seed follow from the same rule and are included, stated here so that neither is
+discovered later. With a stale seed the moving averages start the day a whole session's
+move away from the price.
+
+**Why.** Both arms kept only sessions with 300 bars, so the morning after a half day they
+reached back one session further and nothing said so. The session of 2026-11-30 never ran
+(the pre-open check aborted it), but its replay shows what it would have traded on:
+- warm-up took 2026-11-25 as the prior day, and the six lines read 11-25 as yesterday for
+  all 15 symbols;
+- the lab read QQQ as gapping **+3.44%** when the real gap from Friday's close was
+  **+0.74%**, and SPY as +2.10% against a real +0.48%;
+- all **13 `Gap_Fade` decisions** set Wednesday's close as their target. QQQ would have had
+  to fall from 655 to 634. They could only stop out or time out: −$365 on at-the-money
+  options, −$139 on shares;
+- at least 5 of the 11 share symbols that traded it had a real gap under the setup's 0.5%
+  minimum, so those trades should not exist (a sixth, SPY, sits on the line at +0.48%).
+
+**What does not change.**
+- Every setup definition, arm, fee and cap. **Both config hashes are unchanged**
+  (`ccd00ac71f8243e9`, `7c6414fc549315f3`).
+- **The multi-day baselines are still built from full sessions only**: the relative-volume
+  curve (20 sessions), the `IntradayMomentumBoundary` sigma (14), the Crabel stretch (10)
+  and the 60-minute opening-range average (20). A half day's thin holiday tape stays out
+  of all four. Tested: they are identical with and without the half day.
+- A full session still needs 300 bars. The lower floor belongs to scheduled half days only;
+  a full day served 211 bars is skipped, as before.
+- **Dated, not retroactive.** It applies to half days the lab runs under the amended clock
+  (`clock.half_day`, from 2026-11-30), so the first one is 2026-12-24. **2026-11-27 is
+  never used as a previous session.** 12-01 and 12-02 read 11-25 for the indicator seed
+  exactly as they would have, and any replay of an earlier year is unchanged.
+- No session is excluded and no row is edited.
+
+**Tested.** `half_day_prior_test`: 4 tests fail on the code before this amendment, 5 pin
+what must not move. The full suite passes.
+
+**Not covered.** An unscheduled early close. The replay, which still skips half days as
+trading days; from 2026-12-24 a replay does use one as "yesterday", as live does.
