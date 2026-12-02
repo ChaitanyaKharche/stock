@@ -14310,3 +14310,15 @@
 {"seq":728678,"ts":"2026-12-01T11:35:06.463805","kind":"degraded_bar","detail":"1m gap before 11:34","symbol":"DIA"}
 {"seq":729056,"ts":"2026-12-01T11:43:05.699632","kind":"degraded_bar","detail":"1m gap before 11:42","symbol":"DIA"}
 {"seq":730223,"ts":"2026-12-01T12:07:03.794507","kind":"degraded_bar","detail":"1m gap before 12:06","symbol":"DIA"}
+{"seq":743017,"ts":"2026-12-02T09:32:13.372063","kind":"stale_quote","detail":"WMT age=7.7s"}
+{"seq":747655,"ts":"2026-12-02T12:33:38.567345","kind":"host_suspend","detail":"host suspended or clock stepped: 1097s unaccounted between 12:15:15 and 12:33:37 ET -- the lab was NOT running","gap_sec":1096.6,"from_et":"2026-12-02T12:15:15.890490","to_et":"2026-12-02T12:33:37.456998"}
+{"seq":747655,"ts":"2026-12-02T12:33:46.816682","kind":"feed","detail":"HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')","path":"/stock/history/ohlc"}
+{"seq":747656,"ts":"2026-12-02T12:33:46.819722","kind":"catch_up_blocked","detail":"history unreachable, staying frozen: UpstreamUnreachable(\"/stock/history/ohlc failed after 4 attempts: HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')\")"}
+{"seq":747657,"ts":"2026-12-02T12:34:02.123110","kind":"feed","detail":"upstream recovered after 15s and 1 failed call(s)","path":"__recovered__"}
+{"seq":747658,"ts":"2026-12-02T12:34:06.047332","kind":"degraded_bar","detail":"1m gap before 12:15","symbol":"DIA"}
+{"seq":747660,"ts":"2026-12-02T12:34:07.950151","kind":"degraded_bar","detail":"1m gap before 12:21","symbol":"XLY"}
+{"seq":748742,"ts":"2026-12-02T13:37:43.992238","kind":"degraded_bar","detail":"1m gap before 12:15","symbol":"DIA"}
+{"seq":748743,"ts":"2026-12-02T13:37:43.995745","kind":"degraded_bar","detail":"1m gap before 12:21","symbol":"XLY"}
+{"seq":748886,"ts":"2026-12-02T13:40:06.585299","kind":"stale_quote","detail":"XLF age=5.0s"}
+{"seq":749604,"ts":"2026-12-02T13:58:01.964375","kind":"degraded_bar","detail":"1m gap before 13:57","symbol":"XLY"}
+{"seq":750445,"ts":"2026-12-02T14:17:03.109628","kind":"stale_quote","detail":"XLP age=6.2s"}

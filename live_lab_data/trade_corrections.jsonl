@@ -195,3 +195,4 @@
 {"kind": "gap_recovery_run", "day": "2026-11-12", "arm": "options", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-11-12T14:00:20"}
 {"kind": "gap_recovery_run", "day": "2026-11-20", "arm": "options", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-11-20T14:00:21"}
 {"kind": "gap_recovery_run", "day": "2026-11-27", "arm": "options", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-11-27T14:00:12"}
+{"kind": "gap_recovery_run", "day": "2026-12-02", "arm": "options", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-12-02T14:00:24"}

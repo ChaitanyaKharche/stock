@@ -6631,3 +6631,7 @@
 {"seq":26569,"ts":"2026-11-27T15:59:15.051064","kind":"stale_quote","detail":"QQQ age=8.5s"}
 {"seq":26570,"ts":"2026-11-27T15:59:15.607721","kind":"stale_quote","detail":"SPY age=19.1s"}
 {"seq":26571,"ts":"2026-11-27T15:59:47.456794","kind":"stale_quote","detail":"QQQ age=16.1s"}
+{"seq":26347,"ts":"2026-12-02T12:33:37.903139","kind":"host_suspend","detail":"host suspended or clock stepped: 1097s unaccounted between 12:15:15 and 12:33:37 ET -- the lab was NOT running","gap_sec":1096.6,"from_et":"2026-12-02T12:15:15.890490","to_et":"2026-12-02T12:33:37.456998"}
+{"seq":26347,"ts":"2026-12-02T12:33:46.672054","kind":"feed","detail":"HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')","path":"/stock/history/ohlc"}
+{"seq":26348,"ts":"2026-12-02T12:33:46.677971","kind":"catch_up_blocked","detail":"history unreachable, staying frozen: UpstreamUnreachable(\"/stock/history/ohlc failed after 4 attempts: HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')\")"}
+{"seq":26349,"ts":"2026-12-02T12:34:02.528909","kind":"feed","detail":"upstream recovered after 16s and 1 failed call(s)","path":"__recovered__"}

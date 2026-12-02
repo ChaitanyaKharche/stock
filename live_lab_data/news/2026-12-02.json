@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-02",
+ "fetched_at_et": "2026-12-02T07:30:17",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-12-01T16:00:00",
+ "window_to": "2026-12-02T07:30:17.024762",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "How Warren Buffett made his mark on banking",
+   "link": "https://finance.yahoo.com/economy/policy/articles/warren-buffett-made-mark-banking-002900254.html",
+   "publishDate": "2026-12-02T00:29:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Oracle of Omaha’s investment decisions — which spanned from the early 1960s until after the 2008 financial crisis and beyond — played a major role in shaping the banking industry of today.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target",
+   "link": "https://www.investing.com/news/economic-indicators/south-korea-cpi-hits-7mth-low-in-nov-core-cpi-rises-further-above-bok-target-5060081",
+   "publishDate": "2026-12-02T00:28:40+00:00",
+   "source": "www.investing.com",
+   "summary": "- South Korea consumer inflation slowed to its lowest level in seven months in November, although core inflation advanced further above the Bank of Korea’s target. Consumer price index rose 2.7% year-on-year, the weakest pace since April, government data showed on Wednesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Micron Has Deals for Most of Its 2027 HBM Supply. Now It Has to Ramp Up Production",
+   "link": "https://finance.yahoo.com/technology/ai/articles/micron-deals-most-2027-hbm-002834906.html",
+   "publishDate": "2026-12-02T00:28:34+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Our article, Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027 placed Micron Technology, Inc. (NASDAQ:MU) sixth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the largest […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Eaton Is Adding Switchgear Capacity. Can It Keep Pace With Electrical Orders?",
+   "link": "https://finance.yahoo.com/energy/articles/eaton-adding-switchgear-capacity-keep-002756745.html",
+   "publishDate": "2026-12-02T00:27:56+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In our list of Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027, Eaton Corporation plc (NYSE:ETN) ranked seventh. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "GE Vernova’s $9 Billion Grid Deal Could Close in 2027. Its Delivery Schedule Matters Now",
+   "link": "https://finance.yahoo.com/energy/articles/ge-vernova-9-billion-grid-002720381.html",
+   "publishDate": "2026-12-02T00:27:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "For our article Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027, we placed GE Vernova Inc. (NYSE:GEV) eighth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Caterpillar’s 2-Gigawatt Data Center Order Brings a 2027 Execution Test",
+   "link": "https://finance.yahoo.com/technology/ai/articles/caterpillar-2-gigawatt-data-center-002650386.html",
+   "publishDate": "2026-12-02T00:26:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our list of the Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027, and Caterpillar Inc. (NYSE:CAT) ranked ninth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Johnson Controls Targets Double-Digit Organic Growth in 2027, but Its Backlog Must Deliver",
+   "link": "https://finance.yahoo.com/technology/ai/articles/johnson-controls-targets-double-digit-002547140.html",
+   "publishDate": "2026-12-02T00:25:47+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Johnson Controls International plc (NYSE:JCI) ranked tenth in our list of Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trane’s $12.5 Billion Backlog Puts Its Cooling Expansion to the Test",
+   "link": "https://finance.yahoo.com/technology/ai/articles/trane-12-5-billion-backlog-002533822.html",
+   "publishDate": "2026-12-02T00:25:33+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Our article Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027 placed Trane Technologies plc (NYSE:TT) eleventh. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the largest […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cummins Finds a Data Center Growth Engine as Truck Demand Weakens",
+   "link": "https://finance.yahoo.com/technology/ai/articles/cummins-finds-data-center-growth-002457064.html",
+   "publishDate": "2026-12-02T00:24:57+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In our list of Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027, Cummins Inc. (NYSE:CMI) ranked twelfth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Is Carrier Global Corporation Among the Morgan Stanley’s Best Data Center and Memory Stocks To Buy for 2027?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/carrier-global-corporation-among-morgan-002246397.html",
+   "publishDate": "2026-12-02T00:22:46+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Our article, Morgan Stanley’s 13 Best Data Center and Memory Stocks To Buy for 2027, which placed Carrier Global Corporation (NYSE:CARR) thirteenth. Data center developers continue to commit money, but access to electricity increasingly determines when they can put it to work. In its October report, Powering Artificial Intelligence, the International Energy Agency said the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
+   "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html",
+   "publishDate": "2026-12-02T00:22:37+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure. In The Price of Progress, its Wealth Management division questions how much more investors will spend on AI infrastructure […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "NetApp Inc (NTAP) Q2 2027 Earnings Call Highlights: Record Revenue of $2. ...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netapp-inc-ntap-q2-2027-002027778.html",
+   "publishDate": "2026-12-02T00:20:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "AI-generated: NetApp Inc (NTAP) beat guidance with record revenue and EPS, driven by 45% all-flash growth and ~450 AI deals, while raising its full-year outlook on broad-based demand.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nebius-targets-13-billion-2027-001849992.html",
+   "publishDate": "2026-12-02T00:18:49+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Nebius Group N.V. (NASDAQ:NBIS) ranked sixth in our article J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Anthropic Raised $91.6 Billion in Its IPO. Its Compute Bill Is Climbing",
+   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-raised-91-6-billion-001802600.html",
+   "publishDate": "2026-12-02T00:18:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In our list, J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why, Anthropic, PBC (NASDAQ:ANT) placed seventh. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-sees-21-7-billion-001721827.html",
+   "publishDate": "2026-12-02T00:17:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Our latest list, J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why, placed Broadcom Inc. (NASDAQ:AVGO) eighth. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
+   "link": "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us",
+   "publishDate": "2026-12-02T00:16:54+00:00",
+   "source": "www.foxnews.com",
+   "summary": "Armenian Ambassador to Washington Narek Mkrtchyan says Iran could reap economic benefits from the U.S.-backed TRIPP trade corridor on its border.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "AMD’s Data Center Sales Nearly Doubled. Now Helios Has to Scale",
+   "link": "https://finance.yahoo.com/technology/ai/articles/amd-data-center-sales-nearly-001647927.html",
+   "publishDate": "2026-12-02T00:16:47+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We recently published J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. Advanced Micro Devices, Inc. (NASDAQ:AMD) ranked ninth on the list. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/aws-sales-jumped-39-amazon-001534650.html",
+   "publishDate": "2026-12-02T00:15:34+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Amazon.com, Inc. (NASDAQ:AMZN) came in tenth in J.P. Morgan’s AI Playbook for 2027: 10 Stocks to Watch and Why. J.P. Morgan presents a distinct approach to AI investing in its 2027 outlook. While the bank expects AI adoption to grow, it favors companies that can make money from the technology over those supplying the infrastructure. […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Before he died at 96, Warren Buffett was giving away billions faster than ever. He said he needed to ‘step up the pace’",
+   "link": "https://finance.yahoo.com/economy/policy/articles/died-96-warren-buffett-giving-001216250.html",
+   "publishDate": "2026-12-02T00:12:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Oracle of Omaha spent two years warning \"Father Time always wins.\" In his final months, he poured billions into his family's foundations so his kids could finish the job.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘Grateful for all Warren taught us’: Bill Gates, Tim Cook and other leaders remember Warren Buffett",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/grateful-warren-taught-us-bill-001157146.html",
+   "publishDate": "2026-12-02T00:11:57+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Buffett, who died Dec. 1 at 96, built Berkshire Hathaway into No. 7 on the Fortune 500. The CEOs who studied him are paying tribute.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html",
+   "publishDate": "2026-12-02T00:08:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In finance and factor investing, a quality stock is a company with strong, durable fundamentals: high profitability, stable earnings, low financial leverage and strong cash flows. Unlike size, usually measured by market capitalization, or value, often assessed through price-to-book ratios, quality has no single universal formula. It combines characteristics that suggest a business can compound […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says",
+   "link": "https://www.reuters.com/business/autos-transportation/chinese-car-brands-could-take-25-uk-market-share-2027-cox-automotive-says-2026-12-02/",
+   "publishDate": "2026-12-02T00:05:53.910000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Chinese automakers could account for one in four new cars sold in Britain next year as they pursue ​aggressive expansion plans and more brands enter the market, dealer ‌services firm Cox Automotive said on Tuesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/chinese-car-brands-could-25-000540910.html",
+   "publishDate": "2026-12-02T00:05:40+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "LONDON, Dec 2 (Reuters) - Chinese automakers could account for one in four new cars sold in Britain next year ‌as they pursue aggressive expansion plans and more brands enter ‌the market, dealer services firm Cox Automotive said on Tuesday. \"The momentum of the Chinese brands ​in the UK is set to continue,\" said Cox Automotive insight director Philip Nothard.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/resurgent-us-dollar-pushes-fx-000452122.html",
+   "publishDate": "2026-12-02T00:04:52+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Sarupya Ganguly BENGALURU, Dec 2 (Reuters) - The resurgent US dollar is expected to weaken later next year, according to FX forecasters polled by Reuters, although a growing number say the currency",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
+   "link": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward",
+   "publishDate": "2026-12-02T00:03:10+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "A German training initiative offers Namibian youth jobs abroad but raises brain drain concerns.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Warren Buffett, the Oracle of Omaha, dies at 96",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-oracle-omaha-dies-000000263.html",
+   "publishDate": "2026-12-02T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "“You should write your obituary,” Buffett said in 2023, “and then try to figure out how to live up to it.”",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "If you invested $1,000 in Bitcoin, gold on Trump’s Liberation Day, here’s what it’s worth today",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/invested-1-000-bitcoin-gold-000000258.html",
+   "publishDate": "2026-12-02T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Trump’s tariff shock sent investors running for safety. One asset paid off. The other is still underwater.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "LNG Glut Is Coming, But Not For A Few Years",
+   "link": "https://finance.yahoo.com/energy/articles/lng-glut-coming-not-few-000000933.html",
+   "publishDate": "2026-12-02T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "More than 330 billion cubic meters of annual LNG export capacity is set to come online by 2030, potentially tipping the market into oversupply as early as 2028.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dear AutoZone Stock Fans, Mark Your Calendars for December 8",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dear-autozone-stock-fans-mark-234405892.html",
+   "publishDate": "2026-12-01T23:44:05+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "AutoZone’s quarterly numbers are due next week, and analysts are already betting on another quarter of growth.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-investing-titan-appealed-233357028.html",
+   "publishDate": "2026-12-01T23:33:57+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Jonathan Stempel Dec 1 (Reuters) - Warren Buffett, who built Berkshire Hathaway into an extraordinarily successful conglomerate from a middle America perch far from Wall Street, while becoming",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+   "link": "https://www.channelnewsasia.com/business/warren-buffett-investing-titan-who-appealed-masses-dies-96-6597636",
+   "publishDate": "2026-12-01T23:25:39+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Dec 1 : Warren Buffett, who built Berkshire Hathaway into an extraordinarily successful conglomerate from a middle America perch far from Wall Street, while becoming perhaps the world's most famous and admired investor, has died, the company said on Tuesday. He was 96.Buffett had retired as Berkshire's chie",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+   "link": "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/",
+   "publishDate": "2026-12-01T23:24:24.702000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Warren Buffett, who built Berkshire Hathaway into an extraordinarily successful conglomerate from a middle America perch far from Wall Street, while becoming perhaps the world's most famous and admired investor, has died, the company said on Tuesday. He was 96.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Should New Board Appointment Require Action From Construction Partners (ROAD) Investors?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/board-appointment-require-action-construction-232000179.html",
+   "publishDate": "2026-12-01T23:20:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Construction Partners recently appointed Olalekan J. Lawal as an independent Class III director and Audit Committee member, restoring compliance with Nasdaq’s three member independent audit committee requirement after a board vacancy created by Michael H. McKay’s death. Lawal’s background across leveraged finance, corporate treasury and capital markets adds board level expertise in funding, balance sheet structure and acquisition financing at a time when Construction Partners is managing a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump Media & Technology Group (DJT) Clears Debt As Bitcoin Bets Raise The Value Question",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-media-technology-group-djt-231849974.html",
+   "publishDate": "2026-12-01T23:18:49+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Trump Media’s debt repayment reshapes the balance sheet Trump Media & Technology Group (DJT) wiped out its entire US$883.5 million stack of convertible senior secured notes ahead of their 2028 maturity by using Bitcoin-backed financing and cash, immediately reshaping its capital structure. Trump Media & Technology Group’s latest move comes after a sharp reset in the share price, with the stock up 3.54% on a 1-day share price return and 12.02% over 7 days, yet still down 70.23% on a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96",
+   "link": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0",
+   "publishDate": "2026-12-01T23:18:11+00:00",
+   "source": "apnews.com",
+   "summary": "Warren Buffett, the longtime Berkshire Hathaway leader and billionaire philanthropist, has died at 96.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Legendary investor Warren Buffett dies at age 96",
+   "link": "https://finance.yahoo.com/markets/article/legendary-investor-warren-buffett-dies-at-age-96-231642599.html",
+   "publishDate": "2026-12-01T23:16:42+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Warren Buffett, the once-in-a-generation investor whose patience, pithy wisdom, and call for philanthropy made him a symbol of humane capitalism the world over, died on Tuesday at age 96.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+   "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+   "publishDate": "2026-12-01T23:14:34+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "South Korea November inflation +2.7% y/y, below forecast",
+   "link": "https://www.reuters.com/markets/europe/south-korea-november-inflation-27-yy-below-forecast-2026-12-01/",
+   "publishDate": "2026-12-01T23:03:09.419000+00:00",
+   "source": "www.reuters.com",
+   "summary": "South Korea's consumer inflation eased ​to a seven-month low ‌in November, government data showed on Wednesday, coming ​in below market ​expectations.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "South Korea November inflation +2.7% y/y, below forecast",
+   "link": "https://www.channelnewsasia.com/business/south-korea-november-inflation-27-yy-below-forecast-6597591",
+   "publishDate": "2026-12-01T23:02:52+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "SEOUL, Dec 2 : South Korea's consumer inflation eased to a seven-month low in November, government data showed on Wednesday, coming in below market expectations. The consumer price index rose 2.7 per cent from a year earlier, the slowest increase since April, compared with a 2.8 per cent rise in October and a",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "South Korea November inflation softens to 7-month low",
+   "link": "https://www.channelnewsasia.com/business/south-korea-november-inflation-softens-7-month-low-6597591",
+   "publishDate": "2026-12-01T23:02:52+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "SEOUL, Dec 2 : South Korea's consumer inflation eased to a seven-month low in November, government data showed on Wednesday, coming in below market expectations. The consumer price index rose 2.7 per cent from a year earlier, the slowest increase since April, compared with a 2.8 per cent rise in October and a",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "link": "https://finance.yahoo.com/energy/articles/tariffs-taxes-push-battery-prices-230000059.html",
+   "publishDate": "2026-12-01T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
+   "link": "https://finance.yahoo.com/economy/articles/ford-end-german-carmaking-most-230000059.html",
+   "publishDate": "2026-12-01T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Ford will end nearly a century of German car production in mid-2028, cutting 2,300 jobs and incurring up to $2.2 billion in charges.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Morgan Stanley sets a timeline for the next bull run",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sets-timeline-next-224700285.html",
+   "publishDate": "2026-12-01T22:47:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Wall Street’s most closely watched strategist is sending a signal that sideline investors may not want to miss.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump-Lutnick Enterprises Inc.",
+   "link": "https://www.wsj.com/opinion/donald-trump-nvidia-equity-stakes-47f54e75",
+   "publishDate": "2026-12-01T22:27:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The government’s stakes in private companies are risky taxpayer business.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc",
+   "publishDate": "2026-12-01T22:22:00+00:00",
+   "source": "www.marketwatch.com",
+   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Evolve Royalties Announces Closing of Acquisitions of Five Royalty Interests in Québec and New Brunswick",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413496/0/en/evolve-royalties-announces-closing-of-acquisitions-of-five-royalty-interests-in-qu%C3%A9bec-and-new-brunswick.html",
+   "publishDate": "2026-12-01T22:17:21+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Evolve Royalties closes acquisition of five royalties in Québec and New Brunswick, including copper royalties on Gaspé Copper and Red Brook.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+   "link": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+   "publishDate": "2026-12-01T22:14:18+00:00",
+   "source": "www.cnbc.com",
+   "summary": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Alaris Announces $41.4 Million Investment into a New Partner and Appointment of a New Board Member",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413488/0/en/alaris-announces-41-4-million-investment-into-a-new-partner-and-appointment-of-a-new-board-member.html",
+   "publishDate": "2026-12-01T22:06:38+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "NOT FOR DISTRIBUTION IN THE UNITED STATES. FAILURE TO COMPLY WITH THIS RESTRICTION MAY CONSTITUTE A VIOLATION OF UNITED STATES SECURITIES LAW NOT FOR DISTRIBUTION IN THE UNITED STATES. FAILURE TO COMPLY WITH THIS RESTRICTION MAY CONSTITUTE A VIOLATION OF UNITED STATES SECURITIES LAW",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
+   "publishDate": "2026-12-01T22:05:15+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Asian stocks were set to build on their best winning streak since September after a rally in US semiconductor shares lifted sentiment toward the artificial intelligence trade, drawing investors away from the safety of bonds.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Petrus Resources Declares Monthly Dividend for December 2026",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413487/0/en/petrus-resources-declares-monthly-dividend-for-december-2026.html",
+   "publishDate": "2026-12-01T22:05:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "CALGARY, Alberta, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Petrus Resources Ltd. (“Petrus” or the “Company”) (TSX: PRQ) is pleased to confirm that its Board of Directors has declared a monthly dividend in the amount of $0.01 per share payable December 30, 2026, to shareholders of record on December 15, 2026. The dividend is designated as an eligible dividend for Canadian income tax purposes.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trading Day: A story of AI and economic resilience",
+   "link": "https://finance.yahoo.com/economy/articles/trading-day-story-ai-economic-220340043.html",
+   "publishDate": "2026-12-01T22:03:40+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Jamie McGeever ORLANDO, Florida, Dec 1 (Reuters) - US stocks rose strongly on Tuesday as the AI rebound from recent lows continued, while Treasury yields and the dollar leaped higher on the back of",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TRADING DAY A story of AI and economic resilience",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-01/",
+   "publishDate": "2026-12-01T22:00:43.303000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US stocks rose strongly on Tuesday as the AI rebound from recent lows continued, while Treasury yields and the dollar leaped higher on the back of surprisingly strong US job openings and manufacturing figures.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trip.com Group Limited Reports Unaudited Third Quarter of 2026 Financial Results",
+   "link": "https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html",
+   "publishDate": "2026-12-01T22:00:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "SINGAPORE, Dec. 1, 2026 /PRNewswire/ -- Trip.com Group Limited (Nasdaq: TCOM; HKEX: 9961) (\"Trip.com Group\" or the \"Company\"), a leading global one-stop travel service provider of accommodation reservation, transportation ticketing, packaged tours, and corporate travel management, today...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/democratic-congressman-ro-khannas-nvidia-220000256.html",
+   "publishDate": "2026-12-01T22:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Khanna disclosed over 40,000 trades worth $661 million while pushing for a congressional stock trading ban.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+   "link": "https://www.channelnewsasia.com/world/nvidia-and-other-ai-stocks-recover-more-their-losses-wall-streets-winning-streak-hits-3-days-6597466",
+   "publishDate": "2026-12-01T21:55:24+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "NEW YORK: The recovery for tech and AI stocks rolled into another day Tuesday (Dec 1) as they clawed back more of their brutal sell-off.The S&P 500 rose 0.8 per cent and is on its first three-day winning streak since before Halloween, while the strength for stocks tied to the artificial int",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "RGC Resources, Inc. Raises Annual Dividend to $0.91 per Share",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413465/8838/en/rgc-resources-inc-raises-annual-dividend-to-0-91-per-share.html",
+   "publishDate": "2026-12-01T21:50:43+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "ROANOKE, Va., Dec. 01, 2026 (GLOBE NEWSWIRE) -- The Board of Directors of RGC Resources, Inc. (Nasdaq: RGCO), at its meeting on November 30, 2026, declared a quarterly dividend of $0.2275 per share on the Company’s common stock. The indicated annual dividend is $0.91 per share, an increase of $0.04, or 4.6% per share, over the prior annual level. The Company has now increased the annual dividend 23 consecutive years. Paul Nester, CEO of RGC Resources, Inc., stated, “The Board’s decision to increase the annual dividend rate reflects its steady fiscal 2026 earnings and operational performance as well as confirmation of the Company’s strategy to prudently invest in the Roanoke Gas utility and the MVP expansion projects. This dividend increase reflects our commitment to deliver long-term shareholder value.” The dividend will be paid on February 1, 2027 to shareholders of record on January 15, 2027. This is the Company’s 331st consecutive quarterly cash dividend.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+   "publishDate": "2026-12-01T21:45:25+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "A massive position is building in the options market that will pay off handsomely if the Federal Reserve pivots to cutting interest rates as soon as a year from now, even as traders lock in expectations for rate increases in the months ahead.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Jensen Speaks",
+   "link": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4",
+   "publishDate": "2026-12-01T21:38:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, stocks rise and bond yields jump",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks Finish Higher on Resurgence of the AI Trade",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-finish-higher-resurgence-ai-213403307.html",
+   "publishDate": "2026-12-01T21:34:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.81% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.69%. December E-mini S&P futures (ESZ26 ) rose +0.87%, and December E-mini Nasdaq futures...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
+   "link": "https://www.channelnewsasia.com/world/antonio-guterres-un-us-iran-war-deal-6597441",
+   "publishDate": "2026-12-01T21:31:14+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "NEW YORK: United Nations Secretary-General Antonio Guterres on Tuesday (Dec 1) called the US administration's decision to attack Iran in February a \"clear miscalculation\" but said he saw prospects for a deal between the US and Iran to",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise.",
+   "link": "https://finance.yahoo.com/technology/articles/amazons-job-cuts-continue-fresh-212924982.html",
+   "publishDate": "2026-12-01T21:29:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Fewer than 1,000 employees were affected by the latest workforce reductions as Amazon showcases its newest AI and cloud computing technology in Las Vegas.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Vance tells Republicans to 'stop licking our wounds' after losses and to address economic insecurity",
+   "link": "https://abcnews.com/Technology/wireStory/vance-tells-republicans-stop-licking-wounds-after-losses-138579940",
+   "publishDate": "2026-12-01T21:21:12+00:00",
+   "source": "abcnews.com",
+   "summary": "Vice President JD Vance is calling on Republicans to “stop licking our wounds” after deep losses in November’s midterm elections",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Stocks Rise on Continued AI Strength",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33",
+   "publishDate": "2026-12-01T21:20:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "U.S. stocks rose as traders continued a rotation back into artificial-intelligence bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Uniti Group Inc. to Participate at Upcoming Conferences",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413445/35697/en/uniti-group-inc-to-participate-at-upcoming-conferences.html",
+   "publishDate": "2026-12-01T21:15:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "LITTLE ROCK, Ark., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Uniti Group Inc. (“Uniti”) (Nasdaq: UNIT) announced today that senior leaders of Uniti are scheduled to participate at the following upcoming conferences:",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Top 3 Dividend Stocks To Watch In December 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-211354803.html",
+   "publishDate": "2026-12-01T21:13:54+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Interest rates are still in focus, with central banks in the US, UK and eurozone all weighing more moves after recent inflation data and policy comments. Cash in a savings account looks tempting again. At the same time, dependable dividend payers can offer something different: regular cash flow that does not depend on predicting the next rate decision. This article highlights three higher yielding companies with payouts above 3% that our screen flags as relatively well supported and...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Euro Zone Software Stocks Retail Investors Are Watching as Rate Cuts Come Closer",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-euro-zone-software-stocks-211311693.html",
+   "publishDate": "2026-12-01T21:13:11+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Euro zone inflation is cooling just as interest rates look closer to a peak, and that mix is quietly reshaping how growth stocks are valued. With core prices at 2.1% and markets hinting at fewer hikes ahead, rate sensitive shares could see sentiment shift fast. This article walks through three euro zone growth stocks exposed to this backdrop to help you decide whether they belong on your watchlist right now. The three stocks covered below are only a small sample of the idea, and the full...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Is Largest Ever Defence Contract Altering The Investment Case For Babcock (LSE:BAB)?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/largest-ever-defence-contract-altering-211106364.html",
+   "publishDate": "2026-12-01T21:11:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Babcock International Group disclosed a long term Gateway Agreement with the UK Ministry of Defence worth £8.7b, covering submarine support, maintenance, technical and naval base services at Devonport and Clyde for an initial 5 year term from December 2026. The framework secures an £8b contract backlog, safeguards about 8,500 nuclear defence roles and supports 3,000 new jobs plus over £500m of projected social value, tying Babcock’s operations closely to the UK Submarine Enterprise for up to...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Boston Scientific announces completion of $3 billion and €4.25 billion offerings of senior notes",
+   "link": "https://www.prnewswire.com/news-releases/boston-scientific-announces-completion-of-3-billion-and-4-25-billion-offerings-of-senior-notes-302954536.html",
+   "publishDate": "2026-12-01T21:10:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "MARLBOROUGH, Mass., Dec. 1, 2026 /PRNewswire/ -- Boston Scientific Corporation (the \"Company\") (NYSE: BSX) announced today that it has completed a public offering of $3,000,000,000 aggregate principal amount of U.S. dollar-denominated notes (the \"USD Offering\"), consisting of...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Vance tells Republicans to ‘stop licking our wounds’ after losses and to address economic insecurity",
+   "link": "https://apnews.com/article/vance-republicans-2028-affordability-iran-ai-nvidia-aec4382c0da9dab773de9c4e0b534a5a",
+   "publishDate": "2026-12-01T21:08:55+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+   "link": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman",
+   "publishDate": "2026-12-01T21:06:24+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "ADC Therapeutics Announces New Employee Inducement Grant",
+   "link": "https://www.prnewswire.com/news-releases/adc-therapeutics-announces-new-employee-inducement-grant-302953085.html",
+   "publishDate": "2026-12-01T21:05:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "LAUSANNE, Switzerland, Dec. 1, 2026 /PRNewswire/ -- ADC Therapeutics SA (NYSE: ADCT), a commercial-stage global leader and pioneer in the field of antibody drug conjugates (ADCs), today announced that the Company has made a grant of options to purchase an aggregate of 156,000 of the...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results",
+   "link": "https://www.prnewswire.com/news-releases/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results-302953956.html",
+   "publishDate": "2026-12-01T21:05:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "Third quarter fiscal 2027 total revenue of $781.7 million, up 24% year-over-year Atlas revenue up 29% year-over-year in the third quarter fiscal 2027 EA & other revenue up 10% year-over-year in the third quarter fiscal 2027 Raising full year fiscal 2027 guidance due to strength in Atlas...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TechPrecision Corporation Announces Receipt of Nasdaq Compliance Deficiency Notice; Expects Deficiency to Be Cured with Filing of Form 10-Q Before Upcoming Earnings Call",
+   "link": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/techprecision-corporation-announces-receipt-of-nasdaq-compliance-defic-1548111",
+   "publishDate": "2026-12-01T21:05:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "TechPrecision Corporation (NASDAQ:TPCS) (\"TechPrecision\" or \"the Company\") today announced that on November 25, 2026, the Company received a notice (the \"Notice\") from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\"Nasdaq\") stating that the Company is not in compliance with Nasdaq Listing Rule 5250(c)(1) (the \"Timely Filing Requirement\"), which requires companies listed on Nasdaq to timely file all periodic reports with...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "EastGroup Properties Announces CEO Succession Plan",
+   "link": "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-ceo-succession-plan-302954533.html",
+   "publishDate": "2026-12-01T21:05:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "President Reid Dunbar to Succeed Marshall Loeb as Chief Executive Officer, Effective June 30, 2027 JACKSON, Miss., Dec. 1, 2026 /PRNewswire/ -- EastGroup Properties, Inc. (NYSE: EGP) (the \"Company\", \"we\", \"our\", \"us\" or \"EastGroup\") announced today the appointment of Reid Dunbar,...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cerence AI's FY26 Revenue Grows 24% and Operating Cash Flow Climbs 43%; FY27 Guides Continued Revenue Growth, GAAP Profitability and Net Cash",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413431/0/en/cerence-ai-s-fy26-revenue-grows-24-and-operating-cash-flow-climbs-43-fy27-guides-continued-revenue-growth-gaap-profitability-and-net-cash.html",
+   "publishDate": "2026-12-01T21:05:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Cerence Inc. today reported financial results for the fourth quarter and fiscal year 2026 ended September 30, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "nCino Reports Third Quarter Fiscal Year 2027 Financial Results",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413426/0/en/ncino-reports-third-quarter-fiscal-year-2027-financial-results.html",
+   "publishDate": "2026-12-01T21:05:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "WILMINGTON, N.C., Dec. 01, 2026 (GLOBE NEWSWIRE) -- nCino, Inc. (NASDAQ: NCNO), the platform for agentic AI banking, today announced financial results for the third quarter of fiscal year 2027, ended October 31, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TSMC vs ASML: which chip stock offers better value",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html",
+   "publishDate": "2026-12-01T21:01:04+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- On every valuation yardstick, Taiwan Semiconductor ADR (TSM) looks cheaper than ASML Holding NV ADR (ASML). That’s despite TSM’s faster revenue growth. ASML is the better cash-generator, but it comes with a policy-risk overhang.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Capital Southwest Announces Quarterly Regular Dividend for the Quarter Ending March 31, 2027 and Quarterly Supplemental Dividend Payable on March 31, 2027",
+   "link": "https://www.globenewswire.com/news-release/2026/12/01/3413418/8276/en/capital-southwest-announces-quarterly-regular-dividend-for-the-quarter-ending-march-31-2027-and-quarterly-supplemental-dividend-payable-on-march-31-2027.html",
+   "publishDate": "2026-12-01T21:01:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "DALLAS, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Capital Southwest Corporation (“Capital Southwest” or the “Company”) (Nasdaq: CSWC), an internally managed business development company focused on providing flexible financing solutions to support the acquisition and growth of middle market businesses, is pleased to announce that its Board of Directors has declared a quarterly regular dividend of $0.58 per share, of which $0.1934 per share will be paid monthly for each of January, February, and March 2027 and a quarterly supplemental dividend of $0.06 per share payable in March 2027, each of which is detailed in the table below.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
+   "link": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html",
+   "publishDate": "2026-12-01T21:00:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "HOUSTON, Dec. 1, 2026 /PRNewswire/ -- Shell has completed the previously announced agreement to increase its equity in Tri Star Energy, LLC, from 33% to 100%. The acquisition strengthens Shell's company-owned mobility and convenience retail presence in the US, adding 320 fuel and...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Will Kevin Warsh ruin Christmas?",
+   "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4",
+   "publishDate": "2026-12-01T21:00:00+00:00",
+   "source": "www.ft.com",
+   "summary": "Could a Federal Reserve rate increase trigger another market selloff?",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
+   "link": "https://finance.yahoo.com/energy/articles/record-diesel-prices-quietly-squeezing-210000523.html",
+   "publishDate": "2026-12-01T21:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "While diesel expenses have nearly doubled for some completions, Permian Basin natural gas frequently trades near or below zero, creating a massive cost advantage for producers with gas-fired gear.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks set for 2027 re-rating as Fed hawkishness nears peak - SocGen",
+   "link": "https://seekingalpha.com/news/4678312-stocks-set-for-2027-re-rating-as-fed-hawkishness-nears-peak-socgen",
+   "publishDate": "2026-12-01T20:59:09+00:00",
+   "source": "seekingalpha.com",
+   "summary": "Societe Generale's Manish Kabra expects U.S. stocks to re-rate after the Fed's final hike in March 2027; SocGen projects the S&P 500 at 7,300-8,900.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gold vs Bitcoin: which asset offers better value after the selloff",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-bitcoin-asset-offers-205448071.html",
+   "publishDate": "2026-12-01T20:54:48+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Neither looks cheap in a clean sense, but both have been sold hard. As of Dec 1, 2026, 3:22 PM EST, Gold Futures (GC) trades at $3,639.25. Bitcoin (BTC/USD) trades at $60,562.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Job openings exceed forecasts, countering fear of ‘AI Jobspocalypse’",
+   "link": "https://finance.yahoo.com/economy/articles/job-openings-exceed-forecasts-countering-205024931.html",
+   "publishDate": "2026-12-01T20:50:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Employers seek “workers who can use AI to address bread and butter business problems,” according to Bill Adams, chief U.S. economist at Fifth Third Commercial Bank.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dear Petco Stock Fans, Mark Your Calendars for December 8",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dear-petco-stock-fans-mark-204817310.html",
+   "publishDate": "2026-12-01T20:48:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "As Petco approaches its Q3 earnings, should investors buy, hold, or stay on the sidelines?",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Best Undervalued Stocks To Buy Now",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-undervalued-stocks-buy-204737311.html",
+   "publishDate": "2026-12-01T20:47:37+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published 10 Best Undervalued Stocks To Buy Now. You can find the top 5 stocks below. Stock prices have pulled back significantly amid heightened market volatility, economic uncertainty, and changing investor sentiment. Following the recent artificial intelligence (AI) stock sell-off and broader market volatility, opportunities are increasingly cropping up in companies whose share […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Reasons Why Bonds Look Better Than Stocks Over the Long Term",
+   "link": "https://finance.yahoo.com/markets/options/articles/3-reasons-why-bonds-look-204631938.html",
+   "publishDate": "2026-12-01T20:46:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Locking in rates of roughly 5% with potential upside beyond that is a pretty easy call.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Moody’s affirms GM’s Baa2 rating, revises outlook to positive on profit trajectory",
+   "link": "https://www.investing.com/news/stock-market-news/moodys-affirms-gms-baa2-rating-revises-outlook-to-positive-on-profit-trajectory-5059521",
+   "publishDate": "2026-12-01T20:40:22+00:00",
+   "source": "www.investing.com",
+   "summary": "- Moody’s Ratings revised its credit outlook for General Motors Company (NASDAQ:GM) to positive from stable on Tuesday, signaling growing confidence in the automaker’s ability to expand profit margins and maintain balance-sheet discipline despite persistent industry headwinds.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US Economic Strength and Higher T-Note Yields Boost the Dollar",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-economic-strength-higher-t-203332726.html",
+   "publishDate": "2026-12-01T20:33:32+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The dollar index (DXY00 ) rallied to a 1.75-year high on Tuesday and finished up +0.31%. The dollar rose on Tuesday’s better-than-expected US economic news on Oct JOLTS job openings, Nov ISM manufacturing, and Oct construction spending. Also, Tuesday’s +4% jump in WTI crude oil has raised inflation expectations that...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "From Harlem to Dearborn to Newport Beach, Getting Deals Done Asks Who Gets to Build American Wealth",
+   "link": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/from-harlem-to-dearborn-to-newport-beach-getting-deals-done-asks-1548141",
+   "publishDate": "2026-12-01T20:30:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Can we bring communities together to build wealth from the bottom up Yes, we can. That is the point of America. We are at our best when a country as varied and enterprising as ours puts its talent to work together. The American Dream gets bigger every time a neighborhood business takes on another apprentice, a family builds something it can pass down, or a founder raises enough capital to fill an order to grow his business to a small or medium...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A $36B Hole for Crypto Companies With No Easy Way Out",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-01/a-36b-hole-for-crypto-companies-with-no-easy-way-out-video",
+   "publishDate": "2026-12-01T20:27:49+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Bloomberg’s Teresa Xie joins Scarlet Fu and Tim Stenovec on “Bloomberg Crypto.” The decline of a once-popular vehicle for getting access to digital assets through the stock market is only intensifying with the latest downturn in Bitcoin and other cryptocurrencies. The 10 largest publicly traded digital-asset treasury firms, or DATs, are sitting on around $36 billion in combined unrealized losses as of November 28th. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "'Gut check': How will the stock market end 2026? Analysts weigh in",
+   "link": "https://abcnews.com/Business/gut-check-stock-market-end-2026-analysts-weigh/story?id=138564868",
+   "publishDate": "2026-12-01T20:25:44+00:00",
+   "source": "abcnews.com",
+   "summary": "Markets declined for the third consecutive month in November.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "'Gut check': How will the stock market end 2026? Analysts weigh in",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/gut-check-stock-market-end-202544863.html",
+   "publishDate": "2026-12-01T20:25:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Markets declined for the third consecutive month in November.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Macy's expected to deliver sixth straight quarter of sales growth, boosted by luxury",
+   "link": "https://finance.yahoo.com/markets/stocks/article/macys-expected-to-deliver-sixth-straight-quarter-of-sales-growth-boosted-by-luxury-202331849.html",
+   "publishDate": "2026-12-01T20:23:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Wall Street has high hopes for the department store retailer as consumers keep shopping even though they feel their dollars stretch.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Elon Musk is giving kids SpaceX shares. How to get them",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-giving-kids-spacex-202311308.html",
+   "publishDate": "2026-12-01T20:23:11+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Elon Musk is giving kids SpaceX shares through Trump Accounts. Here’s what parents need to know to claim an account and get the stock.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/whats-more-likely-bitcoin-2027-202301140.html",
+   "publishDate": "2026-12-01T20:23:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The digital currency is proving to be highly volatile and difficult to predict.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Denison Mines Corp. (DNN) Is Down Sharply: Why Investors Should Watch It for 2027",
+   "link": "https://finance.yahoo.com/energy/articles/denison-mines-corp-dnn-down-202109185.html",
+   "publishDate": "2026-12-01T20:21:09+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published our list, 10 Best Nuclear Power Stocks to Buy for 2027, and Denison Mines Corp. ranked 8th on this list. The nuclear power industry is gaining momentum as governments and utilities increasingly turn to nuclear energy to meet rising electricity demand. Growing electricity consumption from artificial intelligence data centers has also strengthened […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Your Net Worth Stacks Up Against Other Retirees",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/net-worth-stacks-against-other-202000413.html",
+   "publishDate": "2026-12-01T20:20:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Retired families have pulled further ahead of working households, but their fortunes vary widely. See what the typical retiree is worth and where your net worth stands.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dollar rises for fourth day on data, oil prices jump",
+   "link": "https://www.channelnewsasia.com/business/dollar-rises-fourth-day-data-oil-prices-jump-6594626",
+   "publishDate": "2026-12-01T20:17:52+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "NEW YORK, Dec 1 : The dollar rebounded from earlier lows and was poised for its fourth straight daily advance on Tuesday, touching its highest level in nearly 21 months, after data signaled the US economy remained on stable footing while crude oil prices jumped.After easing earlier in the day, the greenback r",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Huaneng Power International (SEHK:902) Stock Looks About Right On Its Earnings Profile",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/huaneng-power-international-sehk-902-201325894.html",
+   "publishDate": "2026-12-01T20:13:25+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Huaneng Power International has delivered strong long term gains, yet the current share price still leaves a basic question for you as an investor. Is what you pay today properly grounded in the earnings the utility business is generating? Huaneng Power International has returned 86.0% over the past 5 years, which puts real weight on whether the present valuation is being carried by its profit engine. The group relies heavily on converting regulated power operations into steady earnings, so...",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}
