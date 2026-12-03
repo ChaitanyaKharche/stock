@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "arm": "SHARES",
+  "config_hash": "7c6414fc549315f3",
+  "symbols": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "DIA",
+    "XLK",
+    "XLY",
+    "XLI",
+    "XLV",
+    "XLP",
+    "XLE",
+    "XLF",
+    "NVDA",
+    "AAPL",
+    "GOOGL",
+    "WMT"
+  ],
+  "notional_per_trade": 10000.0,
+  "trades_closed": 159,
+  "net": 722.49,
+  "still_open": 0,
+  "degraded_bars": {
+    "DIA": 10,
+    "XLY": 4
+  },
+  "feed": {
+    "calls": 10046,
+    "retries": 708,
+    "bar_cache_hits": 59351,
+    "bar_cache_misses": 3559,
+    "outage_episodes": 3,
+    "upstream_down_now": false
+  }
+}
