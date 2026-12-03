@@ -239,6 +239,14 @@ So:
     `half_day_prior_test.py`: 4 tests fail on the old code, 5 pin what must not move. First
     morning under it: **2026-12-28**. This replaces "two sessions back" above for dates
     from then on.
+- **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
+  options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
+  The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
+  (11-05, 11-19, 11-20) supply $55.2k of that short profit. The six sessions 11-23 to 12-02,
+  while QQQ rose from 608 to 666: shorts **−$26,409**, longs +$1,603; 273 shorts opened before
+  10:00 lost $19,879 and 193 of them were stopped. Same book, market going the other way.
+  **Not a reason to drop a side or a setup, and do not propose one**: the split flips with the
+  tape and was read after the fact. Page: https://claude.ai/artifact/XrCCUxpk8Sc2XSTV7jmutQ
 - **Per-setup baseline, descriptive, not audited** (`research/setup_baseline_results.md`,
   2026-11-20): over the 2018–2022 shares replay no setup with real volume is positive; on
   options 2020–2022 only IntradayMomentumBoundary is (+$8.6 a session, all from 2022);
