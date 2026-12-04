@@ -1,0 +1,333 @@
+<title>Lab Live Screen</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* layout: a trading-desk screen, dark by choice. Status bar and a time scrubber on top; price with the lab's entries and exits beside a scoreboard; the session drawn as a clock of trades beside the latest results; running total and recent sessions underneath */
+:root {
+  color-scheme: dark;
+  --bg: #0c0e0f; --panel: #131617; --panel-2: #1a1e20; --rule: #272c2f; --ink: #eef1ef; --ink-2: #a9b1ae; --ink-3: #6c7572;
+  --price: #e6c26a; --win: #2fbf71; --loss: #ef5b5b; --opt: #338ced; --sh: #e76624; --warn: #e6a23c;
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 14px 40px; }
+main { max-width: 1500px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+h1 { font-size: 1rem; font-weight: 600; margin: 0; letter-spacing: .02em; white-space: nowrap; }
+h2 { font-family: var(--mono); font-size: .7rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); margin: 0; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; min-width: 0; }
+.pill { font-family: var(--mono); font-size: .72rem; font-weight: 600; letter-spacing: .08em; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--rule); color: var(--ink-2); display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+.pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--ink-3); display: inline-block; }
+.pill.live { color: var(--win); border-color: var(--win); } .pill.live i { background: var(--win); animation: pulse 1.6s ease-in-out infinite; }
+.pill.replay { color: var(--price); border-color: var(--price); } .pill.replay i { background: var(--price); }
+@keyframes pulse { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .pill.live i { animation: none; } }
+.stat { display: flex; flex-direction: column; min-width: 0; }
+.stat .k { font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
+.stat .v { font-family: var(--mono); font-size: 1.05rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.spacer { flex: 1 1 0; }
+select, button { font: inherit; font-size: .84rem; color: var(--ink); background: var(--panel-2); border: 1px solid var(--rule); border-radius: 4px; padding: 5px 10px; }
+button { cursor: pointer; white-space: nowrap; }
+button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--price); outline-offset: 1px; }
+.scrub { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.scrub input { flex: 1 1 auto; min-width: 0; accent-color: var(--price); }
+.scrub .t { font-family: var(--mono); font-size: .9rem; min-width: 5.5ch; }
+.grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 12px; min-width: 0; }
+.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: transparent; color: var(--ink-2); padding: 3px 10px; font-size: .78rem; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.read { font-family: var(--mono); font-size: .74rem; color: var(--ink-2); min-height: 1.4em; font-variant-numeric: tabular-nums; }
+svg { display: block; width: 100%; } svg text { font-family: var(--mono); font-size: 10.5px; fill: var(--ink-2); }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.tile { background: var(--panel-2); border: 1px solid var(--rule); border-radius: 5px; padding: 9px 11px; min-width: 0; }
+.tile .k { font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); display: flex; align-items: center; gap: 6px; }
+.tile .v { font-family: var(--mono); font-size: 1.5rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tile .s { font-size: .76rem; color: var(--ink-2); }
+.dot { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex: none; }
+.pos { color: var(--win); } .neg { color: var(--loss); }
+.bar { height: 6px; border-radius: 3px; background: var(--panel-2); border: 1px solid var(--rule); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--price); }
+.ringwrap { display: flex; justify-content: center; min-width: 0; }
+canvas { max-width: 100%; }
+.results { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
+.r { border-radius: 4px; padding: 5px 4px; text-align: center; font-family: var(--mono); font-size: .68rem; line-height: 1.25; border: 1px solid; min-width: 0; overflow: hidden; }
+.r b { display: block; font-size: .74rem; font-weight: 600; color: var(--ink); }
+.r.w { background: color-mix(in srgb, var(--win) 16%, var(--panel)); border-color: color-mix(in srgb, var(--win) 55%, var(--panel)); color: var(--ink); }
+.r.l { background: color-mix(in srgb, var(--loss) 16%, var(--panel)); border-color: color-mix(in srgb, var(--loss) 55%, var(--panel)); color: var(--ink); }
+.r small { color: var(--ink-2); font-size: .6rem; }
+.key { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: .74rem; color: var(--ink-2); }
+.key span { display: inline-flex; align-items: center; gap: 6px; }
+.key svg { display: inline-block; width: 12px; height: 12px; flex: none; }
+.days { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 5px; }
+.day { font-family: var(--mono); font-size: .68rem; text-align: left; padding: 6px 7px; line-height: 1.3; background: var(--panel-2); border: 1px solid var(--rule); border-radius: 4px; color: var(--ink-2); }
+.day b { display: block; color: var(--ink); font-size: .78rem; }
+.day.sel { border-color: var(--price); }
+.day em { font-style: normal; font-size: .58rem; letter-spacing: .06em; }
+.setups { display: flex; flex-direction: column; gap: 6px; }
+.su { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr) auto; gap: 8px; align-items: center; font-family: var(--mono); font-size: .72rem; }
+.su .track { position: relative; height: 8px; background: var(--panel-2); border: 1px solid var(--rule); border-radius: 4px; }
+.su .track i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--opt); border-radius: 3px; }
+.su .track u { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--ink-2); }
+.su .lab { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); }
+.foot { font-size: .74rem; color: var(--ink-3); max-width: 110ch; }
+@media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } .results { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+</style>
+<main>
+  <div class="top">
+    <h1>Lab live screen</h1>
+    <span class="pill" id="pill"><i></i><span id="pillText">LOADING</span></span>
+    <div class="stat"><span class="k">Eastern time</span><span class="v" id="clock">--:--:--</span></div>
+    <div class="stat"><span class="k" id="countK">Flatten in</span><span class="v" id="count">--</span></div>
+    <div class="stat"><span class="k" id="pxK">QQQ</span><span class="v" id="pxV">--</span></div>
+    <span class="spacer"></span>
+    <label class="stat"><span class="k">Session</span><select id="daySel" aria-label="Session to show"></select></label>
+    <button type="button" id="btnPlay">Replay the session</button>
+    <button type="button" id="btnNow" aria-pressed="true">Follow</button>
+  </div>
+  <div class="scrub"><span class="t mono" id="tLabel">09:30</span><input type="range" id="scrub" min="570" max="960" step="1" value="960" aria-label="Time of day"><span class="t mono" id="tEnd">16:00</span></div>
+
+  <div class="grid">
+    <div class="panel">
+      <div class="head"><h2 id="priceTitle">Price and the lab's trades</h2>
+        <div class="seg" role="group" aria-label="Symbol"><button type="button" data-sym="QQQ" aria-pressed="true">QQQ</button><button type="button" data-sym="SPY" aria-pressed="false">SPY</button></div></div>
+      <div class="key"><span><svg width="12" height="12"><path d="M1 10 L11 10 L6 2 Z" fill="var(--ink)"/></svg>long entry</span><span><svg width="12" height="12"><path d="M1 2 L11 2 L6 10 Z" fill="var(--ink)"/></svg>short entry</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="var(--win)"/></svg>exit, made money</span><span><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="var(--loss)"/></svg>exit, lost money</span><span>dashed: the open</span></div>
+      <div class="read" id="priceRead"></div>
+      <div id="pricePlot" role="img" aria-label="Price through the session with entries and exits"></div>
+    </div>
+    <div class="panel">
+      <div class="head"><h2>Scoreboard</h2><span class="read" id="health"></span></div>
+      <div class="tiles" id="tiles"></div>
+      <div><div class="read" id="sessRead"></div><div class="bar"><i id="sessBar" style="width:0%"></i></div></div>
+      <div class="read" id="sigRead"></div>
+      <div class="head" style="margin-top:4px"><h2>Recent sessions</h2><span class="read">tap one to open it</span></div>
+      <div class="days" id="days"></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <div class="head"><h2>The session as a clock</h2><span class="read" id="ringRead"></span></div>
+      <div class="key"><span><i class="dot" style="background:var(--win)"></i>spoke out: a trade that made money</span><span><i class="dot" style="background:var(--loss)"></i>spoke in: one that lost</span><span>longer is bigger; thick is options, thin is shares; rings on the circle are open positions</span></div>
+      <div class="ringwrap"><canvas id="ring" width="520" height="520" role="img" aria-label="Every closed trade placed around the session clock"></canvas></div>
+    </div>
+    <div class="panel">
+      <div class="head"><h2>Latest results</h2><span class="read" id="resRead"></span></div>
+      <div class="results" id="results"></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <div class="head"><h2 id="plTitle">Running total</h2></div>
+      <div class="key"><span><i class="dot" style="background:var(--ink)"></i>both arms</span><span><i class="dot" style="background:var(--opt)"></i>options, main strike</span><span><i class="dot" style="background:var(--sh)"></i>shares</span></div>
+      <div id="plPlot" role="img" aria-label="Running profit and loss by arm"></div>
+    </div>
+    <div class="panel">
+      <div class="head"><h2>Option trades per setup, towards 200 and 377</h2></div>
+      <div class="setups" id="setups"></div>
+      <div class="read" id="totRead"></div>
+    </div>
+  </div>
+  <p class="foot" id="foot">Paper trades only. Options are the main strike (at the money). Everything on this screen is read from the lab's own record files; nothing here can place or change a trade. The price line is public minute bars, not the lab's data feed.</p>
+</main>
+
+<script>
+const BAKED = /*BAKED*/null;
+const $ = s => document.querySelector(s);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const WJ = '⁠';
+const money = v => { const r = Math.round(v); return r === 0 ? '$0' : (r < 0 ? '−' + WJ + '$' : '+$') + Math.abs(r).toLocaleString('en-US'); };
+const moneyK = v => { const a = Math.abs(v); if (a < 0.5) return '$0'; const k = a / 1000; return (v < 0 ? '−' : '+') + '$' + (a >= 1000 ? (k >= 100 ? k.toFixed(0) : k.toFixed(1)) + 'k' : Math.round(a)); };
+const hhmm = m => { m = Math.max(0, Math.floor(m)); return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); };
+const cls = v => v > 0.5 ? 'pos' : v < -0.5 ? 'neg' : '';
+const dlabel = s => new Date(s + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+const ARM = ['options', 'shares'];
+let S = null, T = 960, pinned = true, playing = null, sym = 'QQQ', wantDay = null, skew = 0, got = 0;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function ticks(lo, hi, n) {
+  const span = (hi - lo) || 1, raw = span / n, p = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map(k => k * p).find(s => s >= raw) || raw, out = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(Math.round(v * 1e6) / 1e6);
+  return out;
+}
+const endMin = () => S ? S.close_min : 960;
+const closedAt = t => S.pos.filter(p => p[5] !== null && p[5] <= t);
+const openAt = t => S.pos.filter(p => p[4] <= t && (p[5] === null || p[5] > t));
+function priceAt(series, m) { let v = null; for (const [mm, c] of series) { if (mm <= m) v = c; else break; } return v === null && series.length ? series[0][1] : v; }
+
+/* ---------- data ---------- */
+async function load() {
+  if (BAKED) { const d = wantDay || BAKED.order[BAKED.order.length - 1]; S = BAKED.days[d]; got = Date.now(); afterLoad(); return; }
+  try {
+    const r = await fetch('/api/state' + (wantDay ? '?day=' + wantDay : ''), { cache: 'no-store' });
+    if (!r.ok) throw new Error(await r.text());
+    S = await r.json(); got = Date.now(); skew = new Date(S.now).getTime() - got; afterLoad();
+  } catch (e) { $('#pillText').textContent = 'NO DATA'; $('#health').textContent = 'cannot reach the screen server: ' + e.message; }
+}
+function afterLoad() {
+  const sel = $('#daySel'), days = (BAKED ? BAKED.order : S.days).slice().reverse();
+  const want = days.map(d => d).join('|');
+  if (sel.dataset.have !== want) { sel.innerHTML = days.map(d => `<option value="${d}">${dlabel(d)}${d === S.today ? ' (today)' : ''}</option>`).join(''); sel.dataset.have = want; }
+  if (!days.includes(S.day)) sel.insertAdjacentHTML('afterbegin', `<option value="${S.day}">${dlabel(S.day)} (today)</option>`);
+  sel.value = S.day;
+  $('#scrub').max = endMin(); $('#tEnd').textContent = hhmm(endMin());
+  if (pinned && !playing) T = pinT();
+  draw();
+}
+const pinT = () => S.state === 'live' ? Math.min(endMin(), S.now_min + (Date.now() - got) / 60000) : S.state === 'pre' ? 570 : endMin();
+
+/* ---------- drawing ---------- */
+function draw() {
+  if (!S) return;
+  const closed = closedAt(T), open = openAt(T);
+  $('#scrub').value = Math.round(T); $('#tLabel').textContent = hhmm(T);
+  const pill = $('#pill'), live = S.state === 'live' && pinned && !playing;
+  pill.className = 'pill' + (live ? ' live' : playing ? ' replay' : '');
+  $('#pillText').textContent = playing ? 'REPLAY' : live ? 'LIVE' : S.state === 'pre' ? 'BEFORE THE OPEN' : S.state === 'closed' ? 'CLOSED' : S.state === 'live' ? 'LOOKING BACK' : 'RECORDED DAY';
+  $('#btnNow').setAttribute('aria-pressed', pinned && !playing);
+  $('#btnNow').textContent = S.state === 'live' ? 'Follow live' : 'Whole day';
+  score(closed, open); price(); ring(closed, open); results(closed); pl(); side();
+}
+function sums(rows) { const o = { n: [0, 0], net: [0, 0], w: [0, 0] }; for (const p of rows) { o.n[p[0]]++; o.net[p[0]] += p[6]; if (p[6] > 0) o.w[p[0]]++; } return o; }
+function score(closed, open) {
+  const a = sums(closed), net = a.net[0] + a.net[1], n = a.n[0] + a.n[1], w = a.w[0] + a.w[1];
+  const on = [open.filter(p => p[0] === 0).length, open.filter(p => p[0] === 1).length];
+  const tile = (k, v, s, c, dot) => `<div class="tile"><div class="k">${dot ? `<i class="dot" style="background:var(${dot})"></i>` : ''}${k}</div><div class="v ${c || ''}">${v}</div><div class="s">${s}</div></div>`;
+  $('#tiles').innerHTML =
+    tile('Both arms, net', money(net), `${n} closed, ${n ? Math.round(100 * w / n) : 0}% made money`, cls(net)) +
+    tile(S.state === 'live' && pinned && !playing ? 'Open right now' : 'Open at ' + hhmm(T), String(on[0] + on[1]), `${on[0]} options, ${on[1]} shares`) +
+    tile('Options', money(a.net[0]), `${a.n[0]} closed, ${a.w[0]} winners`, cls(a.net[0]), '--opt') +
+    tile('Shares', money(a.net[1]), `${a.n[1]} closed, ${a.w[1]} winners`, cls(a.net[1]), '--sh');
+  const frac = Math.max(0, Math.min(1, (T - 570) / (endMin() - 570)));
+  $('#sessBar').style.width = (100 * frac).toFixed(1) + '%';
+  $('#sessRead').textContent = `${dlabel(S.day)}: ${Math.round(100 * frac)}% of the session shown, to ${hhmm(T)}` + (S.close_min < 960 ? ' (13:00 close)' : '');
+  const sg = S.signals || {}, part = k => sg[k] ? `${k}: ${sg[k].taken.toLocaleString('en-US')} taken, ${sg[k].skipped.toLocaleString('en-US')} skipped` : '';
+  $('#sigRead').textContent = [part('options'), part('shares')].filter(Boolean).length ? 'Signals, whole day so far. ' + [part('options'), part('shares')].filter(Boolean).join('. ') + '.' : '';
+  const ag = S.age || {}, say = k => ag[k] == null ? null : `${k} wrote ${ag[k] < 90 ? Math.round(ag[k]) + ' s' : Math.round(ag[k] / 60) + ' min'} ago`;
+  const h = $('#health'); h.textContent = S.state === 'live' ? [say('options'), say('shares')].filter(Boolean).join(' · ') : '';
+  h.style.color = S.state === 'live' && Object.values(ag).some(v => v != null && v > 120) ? css('--warn') : '';
+}
+function price() {
+  const host = $('#pricePlot'), W = Math.max(280, host.clientWidth), H = W < 520 ? 250 : 330, m = { l: 48, r: 22, t: 10, b: 22 };
+  const all = (S.px && S.px[sym]) || [], ser = all.filter(p => p[0] <= T + 1);
+  $('#priceTitle').textContent = `${sym} and the lab's trades in it`;
+  if (!all.length) { host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}"><text x="${W / 2}" y="${H / 2}" text-anchor="middle">no public price bars for this day (or prices are switched off)</text></svg>`; $('#priceRead').textContent = ''; $('#pxV').textContent = '--'; return; }
+  const vs = all.map(p => p[1]); let lo = Math.min(...vs), hi = Math.max(...vs); const pd = (hi - lo) * 0.08 || 1; lo -= pd; hi += pd;
+  const X = mm => m.l + (W - m.l - m.r) * (Math.min(Math.max(mm, 570), endMin()) - 570) / (endMin() - 570), Y = v => m.t + (H - m.t - m.b) * (hi - v) / (hi - lo);
+  let g = '<defs><linearGradient id="pxg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--price)" stop-opacity=".28"/><stop offset="1" stop-color="var(--price)" stop-opacity="0"/></linearGradient></defs>';
+  for (const v of ticks(lo, hi, 5)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 3.5}" text-anchor="end">${v.toFixed(v > 200 ? 0 : 2)}</text>`;
+  for (let h = 10; h * 60 <= endMin(); h++) g += `<text x="${X(h * 60)}" y="${H - 6}" text-anchor="middle">${h}:00</text>`;
+  const open0 = all[0][1];
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(open0)}" y2="${Y(open0)}" stroke="var(--ink-3)" stroke-dasharray="4 4"/>`;
+  if (ser.length) {
+    const d = ser.map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1)).join('');
+    g += `<path d="${d}L${X(ser[ser.length - 1][0]).toFixed(1)},${H - m.b}L${X(ser[0][0]).toFixed(1)},${H - m.b}Z" fill="url(#pxg)"/><path d="${d}" fill="none" stroke="var(--price)" stroke-width="1.8" stroke-linejoin="round"/>`;
+    const lp = ser[ser.length - 1];
+    g += `<circle cx="${X(lp[0])}" cy="${Y(lp[1])}" r="4" fill="var(--price)" stroke="var(--bg)" stroke-width="2"/>`;
+    for (const p of S.pos) {
+      if (p[1] !== sym || p[4] > T) continue;
+      const ye = Y(priceAt(all, p[4])), xe = X(p[4]), s = p[0] === 0 ? 6 : 4;
+      g += p[3] ? `<path d="M${xe - s},${ye - s - 3}L${xe + s},${ye - s - 3}L${xe},${ye - 2}Z" fill="var(--ink)" stroke="var(--bg)" stroke-width="1"/>` : `<path d="M${xe - s},${ye + s + 3}L${xe + s},${ye + s + 3}L${xe},${ye + 2}Z" fill="var(--ink)" stroke="var(--bg)" stroke-width="1"/>`;
+      if (p[5] !== null && p[5] <= T) g += `<circle cx="${X(p[5])}" cy="${Y(priceAt(all, p[5]))}" r="${p[0] === 0 ? 4.5 : 3}" fill="var(--${p[6] > 0 ? 'win' : 'loss'})" stroke="var(--bg)" stroke-width="1.5"/>`;
+    }
+    const chg = 100 * (lp[1] / open0 - 1);
+    $('#pxV').innerHTML = `${lp[1].toFixed(2)} <span class="${cls(chg * 100)}" style="font-size:.8em">${chg >= 0 ? '+' : '−'}${Math.abs(chg).toFixed(2)}%</span>`;
+    const mine = S.pos.filter(p => p[1] === sym && p[5] !== null && p[5] <= T), net = mine.reduce((x, p) => x + p[6], 0);
+    $('#priceRead').textContent = `${sym} ${lp[1].toFixed(2)} at ${hhmm(lp[0])}, ${chg >= 0 ? 'up' : 'down'} ${Math.abs(chg).toFixed(2)}% from the open. The lab's ${mine.length} closed trades in ${sym}: ${money(net)}.`;
+  } else { $('#pxV').textContent = '--'; $('#priceRead').textContent = 'The session has not started.'; }
+  $('#pxK').textContent = sym;
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;
+}
+function ring(closed, open) {
+  const cv = $('#ring'), box = Math.min(520, Math.max(260, cv.parentElement.clientWidth)), dpr = window.devicePixelRatio || 1;
+  if (cv.width !== box * dpr) { cv.width = box * dpr; cv.height = box * dpr; cv.style.width = box + 'px'; cv.style.height = box + 'px'; }
+  const c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, box, box);
+  const cx = box / 2, cy = box / 2, R0 = box * 0.27, span = endMin() - 570, ang = mm => -Math.PI / 2 + 2 * Math.PI * (Math.min(Math.max(mm, 570), endMin()) - 570) / span;
+  const big = Math.max(50, ...S.pos.filter(p => p[6] !== null).map(p => Math.abs(p[6]))), len = v => (box * 0.2) * Math.sqrt(Math.abs(v) / big);
+  c.font = '10.5px ' + css('--mono'); c.textAlign = 'center'; c.textBaseline = 'middle';
+  c.strokeStyle = css('--rule'); c.lineWidth = 1; c.beginPath(); c.arc(cx, cy, R0, 0, 2 * Math.PI); c.stroke();
+  c.fillStyle = css('--ink-3');
+  c.fillText('open', cx, cy - box * 0.455);
+  for (let h = 10; h * 60 < endMin(); h++) { const a = ang(h * 60), r = box * 0.455; c.fillText(h + ':00', cx + r * Math.cos(a), cy + r * Math.sin(a)); c.beginPath(); c.moveTo(cx + (R0 - 4) * Math.cos(a), cy + (R0 - 4) * Math.sin(a)); c.lineTo(cx + (R0 + 4) * Math.cos(a), cy + (R0 + 4) * Math.sin(a)); c.stroke(); }
+  c.lineCap = 'round';
+  for (const p of closed) {
+    const a = ang(p[5]), l = len(p[6]), r1 = p[6] >= 0 ? R0 + 3 + l : Math.max(8, R0 - 3 - l), r0 = p[6] >= 0 ? R0 + 3 : R0 - 3;
+    c.strokeStyle = css(p[6] >= 0 ? '--win' : '--loss'); c.globalAlpha = p[0] === 0 ? 1 : 0.7; c.lineWidth = p[0] === 0 ? 3 : 1.4;
+    c.beginPath(); c.moveTo(cx + r0 * Math.cos(a), cy + r0 * Math.sin(a)); c.lineTo(cx + r1 * Math.cos(a), cy + r1 * Math.sin(a)); c.stroke();
+  }
+  c.globalAlpha = 1;
+  for (const p of open) { const a = ang(p[4]); c.strokeStyle = css(p[0] === 0 ? '--opt' : '--sh'); c.lineWidth = 1.6; c.beginPath(); c.arc(cx + R0 * Math.cos(a), cy + R0 * Math.sin(a), p[0] === 0 ? 4 : 2.8, 0, 2 * Math.PI); c.stroke(); }
+  const an = ang(T); c.strokeStyle = css('--price'); c.lineWidth = 1.5; c.beginPath(); c.moveTo(cx + (R0 - 26) * Math.cos(an), cy + (R0 - 26) * Math.sin(an)); c.lineTo(cx + (box * 0.425) * Math.cos(an), cy + (box * 0.425) * Math.sin(an)); c.stroke();
+  const net = closed.reduce((x, p) => x + p[6], 0);
+  c.fillStyle = css(net > 0.5 ? '--win' : net < -0.5 ? '--loss' : '--ink'); c.font = '600 ' + Math.round(box * 0.062) + 'px ' + css('--mono'); c.fillText(money(net).replace(WJ, ''), cx, cy - 4);
+  c.fillStyle = css('--ink-2'); c.font = '10.5px ' + css('--mono'); c.fillText('net at ' + hhmm(T), cx, cy + box * 0.05);
+  const w = closed.filter(p => p[6] > 0), l = closed.filter(p => p[6] <= 0);
+  $('#ringRead').textContent = `${w.length} out for ${money(w.reduce((x, p) => x + p[6], 0))}, ${l.length} in for ${money(l.reduce((x, p) => x + p[6], 0))}`;
+}
+function results(closed) {
+  const last = closed.slice().sort((a, b) => b[5] - a[5]).slice(0, 36);
+  $('#resRead').textContent = last.length ? `newest first, ${last.filter(p => p[6] > 0).length} of the last ${last.length} made money` : 'no closed trades yet';
+  $('#results').innerHTML = last.map(p => `<div class="r ${p[6] > 0 ? 'w' : 'l'}" title="${hhmm(p[4])} to ${hhmm(p[5])}  ${ARM[p[0]]}  ${p[1]}  ${p[2]}  ${p[3] ? 'short' : 'long'}  ${p[7]}  ${money(p[6]).replace(WJ, '')}"><b>${p[1]}</b>${moneyK(p[6])}<br><small>${hhmm(p[5])} ${p[0] === 0 ? 'opt' : 'sh'}</small></div>`).join('');
+}
+function pl() {
+  const host = $('#plPlot'), W = Math.max(280, host.clientWidth), H = 230, m = { l: 52, r: W < 520 ? 52 : 66, t: 10, b: 22 };
+  const every = S.pos.filter(p => p[5] !== null).sort((a, b) => a[5] - b[5]);
+  let a = 0, b = 0; const ext = [0]; for (const p of every) { if (p[0] === 0) a += p[6]; else b += p[6]; ext.push(a, b, a + b); }
+  let lo = Math.min(...ext), hi = Math.max(...ext); const pd = (hi - lo) * 0.08 || 100; lo -= pd; hi += pd;
+  const X = mm => m.l + (W - m.l - m.r) * (Math.min(Math.max(mm, 570), endMin()) - 570) / (endMin() - 570), Y = v => m.t + (H - m.t - m.b) * (hi - v) / (hi - lo);
+  $('#plTitle').textContent = 'Running total, ' + dlabel(S.day);
+  let g = '';
+  for (const v of ticks(lo, hi, 5)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)" stroke-width="${v === 0 ? 0 : 1}"/><text x="${m.l - 6}" y="${Y(v) + 3.5}" text-anchor="end">${moneyK(v)}</text>`;
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--ink-3)"/>`;
+  for (let h = 10; h * 60 <= endMin(); h++) g += `<text x="${X(h * 60)}" y="${H - 6}" text-anchor="middle">${h}:00</text>`;
+  let po = `M${X(570)},${Y(0)}`, ps = po, pn = po; a = 0; b = 0;
+  for (const p of every) { if (p[5] > T) break; if (p[0] === 0) a += p[6]; else b += p[6]; const x = X(p[5]).toFixed(1); po += `H${x}V${Y(a).toFixed(1)}`; ps += `H${x}V${Y(b).toFixed(1)}`; pn += `H${x}V${Y(a + b).toFixed(1)}`; }
+  const xe = X(Math.max(570, T)).toFixed(1); po += `H${xe}`; ps += `H${xe}`; pn += `H${xe}`;
+  g += `<path d="${ps}" fill="none" stroke="var(--sh)" stroke-width="2"/><path d="${po}" fill="none" stroke="var(--opt)" stroke-width="2"/><path d="${pn}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+  const ends = [[a, '--opt'], [b, '--sh'], [a + b, '--ink']].map(e => ({ v: e[0], c: e[1], y: Y(e[0]) })).sort((p, q) => p.y - q.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
+  for (const e of ends) g += `<circle cx="${xe}" cy="${Y(e.v)}" r="3.5" fill="var(${e.c})" stroke="var(--bg)" stroke-width="1.5"/><text x="${+xe + 7}" y="${e.y + 3.5}" fill="var(--ink)">${moneyK(e.v)}</text>`;
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;
+}
+function side() {
+  $('#days').innerHTML = (S.ledger || []).map(([d, out, o, s]) => { const n = o + s, col = out === 'COLLECTED' ? '--win' : out === 'PARTIAL' ? '--warn' : '--loss';
+    return `<button type="button" class="day${d === S.day ? ' sel' : ''}" data-day="${d}" title="${dlabel(d)}: ${out}. Options ${money(o).replace(WJ, '')}, shares ${money(s).replace(WJ, '')}"><b>${d.slice(8)} ${['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+d.slice(5, 7)]}</b><span class="${cls(n)}">${out === 'ABORTED' && !n ? 'no run' : moneyK(n)}</span><br><em style="color:var(${col})">${({ COLLECTED: 'full day', PARTIAL: 'partial', INTERRUPTED: 'cut short', ABORTED: 'stopped' })[out] || out.toLowerCase()}</em></button>`; }).join('');
+  const t = S.totals || {}, top = (t.setups || []).slice(0, 6);
+  $('#setups').innerHTML = top.map(([id, n]) => `<div class="su"><span class="lab" title="${id}">${id}</span><span class="track"><i style="width:${Math.min(100, 100 * n / 377)}%"></i><u style="left:${100 * 200 / 377}%"></u><u style="left:100%"></u></span><span>${n}</span></div>`).join('');
+  $('#totRead').textContent = t.first ? `Since ${dlabel(t.first)}, ${t.sessions} sessions: options ${money(t.options_net)} on ${t.options_n.toLocaleString('en-US')} trades, shares ${money(t.shares_net)} on ${t.shares_n.toLocaleString('en-US')}.` : '';
+}
+
+/* ---------- clock, scrubber, replay ---------- */
+function tick() {
+  const now = new Date(Date.now() + skew);
+  if (S && !BAKED) { $('#clock').textContent = now.toLocaleTimeString('en-GB', { hour12: false }); }
+  else if (S) $('#clock').textContent = hhmm(T) + ':00';
+  if (S) {
+    const left = (S.flat_min - (S.state === 'live' && pinned && !playing ? pinT() : T)) * 60;
+    $('#countK').textContent = left > 0 ? 'Flatten in' : 'Flatten';
+    $('#count').textContent = left > 0 ? [Math.floor(left / 3600), Math.floor(left % 3600 / 60), Math.floor(left % 60)].map(x => String(x).padStart(2, '0')).join(':') : 'done';
+    if (S.state === 'live' && pinned && !playing) { T = pinT(); draw(); }
+  }
+}
+function stopPlay() { if (playing) { clearInterval(playing); playing = null; $('#btnPlay').textContent = 'Replay the session'; } }
+$('#btnPlay').onclick = () => {
+  if (playing) { stopPlay(); pinned = true; T = pinT(); draw(); return; }
+  const end = S.state === 'live' ? pinT() : endMin(); pinned = false; T = 570; $('#btnPlay').textContent = 'Stop the replay';
+  playing = setInterval(() => { T += reduce ? 15 : 1.5; if (T >= end) { T = end; stopPlay(); pinned = true; } draw(); }, reduce ? 400 : 45);
+};
+$('#btnNow').onclick = () => { stopPlay(); pinned = true; T = pinT(); draw(); };
+$('#scrub').oninput = e => { stopPlay(); pinned = false; T = +e.target.value; draw(); };
+$('#daySel').onchange = e => { stopPlay(); wantDay = e.target.value === (S && S.today) ? null : e.target.value; pinned = true; load(); };
+$('#days').addEventListener('click', e => { const b = e.target.closest('button[data-day]'); if (!b) return; stopPlay(); wantDay = b.dataset.day === S.today ? null : b.dataset.day; pinned = true; load(); });
+document.querySelectorAll('button[data-sym]').forEach(b => b.onclick = () => { sym = b.dataset.sym; document.querySelectorAll('button[data-sym]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(draw, 120); });
+load(); setInterval(tick, 1000);
+if (!BAKED) setInterval(() => { if (!playing && (!wantDay || (S && S.state === 'live'))) load(); }, 5000);
+document.fonts && document.fonts.ready.then(() => S && draw());
+</script>
