@@ -239,6 +239,18 @@ So:
     `half_day_prior_test.py`: 4 tests fail on the old code, 5 pin what must not move. First
     morning under it: **2026-12-28**. This replaces "two sessions back" above for dates
     from then on.
+- **Live screen, added 2026-12-04 (`live_screen.py`, `live_screen.html`).** A local,
+  read-only page of the session while it trades: `python -m trade_analysis.live_lab.live_screen`,
+  then `http://127.0.0.1:8765`. Any recorded day can be replayed. **The rule it exists
+  around: on Windows an ordinary open handle on `positions_open.json` or `signals.jsonl`
+  makes the lab's `os.replace` raise and kills an arm.** So it opens lab files only through
+  `open_shared` (share read, write and delete), never reads the positions file, proves both
+  with `self_check` before it starts and refuses to start if that fails. It never writes
+  under `live_lab_data/`, never builds a `LabStore`, never touches the Theta Terminal (the
+  price line is public minute bars; `--no-prices` turns it off) and listens on 127.0.0.1
+  only. **Any future tool that reads lab files during a session must use `open_shared`.**
+  The Windows path of `open_shared` has only been run by its self-check, not on this
+  sandbox. Not started by autostart; he runs it by hand.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
