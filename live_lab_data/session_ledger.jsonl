@@ -191,3 +191,7 @@
 {"date": "2026-12-03", "outcome": "PARTIAL", "reason": "lab not running during RTH (13:38-14:03, 13:39-14:03): host suspend or dead feed, entries frozen; exits of positions open across it are recovered from history", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-03T16:00:16", "utc_offset_hours": null, "supervisor_rc": 0}
 {"date": "2026-12-04", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-04T09:06:41", "utc_offset_hours": null, "started_et": "09:06:41", "late_start": false, "arms": ["options", "shares"]}
 {"date": "2026-12-04", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-04T16:00:16", "utc_offset_hours": null, "supervisor_rc": 0}
+{"date": "2026-12-05", "outcome": "NOT_A_SESSION", "reason": "market holiday or weekend", "attempts": 1, "is_session": false, "recorded_at_et": "2026-12-07T07:30:16", "utc_offset_hours": null}
+{"date": "2026-12-06", "outcome": "NOT_A_SESSION", "reason": "market holiday or weekend", "attempts": 1, "is_session": false, "recorded_at_et": "2026-12-07T07:30:16", "utc_offset_hours": null}
+{"date": "2026-12-07", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-07T09:07:01", "utc_offset_hours": null, "started_et": "09:07:01", "late_start": false, "arms": ["options", "shares"]}
+{"date": "2026-12-07", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-07T16:00:13", "utc_offset_hours": null, "supervisor_rc": 0}

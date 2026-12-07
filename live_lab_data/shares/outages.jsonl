@@ -14467,3 +14467,4 @@
 {"seq":774231,"ts":"2026-12-04T13:55:05.875046","kind":"degraded_bar","detail":"1m gap before 13:54","symbol":"XLY"}
 {"seq":775269,"ts":"2026-12-04T14:15:04.571358","kind":"degraded_bar","detail":"1m gap before 14:14","symbol":"DIA"}
 {"seq":776296,"ts":"2026-12-04T14:34:08.174027","kind":"degraded_bar","detail":"1m gap before 14:33","symbol":"XLY"}
+{"seq":786277,"ts":"2026-12-07T12:28:06.550097","kind":"degraded_bar","detail":"1m gap before 12:27","symbol":"DIA"}
