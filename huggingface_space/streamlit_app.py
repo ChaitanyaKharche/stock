@@ -39,6 +39,8 @@ import pandas as pd
 import requests
 import streamlit as st
 
+import two_weeks_tab
+
 # The URL where the FastAPI backend runs inside the Space. Port 7860 is container-internal;
 # only 8501 (this UI) is exposed, which is why the two talk over localhost.
 API_URL = "http://localhost:7860"
@@ -302,6 +304,8 @@ def render_live():
     m[1].metric("Option sessions", ft["sessions_options"])
     m[2].metric("Option trades (ATM)", sum(r["trades"] for r in ft["options_atm"]))
     m[3].metric("Share trades", sum(r["trades"] for r in ft["shares"]))
+    st.caption(f"This tab is a snapshot through {ft['through']}, rebuilt by hand. The *Last two weeks* "
+               "tab reads the lab's record directly and follows every session.")
     st.warning("**Not evidence yet.** The pre-registered bar is 200 trades per setup. "
                + ft["note"], icon="⚠️")
 
@@ -683,15 +687,17 @@ def render_analyzer():
         st.json(data)
 
 
-tabs = st.tabs(["What I found", "Live forward test", "Fill-price explorer",
+tabs = st.tabs(["What I found", "Last two weeks", "Live forward test", "Fill-price explorer",
                 "Silent-bug gallery", "Signal analyzer (demo)"])
 with tabs[0]:
     render_found()
 with tabs[1]:
-    render_live()
+    two_weeks_tab.render()
 with tabs[2]:
-    render_fill()
+    render_live()
 with tabs[3]:
-    render_bugs()
+    render_fill()
 with tabs[4]:
+    render_bugs()
+with tabs[5]:
     render_analyzer()

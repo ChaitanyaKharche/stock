@@ -1,0 +1,165 @@
+"""The Space's "Last two weeks" tab reads the lab's public record. These check its arithmetic.
+
+The module under test lives in huggingface_space/lab_feed.py and is loaded by path: the
+Space shares no imports with the lab, and this test keeps it that way. Nothing here touches
+the network; the download is a function handed in.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import importlib.util
+import json
+from pathlib import Path
+
+import pytest
+
+SRC = Path(__file__).resolve().parents[1] / "huggingface_space" / "lab_feed.py"
+_spec = importlib.util.spec_from_file_location("space_lab_feed", SRC)
+F = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(F)
+
+HOLIDAY = dt.date(2026, 11, 26)
+
+
+def _session(d):
+    return d.weekday() < 5 and d != HOLIDAY
+
+
+def _opt(day, hh, mm, out_mm, pnl, direction="long", arm="ATM", why="target", setup="ORB_5min", sym="QQQ"):
+    return {"arm": arm, "setup_id": setup, "symbol": sym, "direction": direction, "pnl_net": pnl,
+            "entry_ts": f"{day}T{hh:02d}:{mm:02d}:05", "exit_ts": f"{day}T{hh:02d}:{out_mm:02d}:00", "exit_reason": why}
+
+
+def _sh(day, hh, mm, out_mm, pnl, direction="short", why="stop", setup="Crabel_Stretch", sym="NVDA"):
+    return {"setup_id": setup, "symbol": sym, "direction": direction, "pnl_net": pnl,
+            "entry_ts": f"{day}T{hh:02d}:{mm:02d}:05", "exit_ts": f"{day}T{hh:02d}:{out_mm:02d}:00", "exit_reason": why}
+
+
+OPTIONS = [
+    _opt("2026-11-20", 9, 40, 55, 300.0, "short"),                    # before the window
+    _opt("2026-11-24", 9, 45, 58, 120.0),
+    _opt("2026-11-24", 9, 45, 58, 999.0, arm="ATM+1"),               # not the main strike
+    _opt("2026-11-25", 10, 30, 50, -80.0, "short", why="stop_after_close_mark"),
+    _opt("2026-11-30", 11, 0, 20, 40.0, why="trail_imb"),
+]
+SHARES = [
+    _sh("2026-11-24", 9, 35, 50, -60.0),
+    _sh("2026-11-25", 13, 0, 30, 25.5, "long", why="eod"),
+    _sh("2026-11-30", 9, 31, 44, -10.0),
+    {"setup_id": "x", "symbol": "SPY", "direction": "long", "entry_ts": "2026-11-30T10:00:00"},   # still open: no exit
+]
+LEDGER = [{"date": "2026-11-27", "outcome": "ABORTED"}, {"date": "2026-11-30", "outcome": "OPENED"},
+          {"date": "2026-11-30", "outcome": "PARTIAL"}, {"date": "2026-11-25", "outcome": "COLLECTED"}]
+
+
+def _get(files, status=200):
+    def get(url):
+        for name, rows in files.items():
+            if url.endswith("/" + name):
+                body = "".join(json.dumps(r) + "\n" for r in rows).encode() + b'{"torn": '
+                return status, body
+        return 404, b""
+    return get
+
+
+FILES = {"live_lab_data/trades.jsonl": OPTIONS, "shares/trades.jsonl": SHARES, "session_ledger.jsonl": LEDGER}
+
+
+@pytest.fixture
+def feed():
+    return F.load(n_sessions=4, get=_get(FILES), is_session=_session, base="https://x/live_lab_data/")
+
+
+def test_the_window_is_trading_days_and_a_day_with_no_trades_stays_in_it(feed):
+    # Thanksgiving is not a session; the 27th is, the lab did not trade it, and it is shown
+    assert feed["days"] == ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30"]
+    assert feed["as_of"] == "2026-11-30"
+    days = F.by_day(feed)
+    assert [d["ran"] for d in days] == [True, True, False, True]
+    assert [d["status"] for d in days] == [None, "COLLECTED", "ABORTED", "PARTIAL"]
+
+
+def test_options_count_the_main_strike_only_and_unfinished_rows_are_left_out(feed):
+    pnls = sorted(r["pnl"] for r in feed["rows"])
+    assert pnls == [-80.0, -60.0, -10.0, 25.5, 40.0, 120.0], "the ATM+1 row or the open row got in"
+    assert {r["why"] for r in feed["rows"]} == {"target", "stop", "trail", "eod"}
+
+
+def test_every_split_adds_back_to_the_same_total(feed):
+    total = sum(r["pnl"] for r in feed["rows"])
+    s = F.split(feed["rows"])
+    assert s["net"] == pytest.approx(total) == pytest.approx(35.5)
+    assert (s["short"], s["long"], s["n_short"], s["n_long"]) == (pytest.approx(-150.0), pytest.approx(185.5), 3, 3)
+    assert sum(d["net"] for d in F.by_day(feed)) == pytest.approx(total)
+    for dim in ("setup", "symbol", "exit", "time"):
+        assert sum(p["net"] for p in F.breakdown(feed["rows"], dim)) == pytest.approx(total), dim
+    assert F.running(feed)[-1]["net"] == pytest.approx(total)
+    assert sum(F.split(F.pick(feed["rows"], a))["net"] for a in ("options", "shares")) == pytest.approx(total)
+
+
+def test_the_running_total_banks_each_trade_at_its_exit_and_carries_across_days(feed):
+    run = F.running(feed)
+    assert len(run) == 4 * 78 and [r["slot"] for r in run[:2]] == [1, 2]
+    at = lambda day, minute: next(r for r in run if r["day"] == day and r["minute"] == minute)   # noqa: E731
+    assert at("2026-11-24", 590)["net"] == 0.0                 # 09:50: nothing has closed yet
+    assert at("2026-11-24", 595)["net"] == pytest.approx(-60.0)   # the 09:50 exit lands in 09:50-09:55
+    assert at("2026-11-24", 600)["net"] == pytest.approx(60.0)    # and the 09:58 exit in the next slot
+    assert at("2026-11-27", 700)["net"] == pytest.approx(5.5)     # carried flat through the day not run
+    assert at("2026-11-30", 960)["short"] == pytest.approx(-150.0)
+
+
+def test_the_sentences_carry_the_numbers_and_name_the_hole(feed):
+    text = " ".join(F.statements(feed))
+    assert "Shorts (bets that a price falls) lost $150 on 3 trades" in text
+    assert "Longs made $186 on 3 trades" in text
+    assert "opened before 10:00 made $50 (3 trades)" in text and "later lost $14 (3)" in text
+    assert "Not run.** Fri 27 Nov" in text
+    assert F.biggest_piece(feed) == "The largest single piece is longs opened before 10:00: +$120."
+    assert F.statements({**feed, "rows": []}) == ["No trades in this window."]
+
+
+def test_the_context_is_everything_before_the_window_and_nothing_in_it(feed):
+    b = F.before_window(feed)
+    assert (b["short"], b["long"], b["sessions"], b["first"]) == (300.0, 0.0, 1, "2026-11-20")
+    assert F.before_window(feed, "shares") is None
+
+
+def test_a_failed_download_is_an_error_not_an_empty_chart():
+    with pytest.raises(F.FeedError):
+        F.load(get=_get(FILES, status=503), is_session=_session, base="https://x/live_lab_data/")
+    with pytest.raises(F.FeedError):
+        F.load(get=_get({"live_lab_data/trades.jsonl": [], "shares/trades.jsonl": []}), is_session=_session,
+               base="https://x/live_lab_data/")
+    # the ledger is only labels: losing it must not lose the page
+    no_ledger = {k: v for k, v in FILES.items() if "ledger" not in k}
+    assert F.load(n_sessions=4, get=_get(no_ledger), is_session=_session, base="https://x/live_lab_data/")["status"] == {}
+
+
+def test_the_space_module_shares_no_code_with_the_lab_and_no_streamlit():
+    src = SRC.read_text(encoding="utf-8")
+    code = src.split('"""', 2)[2]
+    assert "live_lab" not in code.replace("live_lab_data", "") and "import streamlit" not in code
+    assert "from trade_analysis" not in code and "import trade_analysis" not in code
+
+
+# ------------------------------------------------------------------ the few-files upload
+
+_up = importlib.util.spec_from_file_location(
+    "space_upload", SRC.parent / "tools" / "upload_space.py")
+U = importlib.util.module_from_spec(_up)
+_up.loader.exec_module(U)
+
+
+def test_a_few_files_upload_takes_app_files_and_refuses_what_the_gate_guards(tmp_path):
+    for rel in ("streamlit_app.py", "lab_feed.py", "trade_analysis/trading_days.py", "local_data/x.json",
+                "lab_feed_test.py", ".env"):
+        f = tmp_path / rel
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text("x", encoding="utf-8")
+    ok = U.pick_only(["streamlit_app.py", "./lab_feed.py"], here=tmp_path)
+    assert [p.name for p in ok] == ["streamlit_app.py", "lab_feed.py"]
+    for bad, why in (("trade_analysis/trading_days.py", "shared copy"), ("local_data/x.json", "shared copy"),
+                     ("lab_feed_test.py", "never-upload"), (".env", "never-upload"),
+                     ("missing.py", "no such file"), ("../outside.py", "outside")):
+        with pytest.raises(ValueError, match=why):
+            U.pick_only([bad], here=tmp_path)

@@ -251,6 +251,16 @@ So:
   only. **Any future tool that reads lab files during a session must use `open_shared`.**
   The Windows path of `open_shared` has only been run by its self-check, not on this
   sandbox. Not started by autostart; he runs it by hand.
+- **The Space follows the lab by itself, added 2026-12-06.** `huggingface_space/lab_feed.py`
+  and `two_weeks_tab.py` add a *Last two weeks* tab: the last ten trading days and where the
+  result sat, read from the PUBLIC GitHub repo's trade files at view time (cached 15 min).
+  **Nothing is uploaded daily and nothing runs on the laptop for it**; the lab's 16:00 push
+  is the update. The deployed Space was byte-identical to `huggingface_space/` before this
+  (checked 2026-12-06; last upload 2026-10-31), and its *Live forward test* tab is a
+  hand-built snapshot that stops at 2026-09-24. Tests: `trade_analysis/space_feed_test.py`.
+  A byte-range fetch of only the file tails does not work on raw.githubusercontent.com (it
+  ranges the gzip stream; `bytes=-N` answers 501), so whole files are fetched, 1.7 MB on
+  the wire. Uploading to the Space needs a Hugging Face write token; never paste one in chat.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
