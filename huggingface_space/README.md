@@ -21,6 +21,19 @@ price, and a gallery of the silent bugs found along the way. The research tabs r
 `research_snapshot.json`, built by `tools/build_research_snapshot.py` from the parent
 repo's data. They never import the live lab.
 
+**The second tab follows the lab by itself (2026-12-06).** *Last two weeks* shows the last
+ten trading days of the paper lab and where the profit or loss sat: by side, by time
+opened, by how trades closed, by setup and symbol, with QQQ alongside.
+- It reads the lab's own trade files from the public GitHub repository when the page is
+  viewed (`lab_feed.py`, cached fifteen minutes). The lab pushes those files after every
+  session, so nothing is uploaded here each day and nothing extra runs on the trading
+  machine.
+- It describes; it does not recommend. The page says ten sessions cannot judge a setup and
+  shows the same split over the whole record beside it.
+- If GitHub cannot be read it shows an error, never a stale chart. QQQ prices are optional
+  context from yfinance.
+- Its arithmetic is tested offline in the parent repo: `trade_analysis/space_feed_test.py`.
+
 **The original engine is still here, as the last tab.** It is a FastAPI + Streamlit
 service that turns multi-timeframe price history, news/social sentiment and an options
 chain into a directional verdict. It is kept as an engineering demo and labelled as one,
