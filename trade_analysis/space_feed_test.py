@@ -140,3 +140,26 @@ def test_the_space_module_shares_no_code_with_the_lab_and_no_streamlit():
     code = src.split('"""', 2)[2]
     assert "live_lab" not in code.replace("live_lab_data", "") and "import streamlit" not in code
     assert "from trade_analysis" not in code and "import trade_analysis" not in code
+
+
+# ------------------------------------------------------------------ the few-files upload
+
+_up = importlib.util.spec_from_file_location(
+    "space_upload", SRC.parent / "tools" / "upload_space.py")
+U = importlib.util.module_from_spec(_up)
+_up.loader.exec_module(U)
+
+
+def test_a_few_files_upload_takes_app_files_and_refuses_what_the_gate_guards(tmp_path):
+    for rel in ("streamlit_app.py", "lab_feed.py", "trade_analysis/trading_days.py", "local_data/x.json",
+                "lab_feed_test.py", ".env"):
+        f = tmp_path / rel
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text("x", encoding="utf-8")
+    ok = U.pick_only(["streamlit_app.py", "./lab_feed.py"], here=tmp_path)
+    assert [p.name for p in ok] == ["streamlit_app.py", "lab_feed.py"]
+    for bad, why in (("trade_analysis/trading_days.py", "shared copy"), ("local_data/x.json", "shared copy"),
+                     ("lab_feed_test.py", "never-upload"), (".env", "never-upload"),
+                     ("missing.py", "no such file"), ("../outside.py", "outside")):
+        with pytest.raises(ValueError, match=why):
+            U.pick_only([bad], here=tmp_path)

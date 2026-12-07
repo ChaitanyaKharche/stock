@@ -4,6 +4,16 @@
     venv\\Scripts\\python.exe huggingface_space\\tools\\upload_space.py            # dry run: lists files
     venv\\Scripts\\python.exe huggingface_space\\tools\\upload_space.py --push     # uploads
 
+A change to a few files of the app itself does not need the whole folder (61 files, the
+model weights among them) or a checkout that has the git-ignored weights:
+
+    python huggingface_space/tools/upload_space.py --only streamlit_app.py lab_feed.py two_weeks_tab.py README.md
+    python huggingface_space/tools/upload_space.py --only streamlit_app.py lab_feed.py two_weeks_tab.py README.md --push
+
+`--only` sends exactly those files as one commit and skips the shared-copy gate, so it
+REFUSES any file that gate guards. In a cloud session whose environment holds the Hugging
+Face key as a network secret, HF_TOKEN may be any placeholder: the proxy supplies the real one.
+
 The token is read from the HF_TOKEN environment variable only. It is never a file in this
 repo, never an argument, never printed. Set it once per machine from the clipboard without
 it ever appearing on screen:
@@ -31,11 +41,34 @@ HERE = Path(__file__).resolve().parents[1]          # huggingface_space/
 REPO = HERE.parent
 IGNORE = [".env", ".env.*", "*.pem", "*.key", "creds*", "__pycache__/*", "*.pyc",
           ".pytest_cache/*", "*_test.py", "verify_fix.py", ".dockerignore"]
+# What sync_shared.py guards. `--only` skips that gate, so it may not touch any of these.
+GUARDED = ("local_data/", "trained_models/", "trade_analysis/lab_indicators.py",
+           "trade_analysis/trading_days.py", "trade_analysis/indicators_pandas.py")
+
+
+def pick_only(names: list[str], here: Path = HERE) -> list[Path]:
+    """The files `--only` may send, or ValueError saying which one it may not and why."""
+    out = []
+    for name in names:
+        rel = Path(name).as_posix()                 # "./x" is already "x"; never strip dots
+        p = (here / rel).resolve()
+        if here.resolve() not in p.parents:
+            raise ValueError(f"{name}: outside huggingface_space/")
+        if not p.is_file():
+            raise ValueError(f"{name}: no such file in huggingface_space/")
+        if any(rel == g or rel.startswith(g) for g in GUARDED):
+            raise ValueError(f"{name}: a shared copy; it goes up with the whole folder, through the gate")
+        if any(p.match(pat) for pat in IGNORE):
+            raise ValueError(f"{name}: on the never-upload list")
+        out.append(p)
+    return out
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--push", action="store_true", help="actually upload; default is a dry run")
+    ap.add_argument("--only", nargs="+", metavar="FILE",
+                    help="send just these files (paths inside huggingface_space/) as one commit")
     a = ap.parse_args(argv)
 
     secrets = [p for p in HERE.rglob("*") if p.name == ".env" or p.name.startswith(".env.")
@@ -44,6 +77,30 @@ def main(argv=None) -> int:
         print("REFUSING: secret-looking files inside huggingface_space/:",
               *[str(p.relative_to(REPO)) for p in secrets], sep="\n  ")
         return 2
+
+    if a.only:
+        try:
+            only = pick_only(a.only)
+        except ValueError as exc:
+            print(f"REFUSING: {exc}")
+            return 2
+        print(f"{len(only)} file(s) would be uploaded to {SPACE_ID}:")
+        for p in only:
+            print("  ", p.relative_to(HERE).as_posix(), f"({p.stat().st_size:,} bytes)")
+        if not a.push:
+            print("dry run; add --push to upload")
+            return 0
+        if not os.environ.get("HF_TOKEN"):
+            print("REFUSING: HF_TOKEN is not set in this shell (see the docstring)")
+            return 2
+        from huggingface_hub import CommitOperationAdd, HfApi
+        HfApi(token=os.environ["HF_TOKEN"]).create_commit(
+            repo_id=SPACE_ID, repo_type="space",
+            operations=[CommitOperationAdd(path_in_repo=p.relative_to(HERE).as_posix(), path_or_fileobj=str(p))
+                        for p in only],
+            commit_message="Update " + ", ".join(p.name for p in only))
+        print(f"uploaded to https://huggingface.co/spaces/{SPACE_ID}")
+        return 0
 
     gate = subprocess.run([sys.executable, str(HERE / "sync_shared.py")], cwd=str(REPO))
     if gate.returncode != 0:
