@@ -14468,3 +14468,10 @@
 {"seq":775269,"ts":"2026-12-04T14:15:04.571358","kind":"degraded_bar","detail":"1m gap before 14:14","symbol":"DIA"}
 {"seq":776296,"ts":"2026-12-04T14:34:08.174027","kind":"degraded_bar","detail":"1m gap before 14:33","symbol":"XLY"}
 {"seq":786277,"ts":"2026-12-07T12:28:06.550097","kind":"degraded_bar","detail":"1m gap before 12:27","symbol":"DIA"}
+{"seq":800582,"ts":"2026-12-08T11:45:02.493305","kind":"degraded_bar","detail":"1m gap before 11:44","symbol":"DIA"}
+{"seq":802204,"ts":"2026-12-08T12:26:06.566610","kind":"degraded_bar","detail":"1m gap before 12:25","symbol":"DIA"}
+{"seq":805039,"ts":"2026-12-08T13:30:06.649633","kind":"degraded_bar","detail":"1m gap before 13:29","symbol":"XLP"}
+{"seq":805407,"ts":"2026-12-08T13:37:07.664230","kind":"stale_quote","detail":"XLE age=5.6s"}
+{"seq":806272,"ts":"2026-12-08T13:56:03.874575","kind":"degraded_bar","detail":"1m gap before 13:55","symbol":"DIA"}
+{"seq":807003,"ts":"2026-12-08T14:11:05.900115","kind":"degraded_bar","detail":"1m gap before 14:10","symbol":"XLY"}
+{"seq":810538,"ts":"2026-12-08T15:19:06.948035","kind":"stale_quote","detail":"WMT age=5.1s"}
