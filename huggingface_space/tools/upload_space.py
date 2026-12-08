@@ -64,6 +64,35 @@ def pick_only(names: list[str], here: Path = HERE) -> list[Path]:
     return out
 
 
+def open_api():
+    """-> an authenticated HfApi, or None after saying plainly why the token was refused.
+
+    2026-12-07: the first few-files upload died in a 40-line traceback ending in
+    "Repository Not Found ... Invalid username or password". The repository was fine. The
+    laptop still held the token that has been dead since October. So the token is checked
+    FIRST, with one call that changes nothing, and a refusal is said in words.
+    """
+    token = (os.environ.get("HF_TOKEN") or "").strip()      # a clipboard often adds a newline
+    if not token:
+        print("REFUSING: HF_TOKEN is not set in this shell (see the docstring)")
+        return None
+    from huggingface_hub import HfApi
+    api = HfApi(token=token)
+    try:
+        who = api.whoami()
+    except Exception as exc:                                 # noqa: BLE001
+        code = getattr(getattr(exc, "response", None), "status_code", None)
+        print("REFUSING: Hugging Face did not accept HF_TOKEN" + (f" (HTTP {code})" if code else "") + ".\n"
+              "  The variable is set in this window, but the token in it is not valid: expired,\n"
+              "  revoked, or still the old one. Nothing was uploaded.\n"
+              "  Create a new token with write access to this Space, copy it, then in THIS window:\n"
+              "      $env:HF_TOKEN = (Get-Clipboard -Raw).Trim()\n"
+              "  and run the same command again.")
+        return None
+    print(f"token accepted; it belongs to {who.get('name') if isinstance(who, dict) else '?'}")
+    return api
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--push", action="store_true", help="actually upload; default is a dry run")
@@ -90,11 +119,11 @@ def main(argv=None) -> int:
         if not a.push:
             print("dry run; add --push to upload")
             return 0
-        if not os.environ.get("HF_TOKEN"):
-            print("REFUSING: HF_TOKEN is not set in this shell (see the docstring)")
+        api = open_api()
+        if api is None:
             return 2
-        from huggingface_hub import CommitOperationAdd, HfApi
-        HfApi(token=os.environ["HF_TOKEN"]).create_commit(
+        from huggingface_hub import CommitOperationAdd
+        api.create_commit(
             repo_id=SPACE_ID, repo_type="space",
             operations=[CommitOperationAdd(path_in_repo=p.relative_to(HERE).as_posix(), path_or_fileobj=str(p))
                         for p in only],
@@ -119,12 +148,9 @@ def main(argv=None) -> int:
         print("dry run; add --push to upload")
         return 0
 
-    token = os.environ.get("HF_TOKEN")
-    if not token:
-        print("REFUSING: HF_TOKEN is not set in this shell (see the docstring)")
+    api = open_api()
+    if api is None:
         return 2
-    from huggingface_hub import HfApi
-    api = HfApi(token=token)
     api.upload_folder(folder_path=str(HERE), repo_id=SPACE_ID, repo_type="space",
                       ignore_patterns=IGNORE,
                       commit_message="Upload rebuilt Space (research showcase + labelled demo)")

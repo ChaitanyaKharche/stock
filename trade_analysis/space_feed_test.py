@@ -163,3 +163,57 @@ def test_a_few_files_upload_takes_app_files_and_refuses_what_the_gate_guards(tmp
                      ("missing.py", "no such file"), ("../outside.py", "outside")):
         with pytest.raises(ValueError, match=why):
             U.pick_only([bad], here=tmp_path)
+
+
+class _FakeHub:
+    """Stands in for huggingface_hub: records what an upload would have sent."""
+
+    def __init__(self, valid: bool):
+        self.valid, self.commits, self.tokens = valid, [], []
+        hub = self
+
+        class HfApi:
+            def __init__(self, token=None):
+                hub.tokens.append(token)
+
+            def whoami(self):
+                if not hub.valid:
+                    err = RuntimeError("401 Client Error")
+                    err.response = type("R", (), {"status_code": 401})()
+                    raise err
+                return {"name": "someone"}
+
+            def create_commit(self, **kw):
+                hub.commits.append([op.path_in_repo for op in kw["operations"]])
+
+        class CommitOperationAdd:
+            def __init__(self, path_in_repo, path_or_fileobj):
+                self.path_in_repo = path_in_repo
+
+        self.HfApi, self.CommitOperationAdd = HfApi, CommitOperationAdd
+
+
+def test_a_dead_token_is_refused_in_words_before_anything_is_sent(monkeypatch, capsys):
+    """2026-12-07: the laptop's token had been dead since October and the upload ended in a
+    traceback that blamed the repository."""
+    import sys
+    hub = _FakeHub(valid=False)
+    monkeypatch.setitem(sys.modules, "huggingface_hub", hub)
+    monkeypatch.setenv("HF_TOKEN", "hf_dead\n")
+    assert U.main(["--only", "README.md", "--push"]) == 2
+    out = capsys.readouterr().out
+    assert "did not accept HF_TOKEN (HTTP 401)" in out and "Nothing was uploaded" in out
+    assert hub.commits == [] and hub.tokens == ["hf_dead"], "sent something, or kept the stray newline"
+    monkeypatch.delenv("HF_TOKEN")
+    assert U.main(["--only", "README.md", "--push"]) == 2
+    assert "HF_TOKEN is not set" in capsys.readouterr().out
+
+
+def test_a_good_token_sends_exactly_the_named_files(monkeypatch, capsys):
+    import sys
+    hub = _FakeHub(valid=True)
+    monkeypatch.setitem(sys.modules, "huggingface_hub", hub)
+    monkeypatch.setenv("HF_TOKEN", "hf_ok")
+    assert U.main(["--only", "lab_feed.py", "two_weeks_tab.py", "--push"]) == 0
+    assert hub.commits == [["lab_feed.py", "two_weeks_tab.py"]]
+    assert "token accepted; it belongs to someone" in capsys.readouterr().out
