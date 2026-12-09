@@ -197,3 +197,5 @@
 {"date": "2026-12-07", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-07T16:00:13", "utc_offset_hours": null, "supervisor_rc": 0}
 {"date": "2026-12-08", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-08T09:07:09", "utc_offset_hours": null, "started_et": "09:07:09", "late_start": false, "arms": ["options", "shares"]}
 {"date": "2026-12-08", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-08T16:00:17", "utc_offset_hours": null, "supervisor_rc": 0}
+{"date": "2026-12-09", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-09T09:06:56", "utc_offset_hours": null, "started_et": "09:06:56", "late_start": false, "arms": ["options", "shares"]}
+{"date": "2026-12-09", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-09T16:00:13", "utc_offset_hours": null, "supervisor_rc": 0}
