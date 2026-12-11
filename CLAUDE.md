@@ -261,6 +261,13 @@ So:
   A byte-range fetch of only the file tails does not work on raw.githubusercontent.com (it
   ranges the gzip stream; `bytes=-N` answers 501), so whole files are fetched, 1.7 MB on
   the wire. Uploading to the Space needs a Hugging Face write token; never paste one in chat.
+- **The two-week page is one command (2026-12-11).** `python research/two_weeks_page/build.py
+  OUT.html` builds "where the money went" for the last ten trading days from the lab's
+  files; publish it to https://claude.ai/artifact/UFWrycxHyQaLns5G33ussU so the link stays
+  the same. Its wording follows the data (the first version, for 11-23 to 12-02, had a
+  story about shorts written into it). 11-25 to 12-09: lost $20,543 on paper, options
+  −$3,675, shares −$16,868, shorts −$14,342, longs −$6,201, trades opened before 10:00
+  −$18,254, 2 of 9 sessions up. The 12-10 record had not reached GitHub when it was built.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days

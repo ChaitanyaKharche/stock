@@ -1,0 +1,418 @@
+<title>Lab Two Weeks</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* layout: one reading column. Verdict, a sticky filter row, then four linked views: day by day, running total against QQQ, where it went, the whole record */
+:root {
+  --surface: #fcfcfb; --panel: #f3f2ee; --ink: #0b0b0b; --ink-2: #52514e; --ink-3: #8a8983; --rule: #dedcd5;
+  --long: #257de0; --short: #f47230; --note-bg: #f4ecd9; --note-ink: #4a3a0c;
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --surface: #1a1a19; --panel: #242422; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86; --rule: #3a3a37;
+  --long: #338ced; --short: #e76624; --note-bg: #33290f; --note-ink: #f0dfb0; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --surface: #1a1a19; --panel: #242422; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86; --rule: #3a3a37;
+  --long: #338ced; --short: #e76624; --note-bg: #33290f; --note-ink: #f0dfb0; color-scheme: dark }
+body { background: var(--surface); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 56px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+main { max-width: 940px; margin: 0 auto; display: flex; flex-direction: column; gap: 30px; min-width: 0; }
+section { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+h1 { font-size: 1.75rem; line-height: 1.15; margin: 0; font-weight: 600; text-wrap: balance; }
+h2 { font-size: 1.15rem; margin: 0; font-weight: 600; text-wrap: balance; }
+p { margin: 0; max-width: 66ch; }
+.lede { font-size: 1.06rem; }
+.small { font-size: .85rem; color: var(--ink-2); }
+ul { margin: 0; padding-left: 1.15em; max-width: 68ch; display: flex; flex-direction: column; gap: 6px; }
+b, strong { font-weight: 600; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.fig { padding: 12px 12px 12px 0; min-width: 0; }
+.fig .k { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); display: flex; align-items: center; gap: 6px; }
+.fig .v { font-family: var(--mono); font-size: 1.5rem; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fig .s { font-size: .8rem; color: var(--ink-2); }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.sw.s { background: var(--short); } .sw.l { background: var(--long); }
+.sw.n { background: var(--ink); height: 3px; width: 14px; border-radius: 0; }
+.note { background: var(--note-bg); color: var(--note-ink); padding: 10px 14px; border-radius: 4px; font-size: .92rem; max-width: 70ch; }
+.filters { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--rule);
+  padding-block: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; min-width: 0; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; flex: none; }
+.seg button, .chips button { font: inherit; font-size: .88rem; padding: 6px 12px; background: var(--surface); color: var(--ink-2); border: 0; cursor: pointer; white-space: nowrap; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"], .chips button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.seg button:focus-visible, .chips button:focus-visible { outline: 2px solid var(--long); outline-offset: -2px; }
+.chips { display: flex; gap: 6px; overflow-x: auto; min-width: 0; flex: 1 1 260px; scrollbar-width: thin; }
+.chips button { border: 1px solid var(--rule); border-radius: 4px; flex: none; }
+.chips button:disabled { color: var(--ink-3); cursor: default; border-style: dashed; }
+.key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .82rem; color: var(--ink-2); align-items: center; }
+.key span { display: inline-flex; align-items: center; gap: 6px; }
+.chart { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.readout { font-family: var(--mono); font-size: .78rem; color: var(--ink-2); min-height: 2.7em; font-variant-numeric: tabular-nums; }
+.plot { min-width: 0; touch-action: pan-y; }
+svg { display: block; width: 100%; }
+svg text { font-family: var(--mono); font-size: 10.5px; fill: var(--ink-2); }
+svg .strong { fill: var(--ink); font-weight: 500; }
+svg .muted { fill: var(--ink-3); }
+.rows { display: flex; flex-direction: column; }
+.row { display: grid; grid-template-columns: minmax(120px, 210px) minmax(0, 1fr) minmax(190px, 250px); gap: 4px 14px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--rule); min-width: 0; }
+.row .lab { font-family: var(--mono); font-size: .84rem; min-width: 0; overflow-wrap: anywhere; }
+.row .val { font-size: .8rem; color: var(--ink-2); text-align: right; min-width: 0; }
+.row .val b { font-family: var(--mono); font-size: .92rem; color: var(--ink); font-weight: 500; }
+.track { position: relative; height: 18px; min-width: 0; }
+.track .zero { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--ink-3); }
+.track .segm { position: absolute; top: 2px; bottom: 2px; box-shadow: 0 0 0 1px var(--surface); }
+.track .segm.s { background: var(--short); } .track .segm.l { background: var(--long); }
+@media (max-width: 640px) {
+  .row { grid-template-columns: minmax(0, 1fr) auto; }
+  .row .track { grid-column: 1 / -1; order: 3; }
+  .row .val { text-align: right; }
+}
+details summary { cursor: pointer; font-size: .9rem; color: var(--ink-2); }
+.tw { overflow-x: auto; min-width: 0; }
+table { border-collapse: collapse; font-size: .82rem; font-variant-numeric: tabular-nums; min-width: 100%; }
+th, td { text-align: left; padding: 5px 12px 5px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th { font-weight: 500; color: var(--ink-2); font-size: .74rem; letter-spacing: .04em; text-transform: uppercase; }
+td.n, th.n { text-align: right; font-family: var(--mono); }
+.src { font-size: .8rem; color: var(--ink-3); max-width: 80ch; }
+</style>
+<main>
+<section>
+  <h1>Where the money went: the last two weeks</h1>
+  <p class="lede" id="lede"></p>
+  <p class="small" id="sub"></p>
+</section>
+
+<div class="filters" role="group" aria-label="Filters">
+  <div class="seg" role="group" aria-label="Arm">
+    <button type="button" data-arm="both" aria-pressed="true">Both arms</button>
+    <button type="button" data-arm="opt" aria-pressed="false">Options</button>
+    <button type="button" data-arm="sh" aria-pressed="false">Shares</button>
+  </div>
+  <div class="chips" id="dayChips" role="group" aria-label="Day"></div>
+</div>
+
+<section>
+  <div class="figs" id="figs"></div>
+</section>
+
+<section>
+  <h2>Day by day: shorts against longs</h2>
+  <p class="small">A short is a bet that a price falls: a put in the options arm, a short sale in the shares arm. A long is a bet that it rises. Tap a day to look at it alone.</p>
+  <div class="key"><span><i class="sw s"></i>shorts</span><span><i class="sw l"></i>longs</span><span><i class="sw n"></i>the day's net</span></div>
+  <div class="chart"><div class="readout" id="daysRead"></div><div class="plot" id="daysPlot" role="img" aria-label="Profit and loss per day, shorts and longs"></div></div>
+  <details><summary>The same numbers as a table</summary><div class="tw" id="daysTable"></div></details>
+</section>
+
+<section>
+  <h2 id="runTitle">Running total against QQQ's price</h2>
+  <p class="small">Top: QQQ in five-minute steps. Bottom: the lab's banked profit and loss, added up trade by trade as each one closes. Drag across it to read any moment.</p>
+  <div class="key"><span><i class="sw n"></i>QQQ price (top), net (bottom)</span><span><i class="sw s"></i>shorts</span><span><i class="sw l"></i>longs</span></div>
+  <div class="chart"><div class="readout" id="runRead"></div><div class="plot" id="runPlot" role="img" aria-label="QQQ price and cumulative profit and loss"></div></div>
+</section>
+
+<section>
+  <h2>Where it went</h2>
+  <div class="filters" style="position:static;border:0;padding:0">
+    <div class="seg" role="group" aria-label="Break down by">
+      <button type="button" data-dim="setup" aria-pressed="true">Setup</button>
+      <button type="button" data-dim="exit" aria-pressed="false">How it closed</button>
+      <button type="button" data-dim="time" aria-pressed="false">Time opened</button>
+      <button type="button" data-dim="sym" aria-pressed="false">Symbol</button>
+    </div>
+  </div>
+  <div class="key"><span><i class="sw s"></i>shorts</span><span><i class="sw l"></i>longs</span><span>bars left of the line lost money, right of it made money</span></div>
+  <div class="rows" id="rows"></div>
+</section>
+
+<section>
+  <h2>The same split over the whole record</h2>
+  <p id="ctxText"></p>
+  <div class="key"><span><i class="sw n"></i>QQQ daily close (top)</span><span><i class="sw s"></i>shorts, running total</span><span><i class="sw l"></i>longs, running total</span><span>shaded: this window</span></div>
+  <div class="chart"><div class="readout" id="ctxRead"></div><div class="plot" id="ctxPlot" role="img" aria-label="QQQ daily close and cumulative shorts and longs since the lab started"></div></div>
+</section>
+
+<section>
+  <h2>What this says, and what it does not</h2>
+  <ul id="notes"></ul>
+  <div class="note" id="caution"></div>
+  <p class="src">Sources: the lab's own trade files (<code>live_lab_data/trades.jsonl</code>, main strike only, and <code>live_lab_data/shares/trades.jsonl</code>) through <span id="asof"></span>. QQQ prices are public five-minute and daily bars from Yahoo Finance. Profit and loss is booked at the minute each trade closed.</p>
+</section>
+</main>
+
+<script>
+const D = /*DATA*/;
+const $ = s => document.querySelector(s);
+const state = { arm: 'both', day: -1, dim: 'setup' };
+const EXIT_LABEL = { stop: 'Stopped out', trail: 'Trailing stop', failed: 'Break failed (six lines)', target: 'Hit its target', time: 'Time limit', bars: 'Bar limit', eod: 'Held to the close' };
+const WJ = '⁠';
+const money = v => { const r = Math.round(v); return r === 0 ? '$0' : (r < 0 ? '−' + WJ + '$' : '+$') + Math.abs(r).toLocaleString('en-US'); };
+const moneyK = (v, bare) => { const a = Math.abs(v); const s = a >= 1000 ? (a / 1000).toFixed(1) + 'k' : String(Math.round(a)); return (Math.round(v) === 0 ? '' : v < 0 ? '−' : '+') + (bare ? '' : '$') + s; };
+const tickK = v => { const a = Math.abs(v); if (a < 0.5) return '$0'; const k = a / 1000; return (v < 0 ? '\u2212' : '+') + '$' + (a >= 1000 ? (Number.isInteger(k) ? k : k.toFixed(1)) + 'k' : Math.round(a)); };
+const pct = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1) + '%';
+const hhmm = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+const armOK = t => state.arm === 'both' || t[1] === (state.arm === 'opt' ? 0 : 1);
+const armName = () => state.arm === 'both' ? 'both arms' : state.arm === 'opt' ? 'options' : 'shares';
+const sel = () => D.trades.filter(t => armOK(t) && (state.day < 0 || t[0] === state.day));
+function split(tr) {
+  const o = { s: 0, l: 0, ns: 0, nl: 0, ws: 0, wl: 0 };
+  for (const t of tr) { if (t[4]) { o.s += t[8]; o.ns++; if (t[8] > 0) o.ws++; } else { o.l += t[8]; o.nl++; if (t[8] > 0) o.wl++; } }
+  return o;
+}
+const wr = (w, n) => n ? Math.round(100 * w / n) + '% won' : 'no trades';
+const nTrades = n => n + (n === 1 ? ' trade' : ' trades');
+function ticks(lo, hi, n) {
+  const span = (hi - lo) || 1, raw = span / n, p = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map(k => k * p).find(s => s >= raw) || raw;
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(Math.round(v * 1e6) / 1e6);
+  return out;
+}
+function bar(x, w, y0, y1, r) {            // rounded at the data end only
+  const h = Math.abs(y1 - y0); r = Math.min(r, h, w / 2);
+  if (h < 0.5) return '';
+  return y1 < y0
+    ? `M${x},${y0}V${y1 + r}Q${x},${y1} ${x + r},${y1}H${x + w - r}Q${x + w},${y1} ${x + w},${y1 + r}V${y0}Z`
+    : `M${x},${y0}V${y1 - r}Q${x},${y1} ${x + r},${y1}H${x + w - r}Q${x + w},${y1} ${x + w},${y1 - r}V${y0}Z`;
+}
+function pointerX(host, fn, leave) {
+  const h = e => { const r = host.getBoundingClientRect(); fn(e.clientX - r.left, e); };
+  host.onpointermove = h; host.onpointerdown = h; host.onpointerleave = () => leave && leave();
+}
+
+/* ---------- verdict and figures ---------- */
+const plain = v => '$' + Math.abs(Math.round(v)).toLocaleString('en-US');
+const mol = v => Math.round(v) > 0 ? 'made ' + plain(v) : Math.round(v) < 0 ? 'lost ' + plain(v) : 'broke even';
+const ranDays = () => D.days.filter(d => d.ran).length;
+const molH = v => Math.round(v) === 0 ? 'broke even' : (Math.round(v) > 0 ? 'made ' : 'lost ') + '<span class="num">' + plain(v) + '</span>';
+function lede() {
+  const a = split(D.trades), arms = [0, 1].map(k => split(D.trades.filter(t => t[1] === k)));
+  $('#lede').innerHTML = `Over the last ${D.days.length} trading days the lab ${molH(a.s + a.l)} on paper. Options ${molH(arms[0].s + arms[0].l)} and shares ${molH(arms[1].s + arms[1].l)}.`;
+  const idle = D.days.filter(d => !d.ran).map(d => d.label);
+  $('#sub').textContent = `${D.days[0].label} to ${D.days[D.days.length - 1].label} 2026. ${ranDays()} of ${D.days.length} sessions ran` + (idle.length ? `; ${idle.join(', ')} did not run` : '') + `. Paper trades only; options are the main strike (at the money). Built ${D.built}.`;
+  $('#asof').textContent = 'the ' + D.days[D.days.length - 1].label + ' record';
+}
+function figs() {
+  const a = split(sel()), net = a.s + a.l;
+  const d0 = state.day < 0 ? D.days[0] : D.days[state.day], d1 = state.day < 0 ? D.days[D.days.length - 1] : D.days[state.day];
+  const q = state.day < 0
+    ? { v: pct(100 * (d1.close / d0.prev - 1)), s: `QQQ ${d0.prev.toFixed(0)} to ${d1.close.toFixed(0)}, close before the window to its last close` }
+    : { v: pct(d1.oc), s: `open to close; opened ${pct(d1.gap)} from the prior close` };
+  $('#figs').innerHTML =
+    `<div class="fig"><div class="k"><i class="sw s"></i>Shorts</div><div class="v">${money(a.s)}</div><div class="s">${a.ns} trades, ${wr(a.ws, a.ns)}</div></div>` +
+    `<div class="fig"><div class="k"><i class="sw l"></i>Longs</div><div class="v">${money(a.l)}</div><div class="s">${a.nl} trades, ${wr(a.wl, a.nl)}</div></div>` +
+    `<div class="fig"><div class="k">Net, ${armName()}</div><div class="v">${money(net)}</div><div class="s">${state.day < 0 ? ranDays() + ' sessions' : D.days[state.day].label}</div></div>` +
+    `<div class="fig"><div class="k">QQQ</div><div class="v">${q.v}</div><div class="s">${q.s}</div></div>`;
+}
+
+/* ---------- 1. day by day ---------- */
+function perDay() {
+  return D.days.map((d, i) => split(D.trades.filter(t => armOK(t) && t[0] === i)));
+}
+function drawDays() {
+  const host = $('#daysPlot'), W = Math.max(280, host.clientWidth), narrow = W < 520, H = 262;
+  const m = { l: 50, r: 6, t: 10, b: 52 }, per = perDay();
+  const vals = per.flatMap(p => [p.s, p.l, p.s + p.l, 0]);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const padv = (hi - lo) * 0.06 || 100; lo -= padv; hi += padv;
+  const y = v => m.t + (H - m.t - m.b) * (hi - v) / (hi - lo), band = (W - m.l - m.r) / D.days.length;
+  let g = '';
+  for (const v of ticks(lo, hi, 5)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)" stroke-width="${v === 0 ? 0 : 1}"/><text x="${m.l - 6}" y="${y(v) + 3.5}" text-anchor="end">${tickK(v)}</text>`;
+  D.days.forEach((d, i) => {
+    const x0 = m.l + i * band, cx = x0 + band / 2, p = per[i], bw = Math.max(8, Math.min(30, (band - 12) / 2));
+    if (state.day === i) g += `<rect x="${x0 + 1}" y="${m.t}" width="${band - 2}" height="${H - m.t - 6}" fill="var(--panel)"/>`;
+    if (d.ran) {
+      g += `<path d="${bar(cx - bw - 1, bw, y(0), y(p.s), 3)}" fill="var(--short)"/><path d="${bar(cx + 1, bw, y(0), y(p.l), 3)}" fill="var(--long)"/>`;
+      g += `<line x1="${cx - bw - 4}" x2="${cx + bw + 4}" y1="${y(p.s + p.l)}" y2="${y(p.s + p.l)}" stroke="var(--ink)" stroke-width="2.5"/>`;
+    } else {
+      g += `<rect x="${x0 + 4}" y="${m.t + 4}" width="${band - 8}" height="${H - m.t - m.b - 8}" fill="none" stroke="var(--rule)" stroke-dasharray="3 3"/>`;
+    }
+    const [wd, dn] = d.short.split(' ');
+    g += `<text x="${cx}" y="${H - m.b + 15}" text-anchor="middle" class="strong">${wd}</text><text x="${cx}" y="${H - m.b + 28}" text-anchor="middle">${narrow ? dn : d.label.slice(4)}</text>`;
+    g += `<text x="${cx}" y="${H - m.b + 43}" text-anchor="middle" class="${d.ran ? 'strong' : 'muted'}">${d.ran ? moneyK(p.s + p.l, narrow) : 'not run'}</text>`;
+  });
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink-3)" stroke-width="1"/>`;
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;
+  const say = i => {
+    const d = D.days[i], p = per[i];
+    $('#daysRead').textContent = d.ran
+      ? `${d.label}  shorts ${money(p.s)} (${p.ns}, ${wr(p.ws, p.ns)})  longs ${money(p.l)} (${p.nl}, ${wr(p.wl, p.nl)})  net ${money(p.s + p.l)}.  QQQ opened ${pct(d.gap)} from the prior close, then ${pct(d.oc)} open to close.`
+      : `${d.label}  did not run` + (D.replay[d.date] ? `: the pre-open check stopped it. A replay afterwards, not counted here, gave ${money(D.replay[d.date].opt)} on options and ${money(D.replay[d.date].sh)} on shares.` : ': no trades were recorded.');
+  };
+  const idx = x => Math.max(0, Math.min(D.days.length - 1, Math.floor((x - m.l) / band)));
+  pointerX(host, x => say(idx(x)), () => rest());
+  host.onclick = e => { const r = host.getBoundingClientRect(), i = idx(e.clientX - r.left); if (D.days[i].ran) setDay(state.day === i ? -1 : i); };
+  const rest = () => { if (state.day >= 0) say(state.day); else $('#daysRead').textContent = 'Hover or tap a day for its numbers.'; };
+  rest();
+  const rows = D.days.map((d, i) => d.ran
+    ? `<tr><td>${d.label}</td><td class="n">${money(per[i].s)}</td><td class="n">${per[i].ns}</td><td class="n">${money(per[i].l)}</td><td class="n">${per[i].nl}</td><td class="n">${money(per[i].s + per[i].l)}</td><td class="n">${pct(d.gap)}</td><td class="n">${pct(d.oc)}</td></tr>`
+    : `<tr><td>${d.label}</td><td colspan="5">did not run</td><td class="n">${pct(d.gap)}</td><td class="n">${pct(d.oc)}</td></tr>`).join('');
+  $('#daysTable').innerHTML = `<table><thead><tr><th>Day</th><th class="n">Shorts</th><th class="n">Trades</th><th class="n">Longs</th><th class="n">Trades</th><th class="n">Net</th><th class="n">QQQ gap</th><th class="n">QQQ open to close</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+/* ---------- 2. running total against QQQ ---------- */
+function drawRun() {
+  const host = $('#runPlot'), W = Math.max(280, host.clientWidth), narrow = W < 520;
+  const m = { l: 50, r: narrow ? 50 : 70, t: 20, b: 22 }, hP = 120, gap = 24, hC = 210, H = m.t + hP + gap + hC + m.b;
+  const idxs = state.day < 0 ? D.days.map((_, i) => i) : [state.day], n = idxs.length, dw = (W - m.l - m.r) / n, pad = n > 1 ? 3 : 0;
+  const X = (k, minute) => m.l + k * dw + pad + (dw - 2 * pad) * (Math.min(Math.max(minute, 570), 960) - 570) / 390;
+  $('#runTitle').textContent = state.day < 0 ? "Running total against QQQ's price" : `${D.days[state.day].label}: running total against QQQ's price`;
+  // cumulative banked P&L per five-minute slot
+  const S = [], L = []; let cs = 0, cl = 0;
+  idxs.forEach(di => {
+    const s = new Array(78).fill(0), l = new Array(78).fill(0);
+    for (const t of D.trades) if (armOK(t) && t[0] === di) { const j = Math.max(0, Math.min(77, Math.floor((t[7] - 570) / 5))); (t[4] ? s : l)[j] += t[8]; }
+    const a = [], b = []; for (let j = 0; j < 78; j++) { cs += s[j]; cl += l[j]; a.push(cs); b.push(cl); }
+    S.push(a); L.push(b);
+  });
+  const all = [0].concat(S.flat(), L.flat(), S.flat().map((v, i) => v + L.flat()[i]));
+  let lo = Math.min(...all), hi = Math.max(...all); const pv = (hi - lo) * 0.07 || 100; lo -= pv; hi += pv;
+  const yC0 = m.t + hP + gap, yC = v => yC0 + hC * (hi - v) / (hi - lo);
+  const px = idxs.flatMap(di => [D.days[di].lo, D.days[di].hi, D.days[di].open]);
+  let plo = Math.min(...px), phi = Math.max(...px); const pp = (phi - plo) * 0.08 || 1; plo -= pp; phi += pp;
+  const yP = v => m.t + hP * (phi - v) / (phi - plo);
+  let g = '';
+  for (const v of ticks(plo, phi, 4)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yP(v)}" y2="${yP(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${yP(v) + 3.5}" text-anchor="end">${v.toFixed(0)}</text>`;
+  for (const v of ticks(lo, hi, 5)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yC(v)}" y2="${yC(v)}" stroke="var(--rule)" stroke-width="${v === 0 ? 0 : 1}"/><text x="${m.l - 6}" y="${yC(v) + 3.5}" text-anchor="end">${tickK(v)}</text>`;
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yC(0)}" y2="${yC(0)}" stroke="var(--ink-3)"/>`;
+  let pathS = `M${X(0, 570)},${yC(0)}`, pathL = pathS, pathN = pathS, lastClose = null;
+  idxs.forEach((di, k) => {
+    const d = D.days[di], xa = m.l + k * dw, cx = xa + dw / 2;
+    if (k > 0) g += `<line x1="${xa}" x2="${xa}" y1="${m.t - 4}" y2="${yC0 + hC}" stroke="var(--rule)"/>`;
+    if (!d.ran) g += `<rect x="${xa + 1}" y="${yC0}" width="${dw - 2}" height="${hC}" fill="var(--panel)"/><text x="${cx}" y="${yC0 + 14}" text-anchor="middle" class="muted">${narrow ? 'no run' : 'did not run'}</text>`;
+    g += `<text x="${cx}" y="${m.t - 8}" text-anchor="middle" class="strong">${n > 1 && narrow ? d.short.split(' ')[1] : d.short}</text>`;
+    let p = `M${X(k, 570)},${yP(d.open)}`;
+    for (const [mm, c] of d.px) p += `L${X(k, mm + 5).toFixed(1)},${yP(c).toFixed(1)}`;
+    if (lastClose !== null) g += `<line x1="${lastClose[0]}" y1="${lastClose[1]}" x2="${X(k, 570)}" y2="${yP(d.open)}" stroke="var(--ink-3)" stroke-dasharray="2 3"/>`;
+    g += `<path d="${p}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/>`;
+    const last = d.px[d.px.length - 1]; lastClose = [X(k, last[0] + 5), yP(last[1])];
+    if (n === 1) for (let h = 10; h <= 16; h++) g += `<text x="${X(k, h * 60)}" y="${H - 6}" text-anchor="middle">${h}:00</text>`;
+    for (let j = 0; j < 78; j++) {
+      const x = X(k, 575 + 5 * j).toFixed(1);
+      pathS += `H${x}V${yC(S[k][j]).toFixed(1)}`; pathL += `H${x}V${yC(L[k][j]).toFixed(1)}`; pathN += `H${x}V${yC(S[k][j] + L[k][j]).toFixed(1)}`;
+    }
+  });
+  g += `<path d="${pathL}" fill="none" stroke="var(--long)" stroke-width="2"/><path d="${pathS}" fill="none" stroke="var(--short)" stroke-width="2"/><path d="${pathN}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+  // end labels, nudged apart
+  const fS = S[n - 1][77], fL = L[n - 1][77], ends = [['s', fS, 'var(--short)'], ['l', fL, 'var(--long)'], ['n', fS + fL, 'var(--ink)']].map(e => ({ v: e[1], c: e[2], y: yC(e[1]) })).sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
+  const xe = W - m.r;
+  for (const e of ends) g += `<circle cx="${xe}" cy="${yC(e.v)}" r="3.5" fill="${e.c}" stroke="var(--surface)" stroke-width="1.5"/><text x="${xe + 7}" y="${e.y + 3.5}" class="strong">${moneyK(e.v, narrow)}</text>`;
+  g += `<text x="${m.l}" y="${yC0 - 6}" class="muted">banked profit and loss</text><g id="runCross"></g>`;
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;
+  const rest = () => { $('#runRead').textContent = `${state.day < 0 ? 'All ' + ranDays() + ' sessions' : D.days[state.day].label}, ${armName()}: shorts ${money(fS)}, longs ${money(fL)}, net ${money(fS + fL)}.`; const c = host.querySelector('#runCross'); if (c) c.innerHTML = ''; };
+  pointerX(host, x => {
+    const k = Math.max(0, Math.min(n - 1, Math.floor((x - m.l) / dw))), d = D.days[idxs[k]];
+    const f = Math.max(0, Math.min(1, (x - (m.l + k * dw + pad)) / (dw - 2 * pad))), j = Math.max(0, Math.min(77, Math.round(f * 78) - 1));
+    const minute = 575 + 5 * j, xx = X(k, minute);
+    let price = d.open; for (const [mm, c] of d.px) if (mm + 5 <= minute) price = c;
+    const s = S[k][j], l = L[k][j];
+    host.querySelector('#runCross').innerHTML = `<line x1="${xx}" x2="${xx}" y1="${m.t}" y2="${yC0 + hC}" stroke="var(--ink-3)"/><circle cx="${xx}" cy="${yP(price)}" r="3.5" fill="var(--ink)" stroke="var(--surface)" stroke-width="1.5"/><circle cx="${xx}" cy="${yC(s)}" r="3.5" fill="var(--short)" stroke="var(--surface)" stroke-width="1.5"/><circle cx="${xx}" cy="${yC(l)}" r="3.5" fill="var(--long)" stroke="var(--surface)" stroke-width="1.5"/><circle cx="${xx}" cy="${yC(s + l)}" r="3.5" fill="var(--ink)" stroke="var(--surface)" stroke-width="1.5"/>`;
+    $('#runRead').textContent = `${d.label} ${hhmm(minute)}  QQQ ${price.toFixed(2)}  shorts ${money(s)}  longs ${money(l)}  net ${money(s + l)}` + (d.ran ? '' : '  (did not run)') + (state.day < 0 ? '  running since ' + D.days[0].label : '');
+  }, rest);
+  rest();
+}
+
+/* ---------- 3. where it went ---------- */
+function drawRows() {
+  const tr = sel(), by = new Map();
+  const keyOf = t => state.dim === 'setup' ? D.setups[t[2]] : state.dim === 'sym' ? D.syms[t[3]] : state.dim === 'exit' ? EXIT_LABEL[D.exits[t[5]]] : hhmm(Math.floor(t[6] / 30) * 30);
+  for (const t of tr) { const k = keyOf(t); if (!by.has(k)) by.set(k, []); by.get(k).push(t); }
+  let rows = [...by.entries()].map(([k, v]) => ({ k, ...split(v) }));
+  rows.sort(state.dim === 'time' ? (a, b) => a.k < b.k ? -1 : 1 : (a, b) => (a.s + a.l) - (b.s + b.l));
+  const neg = r => Math.min(r.s, 0) + Math.min(r.l, 0), pos = r => Math.max(r.s, 0) + Math.max(r.l, 0);
+  const nMax = Math.max(1, ...rows.map(r => -neg(r))), pMax = Math.max(1, ...rows.map(pos)), tot = nMax + pMax, z = 100 * nMax / tot;
+  const w = v => 100 * Math.abs(v) / tot;
+  $('#rows').innerHTML = rows.length ? rows.map(r => {
+    let seg = '', left = z, right = z;
+    for (const [v, c] of [[r.s, 's'], [r.l, 'l']]) {
+      if (v < 0) { left -= w(v); seg += `<i class="segm ${c}" style="left:${left}%;width:${w(v)}%"></i>`; }
+      else if (v > 0) { seg += `<i class="segm ${c}" style="left:${right}%;width:${w(v)}%"></i>`; right += w(v); }
+    }
+    const lab = state.dim === 'time' ? `${r.k} to ${hhmm(parseInt(r.k) * 60 + parseInt(r.k.slice(3)) + 30)}` : r.k;
+    return `<div class="row"><div class="lab">${lab}</div><div class="track"><i class="zero" style="left:${z}%"></i>${seg}</div><div class="val"><b>${money(r.s + r.l)}</b><br>short ${money(r.s)}, long ${money(r.l)}<br>${nTrades(r.ns + r.nl)}, ${wr(r.ws + r.wl, r.ns + r.nl)}</div></div>`;
+  }).join('') : '<p class="small">No trades for this choice.</p>';
+}
+
+/* ---------- 4. the whole record ---------- */
+function drawCtx() {
+  const host = $('#ctxPlot'), W = Math.max(280, host.clientWidth), narrow = W < 520;
+  const m = { l: 50, r: narrow ? 50 : 70, t: 14, b: 22 }, hP = 100, gap = 22, hC = 190, H = m.t + hP + gap + hC + m.b;
+  const C = D.ctx, n = C.length, pick = c => state.arm === 'both' ? [c[2] + c[4], c[3] + c[5]] : state.arm === 'opt' ? [c[2], c[3]] : [c[4], c[5]];
+  const X = i => m.l + (W - m.l - m.r) * i / (n - 1);
+  const S = [], L = []; let cs = 0, cl = 0; for (const c of C) { const [s, l] = pick(c); cs += s; cl += l; S.push(cs); L.push(cl); }
+  const all = [0].concat(S, L); let lo = Math.min(...all), hi = Math.max(...all); const pv = (hi - lo) * 0.07; lo -= pv; hi += pv;
+  const yC0 = m.t + hP + gap, yC = v => yC0 + hC * (hi - v) / (hi - lo);
+  const ps = C.map(c => c[1]); let plo = Math.min(...ps), phi = Math.max(...ps); const pp = (phi - plo) * 0.08; plo -= pp; phi += pp;
+  const yP = v => m.t + hP * (phi - v) / (phi - plo);
+  const i0 = C.findIndex(c => c[0] >= D.first);
+  let g = `<rect x="${X(i0) - 3}" y="${m.t}" width="${X(n - 1) - X(i0) + 6}" height="${yC0 + hC - m.t}" fill="var(--panel)"/>`;
+  for (const v of ticks(plo, phi, 3)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yP(v)}" y2="${yP(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${yP(v) + 3.5}" text-anchor="end">${v.toFixed(0)}</text>`;
+  for (const v of ticks(lo, hi, 5)) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yC(v)}" y2="${yC(v)}" stroke="var(--rule)" stroke-width="${v === 0 ? 0 : 1}"/><text x="${m.l - 6}" y="${yC(v) + 3.5}" text-anchor="end">${tickK(v)}</text>`;
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${yC(0)}" y2="${yC(0)}" stroke="var(--ink-3)"/>`;
+  let mon = ''; C.forEach((c, i) => { const mo = c[0].slice(5, 7); if (mo !== mon) { if (mon) g += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][+mo]}</text>`; mon = mo; } });
+  const line = (arr, yf) => arr.map((v, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + yf(v).toFixed(1)).join('');
+  g += `<path d="${line(ps, yP)}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/>`;
+  g += `<path d="${line(L, yC)}" fill="none" stroke="var(--long)" stroke-width="2" stroke-linejoin="round"/><path d="${line(S, yC)}" fill="none" stroke="var(--short)" stroke-width="2" stroke-linejoin="round"/>`;
+  const ends = [{ v: S[n - 1], c: 'var(--short)' }, { v: L[n - 1], c: 'var(--long)' }].map(e => ({ ...e, y: yC(e.v) })).sort((a, b) => a.y - b.y);
+  if (ends[1].y - ends[0].y < 13) ends[1].y = ends[0].y + 13;
+  for (const e of ends) g += `<circle cx="${X(n - 1)}" cy="${yC(e.v)}" r="3.5" fill="${e.c}" stroke="var(--surface)" stroke-width="1.5"/><text x="${X(n - 1) + 7}" y="${e.y + 3.5}" class="strong">${moneyK(e.v, narrow)}</text>`;
+  g += `<g id="ctxCross"></g>`;
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;
+  const dlabel = s => new Date(s + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const rest = () => { $('#ctxRead').textContent = `Since ${dlabel(C[0][0])}, ${armName()}: shorts ${money(S[n - 1])}, longs ${money(L[n - 1])}.`; const c = host.querySelector('#ctxCross'); if (c) c.innerHTML = ''; };
+  pointerX(host, x => {
+    const i = Math.max(0, Math.min(n - 1, Math.round((x - m.l) / (W - m.l - m.r) * (n - 1)))), [s, l] = pick(C[i]);
+    host.querySelector('#ctxCross').innerHTML = `<line x1="${X(i)}" x2="${X(i)}" y1="${m.t}" y2="${yC0 + hC}" stroke="var(--ink-3)"/><circle cx="${X(i)}" cy="${yP(ps[i])}" r="3.5" fill="var(--ink)" stroke="var(--surface)" stroke-width="1.5"/><circle cx="${X(i)}" cy="${yC(S[i])}" r="3.5" fill="var(--short)" stroke="var(--surface)" stroke-width="1.5"/><circle cx="${X(i)}" cy="${yC(L[i])}" r="3.5" fill="var(--long)" stroke="var(--surface)" stroke-width="1.5"/>`;
+    $('#ctxRead').textContent = `${dlabel(C[i][0])}  QQQ closed ${ps[i].toFixed(2)}  that day: shorts ${money(s)}, longs ${money(l)}  running: shorts ${money(S[i])}, longs ${money(L[i])}`;
+  }, rest);
+  rest();
+}
+
+/* ---------- words built from the same numbers ---------- */
+function words() {
+  const all = D.trades, a = split(all), stopKinds = ['stop', 'trail', 'failed'];
+  const e = split(all.filter(t => t[6] < 600)), late = split(all.filter(t => t[6] >= 600));
+  const stops = all.filter(t => stopKinds.includes(D.exits[t[5]])), kept = all.filter(t => ['target', 'eod'].includes(D.exits[t[5]]));
+  const sum = r => r.reduce((x, t) => x + t[8], 0);
+  const per = D.days.map((d, i) => ({ d, net: sum(all.filter(t => t[0] === i)) })).filter(x => x.d.ran);
+  const best = per.reduce((p, c) => c.net > p.net ? c : p), worst = per.reduce((p, c) => c.net < p.net ? c : p);
+  const arms = [0, 1].map(k => split(all.filter(t => t[1] === k)));
+  const cells = {}; for (const t of all) { const k = (t[4] ? 'shorts' : 'longs') + ' opened ' + (t[6] < 600 ? 'before 10:00' : 'after 10:00'); cells[k] = (cells[k] || 0) + t[8]; }
+  const big = Object.entries(cells).sort((x, y) => Math.abs(y[1]) - Math.abs(x[1]))[0];
+  const pre = D.ctx.filter(c => c[0] < D.first), preS = pre.reduce((x, c) => x + c[2] + c[4], 0), preL = pre.reduce((x, c) => x + c[3] + c[5], 0);
+  const top = pre.map(c => [c[0], c[2] + c[4]]).sort((x, y) => y[1] - x[1]).slice(0, 3), topSum = top.reduce((x, c) => x + c[1], 0);
+  const dl = s => new Date(s + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const d0 = D.days[0], d1 = D.days[D.days.length - 1], n = v => '<span class="num">' + v + '</span>';
+  $('#ctxText').innerHTML = `In the ${pre.length} sessions before this window, shorts ${(molH(preS))} and longs ${(molH(preL))}. The three best short days (${top.map(c => dl(c[0])).join(', ')}) made ${n(plain(topSum))} between them. Over this window QQQ went from ${d0.prev.toFixed(0)} to ${d1.close.toFixed(0)}, ${pct(100 * (d1.close / d0.prev - 1))}.`;
+  const idle = D.days.filter(d => !d.ran);
+  $('#notes').innerHTML =
+    `<li><b>By arm.</b> Options (main strike) ${(molH(arms[0].s + arms[0].l))} on ${arms[0].ns + arms[0].nl} trades. Shares ${(molH(arms[1].s + arms[1].l))} on ${(arms[1].ns + arms[1].nl).toLocaleString('en-US')}.</li>` +
+    `<li><b>By side.</b> Shorts, the bets that a price falls, ${(molH(a.s))} on ${a.ns} trades (${wr(a.ws, a.ns)}). Longs ${(molH(a.l))} on ${a.nl} trades (${wr(a.wl, a.nl)}).</li>` +
+    `<li><b>By time opened.</b> Trades opened before 10:00 ${(molH(e.s + e.l))} (${e.ns + e.nl} trades). Trades opened later ${(molH(late.s + late.l))} (${late.ns + late.nl}).</li>` +
+    `<li><b>By how they closed.</b> ${stops.length} trades ended on a stop, the price at which a trade gives up: ${n(money(sum(stops)))}. ${kept.length} reached their target or ran to the close: ${n(money(sum(kept)))}.</li>` +
+    `<li><b>By day.</b> Best session ${best.d.label} at ${n(money(best.net))}, worst ${worst.d.label} at ${n(money(worst.net))}. ${per.filter(x => x.net > 0).length} of ${per.length} sessions finished up.</li>` +
+    `<li><b>The largest single piece</b> is ${big[0]}: ${n(money(big[1]))}.</li>` +
+    (idle.length ? `<li><b>Not run.</b> ${idle.map(d => d.label).join(', ')}. A hole in the record is shown, never skipped.</li>` : '') +
+    (D.artifact_1127 ? `<li><b>About $${D.artifact_1127.toLocaleString('en-US')} of Friday 27 November's shares loss is not trading.</b> The market shut at 13:00 that day and the shares arm closed positions at after-hours prices. That is fixed from 24 December on.</li>` : '') +
+    `<li><b>Costs.</b> Crossing the gap between buy and sell prices cost roughly ${n(plain(D.cost[1]))} on shares and ${n(plain(D.cost[0]))} on options over the window.</li>`;
+  $('#caution').innerHTML = `<b>This describes where the money sat. It is not a finding.</b> ${per.length} sessions are too few to judge a setup or a side, and which side wins has followed which way the market went. The lab does not know which way the market will go. The forward test stays frozen as it is: nothing here changes what it trades.`;
+}
+
+/* ---------- wiring ---------- */
+function setDay(i) { state.day = i; chips(); figs(); drawDays(); drawRun(); drawRows(); }
+function chips() {
+  $('#dayChips').innerHTML = `<button type="button" data-day="-1" aria-pressed="${state.day < 0}">All days</button>` + D.days.map((d, i) =>
+    `<button type="button" data-day="${i}" aria-pressed="${state.day === i}" ${d.ran ? '' : 'disabled title="Did not run"'}>${d.short}${d.ran ? '' : ' (not run)'}</button>`).join('');
+}
+$('#dayChips').addEventListener('click', e => { const b = e.target.closest('button[data-day]'); if (b && !b.disabled) setDay(+b.dataset.day); });
+document.querySelectorAll('button[data-arm]').forEach(b => b.addEventListener('click', () => {
+  state.arm = b.dataset.arm; document.querySelectorAll('button[data-arm]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  figs(); drawDays(); drawRun(); drawRows(); drawCtx();
+}));
+document.querySelectorAll('button[data-dim]').forEach(b => b.addEventListener('click', () => {
+  state.dim = b.dataset.dim; document.querySelectorAll('button[data-dim]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawRows();
+}));
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { drawDays(); drawRun(); drawCtx(); }, 120); });
+lede(); chips(); figs(); drawDays(); drawRun(); drawRows(); drawCtx(); words();
+</script>
