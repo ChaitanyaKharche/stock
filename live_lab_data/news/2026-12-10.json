@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-10",
+ "fetched_at_et": "2026-12-10T07:30:16",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-12-09T16:00:00",
+ "window_to": "2026-12-10T07:30:16.996520",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "DR Congo war: In Goma, fashion takes to the streets despite the violence",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
+   "publishDate": "2026-12-10T00:28:17+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+   "link": "https://www.cnbc.com/2026/12/09/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "publishDate": "2026-12-10T00:23:10+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Dow Industrials closed marginally below the flatline Wednesday in volatile trading after the Federal Reserve forecast two more rate hikes in the new year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Lululemon (LULU) Stock Rebounds As Q3 Results Expose Profit Quality Risk",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/lululemon-lulu-stock-rebounds-q3-002047185.html",
+   "publishDate": "2026-12-10T00:20:47+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Lululemon athletica just dropped its Q3 2027 scorecard, and the first move belonged to traders, not shoppers. After a tough stretch that left the stock down about 11% over the past month, the shares jumped 3.7% to US$99.64 in the first full session after the release. The headline story is a sharp profitability squeeze. Net income for the quarter came in at US$191 million on US$2.34b of sales, with earnings per share of US$1.74, and a meaningful slice of that profit was lifted by one off...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cracker Barrel (CBRL) Stock Sees Fair Value Lift After Q1 Beat And Raised Guidance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cracker-barrel-cbrl-stock-sees-002015335.html",
+   "publishDate": "2026-12-10T00:20:15+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The latest update on Cracker Barrel Old Country Store lifts fair value from about US$53.86 to roughly US$67.86, a move that helps explain why published price targets now range from the low US$50s to the mid US$80s. Analysts pointing higher often link their targets in the US$65 to US$85 band to expectations of better execution and improved margins, while more cautious voices focus on traffic and cost risks. As you read on, you will see how to track these shifting assumptions and what they may...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SK hynix (KOSE:A000660) Pullback Tests The Bull Case As Undervalued View Holds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-pullback-001535844.html",
+   "publishDate": "2026-12-10T00:15:35+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "SK hynix (KOSE:A000660) has been drawing attention after recent trading, with the stock showing mixed short term performance even as longer term returns remain strong over the past year and beyond. Short term sentiment around SK hynix has cooled, with the share price down 3.23% over the last day and 4.80% over the past week, even after a stronger 8.19% 1 month share price return following an 81.54% year to date gain and a very large multiyear total shareholder return that signals momentum has...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Inflation likely stayed high last month even as gas prices fell",
+   "link": "https://finance.yahoo.com/economy/policy/articles/inflation-likely-stayed-high-last-001531961.html",
+   "publishDate": "2026-12-10T00:15:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "WASHINGTON (AP) — Inflation likely remained elevated last month even as gas costs fell in the latest sign that stubbornly high prices are straining Americans' budgets. Consumer prices are forecast to have risen 3.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Myer latest Australian retailer to report lower sales after David Jones collapse",
+   "link": "https://www.reuters.com/business/retail-consumer/myer-latest-australian-retailer-report-lower-sales-after-david-jones-collapse-2026-12-10/",
+   "publishDate": "2026-12-10T00:13:22.308000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Australian department store Myer Holdings reported a decline in sales as ​inflation and high borrowing costs weighed ‌on consumers, it said on Thursday, a month after rival David Jones collapsed into ​administration.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "publishDate": "2026-12-10T00:10:37+00:00",
+   "source": "www.cnbc.com",
+   "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878",
+   "publishDate": "2026-12-10T00:10:18+00:00",
+   "source": "www.investing.com",
+   "summary": "- U.S. stock index futures rose on Wednesday evening, buoyed by gains in Nvidia after the chipmaker submitted a delayed filing and cleared a regulatory overhang for the stock.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
+   "link": "https://www.reuters.com/business/japans-wholesale-inflation-accelerates-cements-case-boj-rate-hike-2026-12-10/",
+   "publishDate": "2026-12-10T00:06:13.827000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Japan's annual wholesale inflation ​accelerated for a second straight month ‌in November, data showed on Thursday, highlighting broadening price pressures that cement the case ​for further interest rate hikes by ​the central bank.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's wholesale inflation accelerates, cements case for BOJ rate hike",
+   "link": "https://www.channelnewsasia.com/business/japans-wholesale-inflation-accelerates-cements-case-boj-rate-hike-6660356",
+   "publishDate": "2026-12-10T00:05:41+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Dec 10 : Japan's annual wholesale inflation accelerated for a second straight month in November, data showed on Thursday, highlighting broadening price pressures that cement the case for further interest rate hikes by the central bank.The data comes ahead of the Bank of Japan's two-day policy meeting e",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+   "link": "https://www.channelnewsasia.com/business/japan-wholesale-inflation-accelerates-bolstering-case-boj-rate-hikes-6660356",
+   "publishDate": "2026-12-10T00:05:41+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Dec 10 : Japan's annual wholesale inflation accelerated for a second straight month in November and at a faster-than-expected pace, data showed on Thursday, suggesting broadening price pressures will keep the central bank on track for further rate rises.The data comes ahead of the Bank of Japan's two-d",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ameerex Corporation Pivots to Rare Earths Minerals, Signs for 41,700-Ha Brazil Package, Advances Balfour",
+   "link": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/ameerex-corporation-pivots-to-rare-earths-minerals-signs-for-41-700-h-1551939",
+   "publishDate": "2026-12-10T00:05:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Ameerex Corporation (OTCID:HIRU) (\"Ameerex\") pivoted to rare earths as its core focus, signing a term sheet with Patagonia Lithium Ltd for 100% of 25 Brazilian concessions. ​BRAZIL RARE EARTHS: TIER-1 DISTRICT & 100% EARN-IN ​Marking its inaugural entry into rare earth mining within the same premier jurisdiction, AMEEREX CORPORATION proudly unveils its new acquisition package comprising 25 concessions spanning approximately 41,700 hectares...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates",
+   "link": "https://finance.yahoo.com/real-estate/articles/home-shoppers-options-taking-sting-000141100.html",
+   "publishDate": "2026-12-10T00:01:41+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "LOS ANGELES (AP) — For prospective homebuyers, a mortgage rate above 7% can seem like a show-stopper. But there are ways to get a better rate.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The challenges facing California's wine industry",
+   "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+   "publishDate": "2026-12-10T00:00:10+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chevron Plans to Hold Its Permian Output Flat Through the 2030s",
+   "link": "https://finance.yahoo.com/energy/articles/chevron-plans-hold-permian-output-000000981.html",
+   "publishDate": "2026-12-10T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Chevron plans to keep Permian production flat through the end of the 2030s, cutting shale spending while shifting growth capital toward Argentina, Guyana, and offshore projects.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin holds No. 53 spot on the Roundtable 100",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-no-53-spot-235700978.html",
+   "publishDate": "2026-12-09T23:57:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin scores high on market dominance but low on value on the Roundtable 100.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed Raises Key Rate as Battle Against Inflation Heats Up",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-raises-key-rate-battle-235612962.html",
+   "publishDate": "2026-12-09T23:56:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "As expected, the Federal Reserve raised its benchmark interest rate by a quarter of a point Wednesday, lifting it to a range between 4.0 and 4.25%. The central bank also signaled that it expects to continue raising rates in its ongoing battle against inflation, with at least two more rate increases penciled in for next year. Today’s rate hike, the second in three months, was approved unanimously by the 12-member Federal Open Market Committee, which was meeting for the last time this year. In a s",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nearly Half of Retirees Now Have Credit Card Debt—Here’s Why Their Cash Cushions Keep Shrinking",
+   "link": "https://finance.yahoo.com/markets/articles/nearly-half-retirees-now-credit-235428137.html",
+   "publishDate": "2026-12-09T23:54:28+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Nearly half of retirees have credit card debt, new EBRI data shows, as emergency savings shrink and surprise bills mount.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brazil’s Central Bank Keeps Rates Steady",
+   "link": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71",
+   "publishDate": "2026-12-09T23:54:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The bank’s monetary committee held the Selic benchmark at 13.75% as inflation risks remain elevated.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "'I don't think Vance has it in the bag' - some Republicans hesitant on 2028 chances",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo",
+   "publishDate": "2026-12-09T23:48:51+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bloomberg Businessweek Daily Podcast: Fed Hikes & Broadcom Beats",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/businessweek-daily-podcast-fed-hikes-broadcom-beats-video",
+   "publishDate": "2026-12-09T23:40:17+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "The people, companies and trends shaping the global economy. Watch Carol and Tim LIVE every day on YouTube: http://bit.ly/3vTiACF\n\nOn today’s episode:\n\nAnn Miletti, Allspring Global Investments\nMandeep Singh & Kunjan Sobhani, Bloomberg Intelligence\nKate Gulliver, Wayfair CFO\nMichael Shepard, Bloomberg News (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
+   "publishDate": "2026-12-09T23:33:29+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "A less hawkish tone adopted Federal Reserve Chair Kevin Warsh after the central bank raised its policy rate as expected removes a key risk for markets and could be favorable for Asian assets, according to market watchers.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guidance Cut, and ...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/oxford-industries-inc-oxm-q3-232024288.html",
+   "publishDate": "2026-12-09T23:20:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "AI-generated: Oxford Industries Inc (OXM) posted a 10% comparable sales decline and slashed full-year adjusted EPS guidance to $0.80--$1.00, while launching a multi-year transformation initiative to restore growth",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Daktronics Inc (DAKT) (Q2 2027) Earnings Call Highlights: Record Orders and International ...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/daktronics-inc-dakt-q2-2027-232020178.html",
+   "publishDate": "2026-12-09T23:20:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "AI-generated: Daktronics Inc (DAKT) posted 27% order growth and record international bookings of $47 million, but net sales fell 5% and gross margin contracted to 24.9% amid component inflation and restructuring",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Indian Growth Stocks With Earnings Growth Over 21%",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-earnings-231930302.html",
+   "publishDate": "2026-12-09T23:19:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rising interest rates from the Federal Reserve are pushing up borrowing costs worldwide, which can hit weaker businesses first and hardest. For Indian growth hopefuls, that creates a filter. Stronger balance sheets start to matter more than hype. That is where this group of financially healthier, higher growth potential stocks comes in. This article walks through three such names from the screener and explains why they may merit a closer look at this time. The three stocks highlighted here...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What Makes Coherent Corp. (COHR) an Integral Component of Semiconductor Supply Chain?",
+   "link": "https://finance.yahoo.com/technology/articles/makes-coherent-corp-cohr-integral-231818218.html",
+   "publishDate": "2026-12-09T23:18:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About and Coherent Corp. (NYSE:COHR) ranked 8th on this list. All investors are aware of the companies designing the fastest AI chips. But not many are looking at the small, often overlooked chokepoint which seems to […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Does Onto Innovation (ONTO) Position Itself Across the Semiconductor Market?",
+   "link": "https://finance.yahoo.com/technology/articles/does-onto-innovation-onto-position-231740731.html",
+   "publishDate": "2026-12-09T23:17:40+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About and Onto Innovation Inc. (NYSE:ONTO) ranked 7th on this list. All investors are aware of the companies designing the fastest AI chips. But not many are looking at the small, often overlooked chokepoint which seems […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Australian Founder Led Stocks With Earnings Growth Over 29%",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-australian-founder-led-stocks-231735816.html",
+   "publishDate": "2026-12-09T23:17:35+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Federal Reserve keeps lifting interest rates, pushing up borrowing costs and putting extra pressure on many listed companies. Founder run Australian businesses can respond differently when the person who built the firm still has skin in the game and reputational capital on the line. This article walks through three founder led stocks from our screener that show how deeply aligned leadership can approach risk, spending and growth. The three stocks highlighted here offer a compelling...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+   "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+   "publishDate": "2026-12-09T23:17:22+00:00",
+   "source": "www.cnbc.com",
+   "summary": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Here is How KLA Corp. (KLAC) is Adding Value Within the Semiconductor Space",
+   "link": "https://finance.yahoo.com/technology/articles/kla-corp-klac-adding-value-231701728.html",
+   "publishDate": "2026-12-09T23:17:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About and KLA Corp. (NASDAQ:KLAC) ranked 6th on this list. All investors are aware of the companies designing the fastest AI chips. But not many are looking at the small, often overlooked chokepoint which seems to […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About",
+   "link": "https://finance.yahoo.com/technology/articles/5-semiconductor-stocks-benefiting-supply-231438326.html",
+   "publishDate": "2026-12-09T23:14:38+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "All investors are aware of the companies designing the fastest AI chips. But not many are looking at the small, often overlooked chokepoint which seems to be holding back the data center rollouts. Here, we are referring to advanced packaging. The semiconductor playbook had been straightforward for decades. The idea mostly revolved around shrinking the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Here is Why Investors Should Not Ignore Corning’s (GLW) Hidden Semiconductor Supply Chain Role",
+   "link": "https://finance.yahoo.com/technology/ai/articles/why-investors-not-ignore-corning-231343503.html",
+   "publishDate": "2026-12-09T23:13:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About, and Corning Inc. (NYSE:GLW) ranked 10th on this list. All investors are aware of the companies designing the fastest AI chips. But not many are looking at the small, often overlooked chokepoint which seems to […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Linde plc (LIN) Capitalizing on a Supply Chain Trick That Nobody is Talking About",
+   "link": "https://finance.yahoo.com/technology/ai/articles/linde-plc-lin-capitalizing-supply-231259180.html",
+   "publishDate": "2026-12-09T23:12:59+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 10 Semiconductor Stocks Benefiting From a Supply Chain Trick Nobody Is Talking About and Linde plc (NASDAQ:LIN) ranked 9th on this list. All investors are aware of the companies designing the fastest AI chips. But not many are looking at the small, often overlooked chokepoint which seems to […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Fed Signaled More Interest Rate Hikes Are Coming. Here’s What You Need to Know",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-signaled-more-interest-rate-230927384.html",
+   "publishDate": "2026-12-09T23:09:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Federal Reserve signaled on Wednesday it’ll keep raising interest rates in 2027. That promises to make borrowing more expensive but aims to ease the burden of persistent inflation.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "J&J's stock slides again after another big long-term promise",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/j-js-stock-slides-again-230700840.html",
+   "publishDate": "2026-12-09T23:07:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Johnson & Johnson’s investor day followed a script shareholders know too well this year. This time, the trigger sits in 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+   "publishDate": "2026-12-09T23:05:36+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "US equity-index futures advanced as falling Treasury yields buoyed equities after the Federal Reserve raised interest rates as expected, boosting confidence in the central bank’s determination to bring down inflation.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Youth unemployment: Can $34,000 buy you a decent job in China? This family thought so",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+   "publishDate": "2026-12-09T23:05:22+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Egypt raises fuel prices by around 10% amid global energy market pressures",
+   "link": "https://www.reuters.com/business/energy/egypt-raises-fuel-prices-by-around-10-amid-global-energy-market-pressures-2026-12-09/",
+   "publishDate": "2026-12-09T23:04:42.789000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Egypt hiked the prices of a wide range of fuel products by around 10%, the petroleum ministry said on Wednesday, marking the second increase ​in 2026 as geopolitical tensions impact global oil and gas prices.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "This Stock is Among the Ones Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-among-ones-billionaire-seth-230418375.html",
+   "publishDate": "2026-12-09T23:04:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Aon plc (NYSE:AON) ranked 10th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Union Pacific Corporation (UNP) is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/union-pacific-corporation-unp-among-230253107.html",
+   "publishDate": "2026-12-09T23:02:53+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Union Pacific Corporation (NYSE:UNP) ranked 9th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Here’s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html",
+   "publishDate": "2026-12-09T23:01:23+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Visa Inc. (NYSE:V) ranked 8th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Kevin Warsh just raised rates on a country building data centers at a $105.2 billion pace and buying homes at the slowest clip since 2010",
+   "link": "https://finance.yahoo.com/economy/policy/articles/kevin-warsh-just-raised-rates-230022399.html",
+   "publishDate": "2026-12-09T23:00:22+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "AI data center spending isn't very sensitive to interest rates, a former Richmond Fed economist says. Housing, with sales at a 16-year low, is.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Wesco International (WCC) Ranks Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-wesco-international-wcc-ranks-230002352.html",
+   "publishDate": "2026-12-09T23:00:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Wesco International, Inc. (NYSE:WCC) ranked 7th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "This hedge fund CEO has 7 reasons to dump a stock — and 1 ‘golden rule’ most investors break every time. Are you guilty?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hedge-fund-ceo-7-reasons-230000295.html",
+   "publishDate": "2026-12-09T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Selling a stock isn’t all about underperformance. A myriad of other issues play an influential role, too.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Five Takeaways From Marco Rubio’s Marathon End-of-Year Briefing",
+   "link": "https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766",
+   "publishDate": "2026-12-09T23:00:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The secretary of state spoke on topics ranging from Iran, Venezuela and the war in Ukraine, but was mum on his own 2028 ambitions.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
+   "link": "https://finance.yahoo.com/energy/articles/u-turns-oil-traders-keep-230000206.html",
+   "publishDate": "2026-12-09T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The U.S. is reportedly seeking help from commodity traders to boost Middle Eastern oil exports as efforts to reopen the Strait of Hormuz have failed.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "publishDate": "2026-12-09T22:59:12+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Billionaire Seth Klarman Trusts This Stock: Should You Buy?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-seth-klarman-trusts-stock-225843558.html",
+   "publishDate": "2026-12-09T22:58:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of the 77% Conviction: The 10 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio and Alphabet Inc. (NASDAQ:GOOG) ranked 6th on this list. Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "77% Conviction: The 5 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/77-conviction-5-stocks-billionaire-225605428.html",
+   "publishDate": "2026-12-09T22:56:05+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Seth Klarman has spent more than four decades looking for opportunities where other investors see little value. The billionaire co-founded Baupost Group in 1982 and is best known for his value-investing philosophy, which he outlines in his book Margin of Safety. Billionaire investor Seth Klarman has been overseeing investments at The Baupost Group since its […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/1-crypto-market-today-dec-225306936.html",
+   "publishDate": "2026-12-09T22:53:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin reclaimed $50,000 as sweeping changes to retirement investment rules and new blockchain security initiatives reshaped the outlook for cryptocurrency markets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed Raises Rates as Warsh Signals More Hikes in 2027",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/the-close-12-9-2026-video",
+   "publishDate": "2026-12-09T22:49:04+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Georgetown Psaros Center for Financial Markets & Policy Distinguished Fellow Lael Brainard, UBS Head of US Rates Strategy Phoebe White, Nuveen CIO Saira Malik, Principal Asset Management Chief Global Strategist Seema Shah, Redpoint Ventures Managing Director Erica Brescia, First Founder & CEO Libby Leffler, National Academy of Engineering President Tsu-Jae King Liu, & Former FDIC Chair Sheila Bair. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html",
+   "publishDate": "2026-12-09T22:48:09+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Amphenol Corporation (NYSE:APH) is placed sixth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value investing. Since launching his firm in 1992 with just $5 […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+   "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070",
+   "publishDate": "2026-12-09T22:45:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed officials signal at least 2 more rate hikes in 2027 to curb inflation",
+   "link": "https://www.foxbusiness.com/economy/fed-officials-signal-least-two-more-rate-hikes-2027-curb-inflation",
+   "publishDate": "2026-12-09T22:41:15+00:00",
+   "source": "www.foxbusiness.com",
+   "summary": "The Federal Reserve raised the benchmark rate 25 basis points to 4%-4.25% as its dot plot projects two more rate hikes next year to curb high inflation.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed Chair Warsh Says Tighter Policy ‘Should Temper Investor Risk-Taking,’ Plus 5 More Takeaways for Stock Investors",
+   "link": "https://www.benzinga.com/markets/equities/26/12/64020352/fed-chair-warsh-says-tighter-policy-should-temper-investor-risk-taking-plus-5-more-takeaways-for-stock-investors",
+   "publishDate": "2026-12-09T22:39:08.044000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Fed raises rates 25 basis points to 4%-4.25%, signals further 2027 hikes, and Warsh says shaky stocks won't derail inflation efforts.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
+   "link": "https://finance.yahoo.com/small-business/articles/surprise-surcharges-hit-77-small-223727317.html",
+   "publishDate": "2026-12-09T22:37:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Unexpected shipping fees reached 77.4% of 500 U.S. small and midsize businesses surveyed by Ship4wd, and 92.6% said disruptions affected them in the past year. The post Surprise surcharges hit 77% of small international shippers, Ship4wd finds appeared first on FreightWaves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+   "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b",
+   "publishDate": "2026-12-09T22:33:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Major indexes claw back initial declines after Fed signals more rate hikes.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video",
+   "publishDate": "2026-12-09T22:30:22+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald Trump to lower borrowing costs. The Federal Open Market Committee voted to raise the benchmark federal funds rate to a range of 4% to 4.25%. Officials penciled in an additional 50 basis points of increases in 2027, according to their median forecast, signaling a growing sense of urgency to curb inflation. We discuss with Ann Miletti, Head of Equity Investments at Allspring Global Investments. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
+   "link": "https://finance.yahoo.com/economy/policy/articles/hey-kevin-warsh-welcome-tightrope-222941188.html",
+   "publishDate": "2026-12-09T22:29:41+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Cut Kevin Warsh some slack. The Federal Reserve has an incredibly tricky job to do, even without President Donald Trump sliding into its DMs.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin’s Quantum Scare Offers ‘Incredible Opportunity,’ Franklin Templeton Exec Says",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64020124/bitcoins-quantum-scare-offers-incredible-opportunity-franklin-templeton-exec-says",
+   "publishDate": "2026-12-09T22:27:06.089000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Bitcoin’s quantum scare could unlock a $500 trillion crypto opportunity as Franklin Templeton backs post-quantum security fixes",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump says Fed has inflation 'yips,' wants to 'kill' economy",
+   "link": "https://seekingalpha.com/news/4681021-trump-says-fed-has-inflation-yips-wants-to-kill-economy",
+   "publishDate": "2026-12-09T22:25:17+00:00",
+   "source": "seekingalpha.com",
+   "summary": "Trump accuses the Fed of trying to derail growth after its 25-basis-point rate hike and renews his call for cuts; Kevin Warsh says it is independent.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BA Stock Layoffs Alert: What to Know as Boeing Prepares to Cut 2,500 Jobs",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ba-stock-layoffs-alert-know-221843555.html",
+   "publishDate": "2026-12-09T22:18:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Boeing stock slides after reports the company plans to cut 2,500 roles in its commercial airplanes division.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brazil holds rates steady again, keeps cautious tone",
+   "link": "https://www.reuters.com/world/americas/brazil-holds-rates-steady-again-keeps-cautious-tone-2026-12-09/",
+   "publishDate": "2026-12-09T22:16:42.554000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Brazil's central bank held interest rates ​steady for a second straight meeting on ‌Wednesday as widely expected, offering no fresh guidance as policymakers balanced persistent inflation pressures against a slowdown ​in economic activity.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brazil holds rates steady again, keeps cautious tone",
+   "link": "https://finance.yahoo.com/economy/policy/articles/brazil-holds-rates-steady-again-221636172.html",
+   "publishDate": "2026-12-09T22:16:36+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Marcela Ayres BRASILIA, Dec 9 (Reuters) - Brazil's central bank held interest rates steady for a second straight meeting on Wednesday as widely expected, offering no fresh guidance as policymakers",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+   "link": "https://apnews.com/article/fertilizer-agriculture-121adbb780b6164590c91bd28e966209",
+   "publishDate": "2026-12-09T22:16:24+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Smucker (SJM) Stock Looks Stretched Despite Its 42% One Year Run",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/smucker-sjm-stock-looks-stretched-221206126.html",
+   "publishDate": "2026-12-09T22:12:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "J. M. Smucker shares are trading near recent highs after a strong run, which puts a spotlight on whether the current price still lines up with what the business earns. With the stock moving and earnings in focus, the key issue is how much of that profit story is already embedded in the share price. The stock is up 41.6% over the past year, which raises the question of how much future earnings power is already reflected in that gain. Smucker is leaning heavily on Uncrustables, where booming...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Here is how the latest rate hike will impact your money",
+   "link": "https://finance.yahoo.com/economy/policy/articles/latest-rate-hike-impact-money-221120217.html",
+   "publishDate": "2026-12-09T22:11:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Lauren Young NEW YORK, Dec 9 (Reuters) - The Federal Reserve's decision to raise interest rates by a quarter of a percentage point is the holiday gift no borrower wants.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d",
+   "publishDate": "2026-12-09T22:10:00+00:00",
+   "source": "www.marketwatch.com",
+   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Canadian Growth Stocks With Revenue Growth Over 21%",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-canadian-growth-stocks-revenue-220930707.html",
+   "publishDate": "2026-12-09T22:09:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The US Federal Reserve has just lifted interest rates again and signalled that borrowing costs may stay elevated into 2027. Higher rates often reward financially solid companies that can still grow their profits. That is exactly the focus here. This article looks at a group of Canadian businesses where analysts expect strong earnings growth and highlights three stocks from this high quality growth pool for closer inspection. The three stocks highlighted here offer a compelling starting point...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trading Day: Fed fires up the engines",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html",
+   "publishDate": "2026-12-09T22:08:56+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Jamie McGeever ORLANDO, Florida, Dec 9 (Reuters) - Wall Street ended a choppy session on Wednesday broadly flat, after the Federal Reserve raised US interest rates and signaled it will raise rates",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "More Than Half of Retirees Say They Didn’t Save Enough in New Survey. Here’s What Blindsided Them",
+   "link": "https://finance.yahoo.com/markets/articles/more-half-retirees-didn-t-220706686.html",
+   "publishDate": "2026-12-09T22:07:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Most retirees left work earlier than planned, and 52% say they saved too little. Here’s what caught them off guard.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BOJ to raise rates in December and twice more to reach 2% next year",
+   "link": "https://www.reuters.com/world/boj-raise-rates-december-twice-more-reach-2-next-year-2026-12-09/",
+   "publishDate": "2026-12-09T22:06:08.828000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The Bank of Japan will raise interest rates by a quarter-point this month, again by end-March and once more to 2% before 2027 ends as inflation remains above its target, according to a Reuters poll ​of economists.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
+   "link": "https://finance.yahoo.com/economy/policy/articles/boj-raise-rates-december-twice-220600874.html",
+   "publishDate": "2026-12-09T22:06:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Satoshi Sugiyama TOKYO, Dec 10 (Reuters) - The Bank of Japan will raise interest rates by a quarter-point this month, again by end-March and once more to 2% before 2027 ends as inflation remains",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
+   "link": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+   "publishDate": "2026-12-09T22:06:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Dec 10 : The Bank of Japan will raise interest rates by a quarter-point this month, again by end-March and once more to 2 per cent before 2027 ends as inflation remains above its target, according to a Reuters poll of economists.All 70 economists in a December 1-9 survey expected the central bank to ra",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "ProQR Announces Positive Full Phase 1 Results for AX-0810 and Additional Preclinical Proof of Concept for AX-0811 in Cholestatic Disease",
+   "link": "https://www.globenewswire.com/news-release/2026/12/09/3418769/33039/en/proqr-announces-positive-full-phase-1-results-for-ax-0810-and-additional-preclinical-proof-of-concept-for-ax-0811-in-cholestatic-disease.html",
+   "publishDate": "2026-12-09T22:05:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "LEIDEN, Netherlands & CAMBRIDGE, Mass., Dec. 09, 2026 (GLOBE NEWSWIRE) -- ProQR Therapeutics N.V. (Nasdaq: PRQR) (ProQR), a clinical-stage company dedicated to changing lives through transformative RNA therapies based on its proprietary ADAR-mediated Axiomer™ RNA editing technology platform, today announced full results from the Phase 1 first-in-human study of AX-0810 in healthy volunteers. The data will be presented today at Nature Conferences’ RNA at the Bench and Bedside V in La Jolla, California.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
+   "link": "https://www.wsj.com/opinion/irans-regime-isnt-dead-but-neither-is-it-resilient-91d20351",
+   "publishDate": "2026-12-09T22:05:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "It clings to power and makes the people it rules miserable. But the war has weakened it considerably.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Crude market likely to be oversupplied entering 2027, Centalion says",
+   "link": "https://www.reuters.com/business/energy/crude-market-likely-be-oversupplied-entering-2027-centalion-says-2026-12-09/",
+   "publishDate": "2026-12-09T22:02:03.586000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The global crude market is likely to be oversupplied heading ‌into next year, driven by increased production from the US, Canada, Argentina and Guyana, trading house Centalion's head of research and strategy said on Wednesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trading Day: Fed fires up the engines",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-09/",
+   "publishDate": "2026-12-09T22:01:19.733000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Wall Street ended a choppy session on Wednesday broadly flat, after the Federal Reserve raised US interest rates and signaled it will raise rates further next year to fight inflation, which officials don't see returning to target until 2028. In volatile trading, Treasury yields fell and the dollar gave back earlier gains to close the day ​little changed.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "WEST FRASER ANNOUNCES 2027 GUIDANCE AND DECLARES DIVIDEND",
+   "link": "https://www.prnewswire.com/news-releases/west-fraser-announces-2027-guidance-and-declares-dividend-302962487.html",
+   "publishDate": "2026-12-09T22:01:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "VANCOUVER, BC, Dec. 9, 2026 /PRNewswire/ -- West Fraser Timber Co. Ltd. (\"West Fraser\" or the \"Company\") (TSX and NYSE: WFG) today announced its 2027 guidance. All dollar amounts in this news release are expressed in U.S. dollars unless noted otherwise. 2027 Guidance Based on our current...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump Slams Fed For Raising Rates",
+   "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/trump-slams-fed-for-raising-rates-60fEcseanNu0lKOpbGcc",
+   "publishDate": "2026-12-09T22:00:20.308000+00:00",
+   "source": "www.wsj.com",
+   "summary": "President Trump sharply criticized the Federal Reserve's decision to raise interest rates on Wednesday. \"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America,\" Trump wrote in a social media post. \"Rather than raising Rates, they should...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Fed’s Warsh has his say — and it’s not what Trump wants",
+   "link": "https://apnews.com/article/interest-rates-federal-reserve-kevin-warsh",
+   "publishDate": "2026-12-09T21:59:13.533000+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Commentary: Daily Nvidia revelations expose Jensen Huang’s deep failure",
+   "link": "https://www.channelnewsasia.com/commentary/nvidia-jensen-huang-senate-hearing-company-future-6650181",
+   "publishDate": "2026-12-09T21:59:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "With each passing day, the picture emerging of Nvidia is one that makes its CEO look dangerously incompetent, says Dave Lee for Bloomberg Opinion.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
+   "link": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+   "publishDate": "2026-12-09T21:49:28+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Federal Reserve Chair Kevin Warsh said \"inflation is too high\" but added that he does not believe the situation is getting worse.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gulf central banks raise rates after Fed hike",
+   "link": "https://www.investing.com/news/economy-news/gulf-central-banks-raise-rates-after-fed-hike-93CH-5077573",
+   "publishDate": "2026-12-09T21:45:19+00:00",
+   "source": "www.investing.com",
+   "summary": "- Central banks across the Gulf Cooperation Council (GCC) raised their key interest rates on Wednesday, following a quarter-of-a-percentage-point rate increase by the U.S. Federal Reserve. Most GCC currencies are pegged to the U.S.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks Recover as Chipmakers Rally and Bond Yields Fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-recover-chipmakers-rally-bond-214459565.html",
+   "publishDate": "2026-12-09T21:44:59+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.01% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.60%. December E-mini S&P futures (ESZ26 ) rose +0.02%, and December E-mini Nasdaq futures...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "publishDate": "2026-12-09T21:42:42+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "White House aide makes stunning move targeting Federal Reserve",
+   "link": "https://finance.yahoo.com/economy/policy/articles/white-house-aide-makes-stunning-214206241.html",
+   "publishDate": "2026-12-09T21:42:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Natalie Harp sends historic email to Fed governors days before a pivotal monetary policy decision.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed's expectation for two more rate hikes in 2027 adds to stagflationary fears, says SA Analyst",
+   "link": "https://seekingalpha.com/news/4680990-feds-expectation-for-two-more-rate-hikes-in-2027-adds-to-stagflationary-fears-says-sa-analyst",
+   "publishDate": "2026-12-09T21:40:42+00:00",
+   "source": "seekingalpha.com",
+   "summary": "Fed's outlook for at least two more rate hikes in 2027 adds to stagflation fears, says Seeking Alpha's Daniel Jones, citing 6,000 November job losses.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "publishDate": "2026-12-09T21:38:45+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Beijing slams 'protectionist' US legislation banning Chinese autos",
+   "link": "https://www.channelnewsasia.com/asia/beijing-response-us-legislation-banning-chinese-autos-6660111",
+   "publishDate": "2026-12-09T21:32:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "The proposed ban could keep Chinese cars out of the US market until at least 2042, with American lawmakers citing threats to jobs and national security.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed hikes rates as existing-home sales fall to lowest pace since 2010",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-hikes-rates-existing-home-213148688.html",
+   "publishDate": "2026-12-09T21:31:48+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Fed raised rates for the second time under Kevin Warsh as November existing-home sales fell to an annual pace of 3.49 million, the lowest since 2010.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
+   "link": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
+   "publishDate": "2026-12-09T21:30:02+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "US Secretary of State Marco Rubio's comments came after Ukrainian President Volodymyr Zelenskyy questioned why Ukraine was not invited to the G20 summit, while Russia will send its foreign minister.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results",
+   "link": "https://www.globenewswire.com/news-release/2026/12/09/3418745/0/en/methode-electronics-inc-reports-fiscal-2027-second-quarter-financial-results.html",
+   "publishDate": "2026-12-09T21:30:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Industrial momentum led by data center growth; margin pressured by industry wide inflation",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "STERIS Completes the Acquisition of Xodus Medical",
+   "link": "https://www.globenewswire.com/news-release/2026/12/09/3418744/0/en/steris-completes-the-acquisition-of-xodus-medical.html",
+   "publishDate": "2026-12-09T21:30:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "DUBLIN, IRELAND, Dec. 09, 2026 (GLOBE NEWSWIRE) -- (GLOBE NEWSWIRE) -- STERIS plc (NYSE: STE) (“STERIS” or the “Company”) today announced that it has completed the previously announced acquisition of Xodus Medical, a specialty surgical products business focused on patient and OR staff safety (the “Xodus Medical Acquisition”). Total consideration was $2.1 billion at closing, subject to customary adjustments, with additional potential earnout consideration of up to $150 million. The purchase price and related fees and expenses were funded through a combination of $1.5 billion of new senior notes, $500 million of term loan borrowings, and cash on hand.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump Accuses Fed of Trying to ‘Kill’ US Economy With Rate Hike",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/trump-accuses-fed-of-trying-to-kill-us-economy-with-rate-hike",
+   "publishDate": "2026-12-09T21:29:07+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "President Donald Trump accused the Federal Reserve of “doing everything possible to kill” the US economy after the central bank unanimously raised interest rates, ignoring his call for lower borrowing costs.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump Accuses Fed of Trying to ‘Kill’ US Economy With Rate Hike",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-accuses-fed-trying-kill-212907362.html",
+   "publishDate": "2026-12-09T21:29:07+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "President Donald Trump accused the Federal Reserve of “doing everything possible to kill” the US economy after the central bank unanimously raised interest rates, ignoring his call for lower borrowing costs.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Strategy, Coinbase stocks rally on Google's new research",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-coinbase-stocks-rally-googles-212900277.html",
+   "publishDate": "2026-12-09T21:29:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Google’s new research says future quantum computers could crack a Bitcoin key in seconds but such systems don’t exist now.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BofA investment banking fees set to drop 10% in Q4",
+   "link": "https://www.investing.com/news/company-news/bofa-investment-banking-fees-set-to-drop-10-in-q4-93CH-5077504",
+   "publishDate": "2026-12-09T21:28:05+00:00",
+   "source": "www.investing.com",
+   "summary": "- Bank of America (NYSE:BAC) expects its investment banking fees to fall about 10% in the fourth quarter, CEO Brian Moynihan said Wednesday, as market volatility weighed on dealmaking activity.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+   "link": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992",
+   "publishDate": "2026-12-09T21:25:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "U.S. stocks finished more or less flat as the Federal Reserve raised interest rates for the second time in Chairman Kevin Warsh’s term and signaled more hikes were ahead.",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}

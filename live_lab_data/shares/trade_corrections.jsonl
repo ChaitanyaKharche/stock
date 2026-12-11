@@ -548,3 +548,5 @@
 {"kind": "gap_recovery_run", "day": "2026-11-27", "arm": "shares", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-11-27T14:00:12"}
 {"kind": "gap_recovery_run", "day": "2026-12-02", "arm": "shares", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-12-02T14:00:24"}
 {"kind": "gap_recovery_run", "day": "2026-12-03", "arm": "shares", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-12-03T14:00:24"}
+{"kind": "gap_recovery_run", "day": "2026-12-10", "arm": "shares", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-12-11T14:20:36"}
+{"kind": "gap_recovery_run", "day": "2026-12-11", "arm": "shares", "affected": 0, "written": 0, "refused": null, "validation": null, "at": "2026-12-11T14:20:38"}
