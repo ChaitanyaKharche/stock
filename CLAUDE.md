@@ -268,6 +268,28 @@ So:
   story about shorts written into it). 11-25 to 12-09: lost $20,543 on paper, options
   −$3,675, shares −$16,868, shorts −$14,342, longs −$6,201, trades opened before 10:00
   −$18,254, 2 of 9 sessions up. The 12-10 record had not reached GitHub when it was built.
+- **What kind of day pays the lab, descriptive, not audited (computed 2026-12-11,
+  `python research/day_types/day_types.py`).** "Straight" = for each of the 15 symbols,
+  |close − open| / (high − low) from public daily bars, median across the 15. Near 1: prices
+  went one way and closed at the far end. Near 0: they travelled and came back. Whole record,
+  71 sessions, 24 up, total **−$3,196**: on the 35 straight days (≥ 0.45) the lab made
+  **+$82,879**, 23 up; on the 36 back-and-forth days it lost **−$86,075**, **1 up**. The
+  least straight third is 0 up of 23. Both arms show it. The 0.45 cut was picked on 11-25 to
+  12-11 and then read on the 60 sessions before: 20 of 29 up against 1 of 31; cuts from 0.35
+  to 0.55 say the same. Two weeks to 12-11: green days 12-03, 12-04, 12-10 (13 to 15 of 15
+  symbols the same way); small losses 11-25, 12-01, 12-07 (straight, but a small move or the
+  first half hour pointed the wrong way); big losses 11-27, 12-02, 12-08, 12-09, 12-11 (all
+  five back and forth, both sides lost, stops on 31 to 49% of trades against 24 to 26% on the
+  green days). **This is what the book is, not an edge: straightness is only known at the
+  close, and a book of breakouts with stops must lose when moves come back. Whether the day
+  type can be told by 10:00 has never been measured. Not a filter; do not propose one
+  without a pre-registered test.**
+- **2026-12-10 INTERRUPTED, 2026-12-11 PARTIAL.** 12-10: the laptop's network lost
+  `mdds-01.thetadata.us` at 15:03 ET and no end was recorded; 2 options and 31 shares
+  positions were rebuilt from history (**+$982 and +$3,137**). The day reads +$3,183 and the
+  part traded live is **−$936**. Reconstructed, not live. 12-11: lab not running 14:36 to
+  16:00, entries frozen, no trade flagged reconstructed. The two-week page now covers 11-30
+  to 12-11: lost $13,226, shorts +$5,335, longs −$18,561, 3 of 9 sessions up.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
