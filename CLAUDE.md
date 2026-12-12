@@ -284,6 +284,24 @@ So:
   close, and a book of breakouts with stops must lose when moves come back. Whether the day
   type can be told by 10:00 has never been measured. Not a filter; do not propose one
   without a pre-registered test.**
+  **Corrected 2026-12-12, he caught it: "only known at the close" was too black and white,
+  and the BOOKED running total on the pages hides what he watches.** A trade is booked when
+  it closes and winners close late. `python research/day_types/quit_early.py`: last 38
+  sessions (10-16 to 12-11; public 5-minute bars reach back 60 days only, the bars used are
+  saved beside it), shares marked every 5 minutes, options booked. Booked, 1 of 71 days was
+  up $1,000 and finished down. Marked, **23 of 38 were up $1,000+ at some point and 9 of
+  those finished down** (11-04: +$3,623 at 10:15, finished −$2,083), all nine peaks between
+  09:45 and 11:20. Quitting the first time up $1,000 (shares closed at the mark, options take
+  no new entry): 20 green days not 14, median day +$512 not −$776, better on 14 days and
+  worse on 9, and **total +$3,995 not +$12,443**, because 11-05, 11-09 and 11-20 give
+  $28,626 not $53,457. Without those three days every rule still loses (−$20k to −$31k
+  against −$41,014 held). Quit at 11:00: +$15,690, a wash. Being ahead at 10:00, 11:00 or
+  12:00 says nothing about the rest of the day (rank correlation +0.02, +0.03, +0.10; noise
+  0.16), and 11-20 was behind all morning and finished +$9,754. Rules picked after looking,
+  three days decide the sign, open options cannot be priced here. **Not a reason to add a
+  profit lock or a time stop to the frozen test: that is a behaviour change, needs a dated
+  amendment and a test fixed in advance.** For his own trading his point stands: his exits
+  carry his record.
 - **2026-12-10 INTERRUPTED, 2026-12-11 PARTIAL.** 12-10: the laptop's network lost
   `mdds-01.thetadata.us` at 15:03 ET and no end was recorded; 2 options and 31 shares
   positions were rebuilt from history (**+$982 and +$3,137**). The day reads +$3,183 and the
