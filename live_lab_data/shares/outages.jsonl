@@ -14664,3 +14664,6 @@
 {"seq":858477,"ts":"2026-12-11T16:19:38.726753","kind":"catch_up_blocked","detail":"history unreachable, staying frozen: UpstreamUnreachable(\"/stock/history/ohlc failed after 4 attempts: HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')\")"}
 {"seq":858478,"ts":"2026-12-11T16:20:00.759906","kind":"catch_up_blocked","detail":"history unreachable, staying frozen: UpstreamUnreachable(\"/stock/history/ohlc failed after 4 attempts: HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')\")"}
 {"seq":858479,"ts":"2026-12-11T16:20:23.265511","kind":"feed","detail":"upstream recovered after 3008s and 3 failed call(s)","path":"__recovered__"}
+{"seq":867283,"ts":"2026-12-14T13:25:05.507263","kind":"degraded_bar","detail":"1m gap before 13:24","symbol":"DIA"}
+{"seq":870957,"ts":"2026-12-14T14:30:07.798307","kind":"degraded_bar","detail":"1m gap before 14:29","symbol":"DIA"}
+{"seq":871702,"ts":"2026-12-14T14:42:05.943667","kind":"stale_quote","detail":"XLF age=5.4s"}
