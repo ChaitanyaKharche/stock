@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-15",
+ "fetched_at_et": "2026-12-15T07:30:17",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-12-14T16:00:00",
+ "window_to": "2026-12-15T07:30:17.826927",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.",
+   "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-just-announced-30-003003540.html",
+   "publishDate": "2026-12-15T00:30:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Eli Lilly announced a $30 billion share buyback and a 15% dividend increase to $1.99 per share on the same day retatrutide outperformed Zepbound in a Phase 3 trial.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+   "link": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc",
+   "publishDate": "2026-12-15T00:30:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The vice president floats using stock as a way to share in the nation’s vast wealth creation; some companies back the idea but the giveaway could dilute investor shares.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+   "publishDate": "2026-12-15T00:20:18+00:00",
+   "source": "www.investing.com",
+   "summary": "- U.S. stock index futures rose slightly on Monday evening as upbeat earnings from Oracle helped spur some buying into battered technology and artificial intelligence stocks. S&P 500 Futures rose 0.34% to 26,378.25 points by 18:50 ET (23:50 GMT).",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+   "link": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-warns-ai-data-000728162.html",
+   "publishDate": "2026-12-15T00:07:28+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A multi-gigawatt data center for Anthropic just stopped mid-build because its developer couldn't raise the cash. If debt now funds the AI boom, your 401(k) index fund may be more exposed than you think.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+   "link": "https://finance.yahoo.com/energy/articles/trinidad-feeding-lng-plant-starving-000000949.html",
+   "publishDate": "2026-12-15T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Trinidad and Tobago’s natural gas production has nearly halved since 2014, forcing competition between LNG exporters and petrochemical producers.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+   "link": "https://www.channelnewsasia.com/world/us-china-tariffs-xi-trump-trade-talks-g20-summit-6715901",
+   "publishDate": "2026-12-14T23:49:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "DORAL, Florida: Chinese President Xi Jinping said on Monday (Dec 14) the way to address trade imbalances was through greater cooperation, not new restrictions, sharply contrasting with US President Donald Trump's defence of tariffs as a driver of investment and growth at the G20 summit.Xi's remarks at an open",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australia consumer sentiment bounces from deep lows in December",
+   "link": "https://www.reuters.com/world/asia-pacific/australia-consumer-sentiment-bounces-deep-lows-december-2026-12-14/",
+   "publishDate": "2026-12-14T23:39:23.081000+00:00",
+   "source": "www.reuters.com",
+   "summary": "A measure of Australian consumer sentiment bounced from four-year lows in December as a pause in interest rate ​hikes and a fall in petrol prices brightened the ‌mood a little after a run of steep falls.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "RBA sold 36 tonnes of gold as part of portfolio overhaul",
+   "link": "https://www.investing.com/news/economy-news/rba-sold-36-tonnes-of-gold-as-part-of-portfolio-overhaul-5086079",
+   "publishDate": "2026-12-14T23:32:52+00:00",
+   "source": "www.investing.com",
+   "summary": "- The Reserve Bank of Australia sold nearly half of its gold holdings in the third and fourth quarters, Assistant Governor Christopher Kent disclosed on Tuesday, as part of a portfolio rebalancing.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "nVent Increases Quarterly Dividend",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421239/0/en/nvent-increases-quarterly-dividend.html",
+   "publishDate": "2026-12-14T23:28:54+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "LONDON, Dec. 14, 2026 (GLOBE NEWSWIRE) -- nVent Electric plc (NYSE: NVT) today announced that its Board of Directors declared a regular quarterly cash dividend of $0.23 per ordinary share for the first quarter of 2027, which represents an increase of 9.5% over the prior quarterly dividend of $0.21 per ordinary share. The dividend is payable on February 5, 2027, to shareholders of record at the close of business on January 22, 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light",
+   "link": "https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html",
+   "publishDate": "2026-12-14T23:21:07+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Trump administration signed agreements to mark a \"substantial conclusion\" of trade negotiations with both Vietnam and India on Monday at the G20 summit in Florida.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump signs trade deal with India, says it is worth $500 billion",
+   "link": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html",
+   "publishDate": "2026-12-14T23:17:13+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "DORAL, Florida, Dec 14 (Reuters) - US President Donald Trump signed a bilateral trade deal with India on Monday that he said was worth \"at least $500 billion,\" including Indian purchases of new Boeing aircraft, but ‌some details including final tariff rates for Indian goods were not announced. Trump and Indian Prime Minister Narendra Modi signed ‌the deal at the G20 summit in Florida, a step forward for the world's two largest democracies after nearly two years of negotiations.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video",
+   "publishDate": "2026-12-14T23:15:29+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Vanguard Senior Fixed Income Client Portfolio Manager Joyce Huang, CIBC Private Wealth Senior Energy Trader Rebecca Babin, Zscaler CEO & Founder Jay Chaudhry, UL Solutions President & CEO Jennifer Scanlon, Kayne Anderson Rudnick Portfolio Manager, Senior Research Analyst Julie Biel, 248 Ventures Chief Investment Strategist Lindsey Bell, RBC Capital Markets Software Equity Research Managing Director Rishi Jaluria, Affinius Capital CEO & Chairman Len O’Donnell, Clarion Partners President Josh Pristaw, & Evercore ISI Chief Strategist, International Political Affairs & Public Policy Sarah Bianchi. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gold fund heir says he misjudged Bitcoin's bottom",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/gold-fund-heir-says-misjudged-231000222.html",
+   "publishDate": "2026-12-14T23:10:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The CEO of a billion-dollar global investment management firm may have called Bitcoin’s bottom too early, but still sees a path ahead.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bipartisan coalition of 24 states sues CFTC over sports-betting prediction rule",
+   "link": "https://www.investing.com/news/economy-news/bipartisan-coalition-of-24-states-sues-cftc-over-sportsbetting-prediction-rule-5086051",
+   "publishDate": "2026-12-14T22:43:45+00:00",
+   "source": "www.investing.com",
+   "summary": "- A bipartisan coalition of 24 state attorneys general filed suit on Monday to block a recently finalized Commodity Futures Trading Commission rule that permits sports-betting contracts to trade on federally regulated prediction markets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed Data Reveals How Many People in Their 40s Have No Retirement Account",
+   "link": "https://finance.yahoo.com/markets/articles/fed-data-reveals-many-people-224000892.html",
+   "publishDate": "2026-12-14T22:40:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "More than a third of households in their 40s have no retirement account. Those that do hold a median $100,000, Fed data shows.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Millennials Lead Their Parents on One Retirement Measure but Trail on Others",
+   "link": "https://finance.yahoo.com/markets/articles/millennials-lead-parents-one-retirement-223817480.html",
+   "publishDate": "2026-12-14T22:38:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "More Millennials have retirement accounts than Gen X or boomers did at the same age, Fed data show. Here’s what’s behind the numbers.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The stock market is pricing in an earnings collapse that may never come",
+   "link": "https://finance.yahoo.com/markets/article/the-stock-market-is-pricing-in-an-earnings-collapse-that-may-never-come-223047403.html",
+   "publishDate": "2026-12-14T22:30:47+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The market looks too bearish, by this key measure.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Let Jensen Huang Win the AI Race",
+   "link": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997",
+   "publishDate": "2026-12-14T22:21:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "If Sen. Elizabeth Warren wants to control Nvidia, she should buy shares and seek a seat on the board.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Josh Cellars Reserve Sonoma County Sauvignon Blanc Arrives Nationwide as an Accessible California Alternative to Sancerre",
+   "link": "https://www.prnewswire.com/news-releases/josh-cellars-reserve-sonoma-county-sauvignon-blanc-arrives-nationwide-as-an-accessible-california-alternative-to-sancerre-302967038.html",
+   "publishDate": "2026-12-14T22:20:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "At $16.99, the new Reserve-tier white from America's #1 selling premium wine brand offers Sancerre's crisp, citrus and mineral-driven style as U.S. demand for Sancerre climbs and short French harvests and tariffs squeeze supply STAMFORD, Conn., Dec. 14, 2026 /PRNewswire/ -- Josh Cellars...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US states sue to block new federal rule governing prediction markets",
+   "link": "https://www.reuters.com/world/us-states-sue-block-new-federal-rule-governing-prediction-markets-2026-12-14/",
+   "publishDate": "2026-12-14T22:14:26.817000+00:00",
+   "source": "www.reuters.com",
+   "summary": "A bipartisan coalition of ​24 state attorneys ‌general sued on Monday to block a ​new prediction market ​rule adopted by the ⁠top US derivatives ​regulator, saying the federal ​agency has no authority to oversee betting on ​sports, war or ​crime.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Thule (OM:THULE) Stock May Be A Bargain Despite Plant Closure Plans",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/thule-om-thule-stock-may-221121216.html",
+   "publishDate": "2026-12-14T22:11:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Thule Group has seen its share price weaken in recent years, and the question now is whether the current market value lines up with the cash the business is expected to generate. With investors watching both restructuring moves and longer term demand for its products, the focus turns to what the cash flow profile really supports. Over the past 5 years the stock has fallen about 50%, which puts the spotlight on whether the present valuation still reflects the company’s cash producing...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Did Earnings Upgrade Just Shift TBS Holdings' (TSE:9401) Investment Narrative?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-upgrade-just-shift-221121641.html",
+   "publishDate": "2026-12-14T22:11:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TBS Holdings, Inc. held a board meeting on December 3, 2026 to review a partial change to its treasury share acquisition and cancellation plan and raised full year guidance for profit attributable to owners to ¥52,500 million, alongside higher expected earnings per share of ¥343.95. The group also lifted its year end dividend forecast to ¥70 per share, pointing to a planned annual payout of ¥120 that aligns with its medium term target dividend payout ratio of 40% and highlights how capital...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Sinotrans (SEHK:598) Stock Looks Fairly Valued As Cash Flow Questions Remain",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sinotrans-sehk-598-stock-looks-221044530.html",
+   "publishDate": "2026-12-14T22:10:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Sinotrans has delivered a powerful share price run over the past several years, yet the real question for anyone looking at the stock today is how well that track record lines up with the cash flows the business can generate. With a Discounted Cash Flow (DCF) view available, the focus shifts squarely to whether the current market value can be explained by the money Sinotrans is expected to produce for shareholders over time. Over the past 5 years the share price has gained about 222.9%,...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Elon Musk's Tesla and SpaceX story just took an awkward turn",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-tesla-spacex-story-220300011.html",
+   "publishDate": "2026-12-14T22:03:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "What looked like a potentially historic merger deal has become a complicated story for both sides.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TRADING DAY AI gloom thickens",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-14/",
+   "publishDate": "2026-12-14T22:00:39.238000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The final full trading week of the year started on a gloomy note for Wall Street on Monday, as persistent worries over AI pushed the three major US indices down 1% or more, while expectations of a widening interest rate gap between the US and other major economies lifted the dollar to a ​fresh 21-month high.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+   "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-watch-holiday-220000559.html",
+   "publishDate": "2026-12-14T22:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Energy stocks fell 4.8% Friday as Brent hit a four-month low; five picks from producers to an airline that each earn money differently.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dear Wells Fargo Stock Fans, Mark Your Calendars for December 25",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dear-wells-fargo-stock-fans-215538488.html",
+   "publishDate": "2026-12-14T21:55:38+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Wells Fargo is set to execute a new round of layoffs after Dec. 25. What does that mean for WFC stock?",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "China’s WTO Accession Was a Grave Mistake",
+   "link": "https://www.wsj.com/opinion/chinas-wto-accession-was-a-grave-mistake-bfc28709",
+   "publishDate": "2026-12-14T21:55:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "It cost U.S. jobs, damaged American manufacturing and distorted global markets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Enerpac Tool Group Schedules First Quarter Fiscal 2027 Earnings Release and Conference Call",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421211/0/en/enerpac-tool-group-schedules-first-quarter-fiscal-2027-earnings-release-and-conference-call.html",
+   "publishDate": "2026-12-14T21:52:53+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "MILWAUKEE, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Enerpac Tool Group Corp. (NYSE: EPAC) announced today that it will release its first quarter fiscal 2027 earnings after the market closes on Tuesday, January 5, 2027. Management will conduct a conference call to discuss the results on Wednesday, January 6, 2027, beginning at 8:30 a.m. ET / 7:30 a.m. CT.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US and India announce trade deal at G20 summit",
+   "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+   "publishDate": "2026-12-14T21:47:25+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Hawkishness has peaked for the Fed, says Morgan Stanley’s Mike Wilson",
+   "link": "https://seekingalpha.com/news/4682374-hawkishness-has-peaked-for-the-fed-says-morgan-stanley-s-mike-wilson",
+   "publishDate": "2026-12-14T21:42:05+00:00",
+   "source": "seekingalpha.com",
+   "summary": "Morgan Stanley's Mike Wilson says Fed hawkishness has peaked; the S&P 500 trades at 16.7x forward earnings, with 2027 EPS growth forecast at 14%.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+   "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-aren-t-going-away-213933085.html",
+   "publishDate": "2026-12-14T21:39:33+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks End Lower as Chip Stocks Crumble",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-end-lower-chip-stocks-213655187.html",
+   "publishDate": "2026-12-14T21:36:55+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) on Monday fell -1.15%, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -1.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) fell -1.37%. December E-mini S&P futures (ESZ26 ) fell -0.95%, and December E-mini Nasdaq futures (NQZ26 ) fell...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nextpower’s Record Sales and the Dip Jim Cramer Would Buy",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nextpower-record-sales-dip-jim-213523238.html",
+   "publishDate": "2026-12-14T21:35:23+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He’d Buy, and Nextpower Inc. (NASDAQ:NXT) ranked 9th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI infrastructure […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Lowe’s Has a Growth Plan for the Housing Slump Jim Cramer Flagged",
+   "link": "https://finance.yahoo.com/real-estate/articles/lowe-growth-plan-housing-slump-213455735.html",
+   "publishDate": "2026-12-14T21:34:55+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He’d Buy, and Lowe’s Companies, Inc. (NYSE:LOW) ranked 8th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-forecasts-higher-earnings-213428159.html",
+   "publishDate": "2026-12-14T21:34:28+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He’d Buy, and Rockwell Automation, Inc. (NYSE:ROK) ranked 10th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Coca-Cola’s Sales Are Growing and Jim Cramer Has a Buy Level in Mind",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-sales-growing-jim-213403983.html",
+   "publishDate": "2026-12-14T21:34:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He’d Buy, and The Coca-Cola Company (NYSE:KO) ranked 7th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Goldman Sachs’ Earnings and the Risk Jim Cramer Thinks May Be Priced In",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-earnings-risk-jim-213341403.html",
+   "publishDate": "2026-12-14T21:33:41+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of Jim Cramer on 10 Stocks After the Sell-Off and the Dips He’d Buy, and The Goldman Sachs Group, Inc. (NYSE:GS) ranked 6th on this list. Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-5-stocks-sell-213315192.html",
+   "publishDate": "2026-12-14T21:33:15+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Nearly 95% of the stocks in the S&P 500 fell on Thursday, December 10, after a fresh inflation report and renewed concerns about financing for AI infrastructure projects. The Dow Jones Industrial Average lost 1,586 points, and the S&P 500 fell 2.9%. The sell-off came one day after the Federal Reserve raised its benchmark rate […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tech Leads Stocks Lower",
+   "link": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2",
+   "publishDate": "2026-12-14T21:29:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, world leaders gather and Anthropic rises.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa",
+   "publishDate": "2026-12-14T21:24:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "U.S. stocks ended broadly lower on continued worries over the AI trade and the hawkish shift by monetary policy officials.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A bounce in the S&P 500 is likely, says SA Analyst",
+   "link": "https://seekingalpha.com/news/4682343-a-bounce-in-the-s-and-p-500-is-likely-says-sa-analyst",
+   "publishDate": "2026-12-14T21:16:34+00:00",
+   "source": "seekingalpha.com",
+   "summary": "The S&P 500 nears Nov. 20 lows, while the VIX stands at 24.54, below its 40 peak; Seeking Alpha analyst Damir Tokic says a bounce is likely.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Greystone Housing Impact Investors LP Announces Regular Quarterly Cash Distribution",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421198/10410/en/greystone-housing-impact-investors-lp-announces-regular-quarterly-cash-distribution.html",
+   "publishDate": "2026-12-14T21:15:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "OMAHA, Neb., Dec. 14, 2026 (GLOBE NEWSWIRE) -- On December 14, 2026, Greystone Housing Impact Investors LP (NYSE: GHI) (the “Partnership”) announced that the Board of Managers of Greystone AF Manager LLC (“Greystone Manager”) declared a cash distribution to the Partnership’s Beneficial Unit Certificate (“BUC”) holders of $0.14 per BUC. The cash distribution will be paid on January 29, 2027 to all BUC holders of record as of the close of trading on December 31, 2026. The BUCs will trade ex-distribution as of December 31, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Electrovaya Reports Fourth Quarter and Fiscal Year 2026 Results",
+   "link": "https://www.accessnewswire.com/newsroom/en/clean-technology/electrovaya-reports-fourth-quarter-and-fiscal-year-2026-results-1553534",
+   "publishDate": "2026-12-14T21:15:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Electrovaya Inc. (\"Electrovaya\" or the \"Company\") (Nasdaq:ELVA)(TSX:ELVA), a leading lithium-ion battery technology and manufacturing company, today reported its financial results for the fourth quarter and fiscal year ended September 30, 2026 (\"Q4 FY 2026\" and \"FY 2026\", respectively). All dollar amounts are in U.S. dollars unless otherwise noted. The Company now reports its financial results under U.S. generally accepted accounting principles...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+   "link": "https://abcnews.com/Business/wireStory/us-vietnam-sign-trade-deal-includes-boeing-planes-138918765",
+   "publishDate": "2026-12-14T21:12:20+00:00",
+   "source": "abcnews.com",
+   "summary": "U.S. and Vietnamese leaders have signed a trade deal that includes the purchase of Boeing planes and ending nearly all tariffs on American goods, President Donald Trump said on the sidelines of the Group of 20 summit",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. economic data and Fed speakers to watch this week",
+   "link": "https://finance.yahoo.com/economy/policy/articles/u-economic-data-fed-speakers-211136902.html",
+   "publishDate": "2026-12-14T21:11:36+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- The Fed hiked 25bp last week to 4%–4.25% under Chair Warsh. This week’s data and speeches will show whether the January hike is a done deal. Futures price roughly 70–75% odds of that hike (Read more, Dec 11, 2026). All times are EST, and forecasts come from the Investing.com calendar.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australian Stock Market Today: ASX Futures Hold Steady On Mixed Fed And Yield Signals",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211103775.html",
+   "publishDate": "2026-12-14T21:11:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Morning Bull - Australian Market Morning Update Tuesday, 15 Dec 2026 Australian shares are poised for a flat to softer open, with sentiment tethered to fresh US central bank rhetoric rather than local headlines. Cautious is the tone after a mixed Wall Street session alongside easing Treasury yields. The US 10 year yield slipped 5 basis points to 4.88%, while St. Louis Fed President Alberto Musalem flagged that US rates may need to rise through spring to contain sticky inflation. That mix...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-tentative-777-8-211018510.html",
+   "publishDate": "2026-12-14T21:10:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Boeing is closing in on Airbus’s lead in the large freighter market after securing a letter of intent from My Freighter for five 777-8 jets. The post Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter appeared first on FreightWaves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "ATA Creativity Global Reports H1 2026 Financial Results",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421191/0/en/ata-creativity-global-reports-h1-2026-financial-results.html",
+   "publishDate": "2026-12-14T21:10:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "BEIJING, Dec. 14, 2026 (GLOBE NEWSWIRE) -- ATA Creativity Global (“ACG” or the “Company”, Nasdaq: AACG), announced unaudited financial results for the six months period ended June 30, 2026 (“H1 2026”).",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BofA on China Shock 2.0: China has more car plants sitting idle than Europe has car plants in total",
+   "link": "https://finance.yahoo.com/economy/policy/articles/bofa-china-shock-2-0-210924056.html",
+   "publishDate": "2026-12-14T21:09:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Chinese automakers will be able to build 60.5 million light vehicles next year but will turn out only 29.3 million.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "S&P 500 ends below 4,000 as Wall Street extends amid inflation, tech worries",
+   "link": "https://seekingalpha.com/news/4682328-sp-500-ends-below-4000-as-wall-street-extends-amid-inflation-tech-worries",
+   "publishDate": "2026-12-14T21:05:59+00:00",
+   "source": "seekingalpha.com",
+   "summary": "U.S. stock indexes rise Monday, with Dow up 0.63%, after weekly losses amid inflation concerns and AI buildout spending worries.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Amdocs Accelerates the Path to Autonomous Network Engineering Powered by NVIDIA and Amdocs aOS",
+   "link": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/amdocs-accelerates-the-path-to-autonomous-network-engineering-pow-1553296",
+   "publishDate": "2026-12-14T21:05:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Amdocs (NASDAQ:DOX) today announced an expanded collaboration with NVIDIA to advance agentic AI capabilities for telecom network operations as part of Amdocs aOS, its agentic operating system. The companies are combining Amdocs' network engineering knowledge with NVIDIA Agent Toolkit to develop specialized AI agents for telecom network operations and help communications service providers test and validate AI agents before deploying them on live...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "As Rents Climb, a StreetEasy Parody Lists Subway Tiles for Rent",
+   "link": "https://www.prnewswire.com/news-releases/as-rents-climb-a-streeteasy-parody-lists-subway-tiles-for-rent-302966984.html",
+   "publishDate": "2026-12-14T21:01:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "StreetGreedy.nyc turns 16 square inches of subway wall into the city's newest rental listings NEW YORK, Dec. 14, 2026 /PRNewswire/ -- Lowbrow Brilliant, the Brooklyn brand activations company, has launched StreetGreedy.nyc, a ridiculous parody of StreetEasy where every listing is a single...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rafael Holdings Reports First Quarter Fiscal 2027 Financial Results and Provides Corporate Update",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421174/0/en/rafael-holdings-reports-first-quarter-fiscal-2027-financial-results-and-provides-corporate-update.html",
+   "publishDate": "2026-12-14T21:01:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "NEWARK, N.J., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Rafael Holdings, Inc. (NYSE: RFL) today reported its financial results for the first quarter of fiscal 2027 ended October 31, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Mangoceuticals Secures Additional $300,000 in Strategic Investment in Lightning Holdings, Bringing Total Funding to $2.05 Million",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421167/0/en/mangoceuticals-secures-additional-300-000-in-strategic-investment-in-lightning-holdings-bringing-total-funding-to-2-05-million.html",
+   "publishDate": "2026-12-14T21:00:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Subsidiary-level financing advances intellectual property development and commercialization initiatives without the issuance of MGRX common stock.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "DeFi Development Corp. Highlights Its Longest SOL Accumulation Streak and CHAD’s First Close at Par in October & November 2026 Recap",
+   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421165/0/en/defi-development-corp-highlights-its-longest-sol-accumulation-streak-and-chad-s-first-close-at-par-in-october-november-2026-recap.html",
+   "publishDate": "2026-12-14T21:00:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "BOCA RATON, FL, Dec. 14, 2026 (GLOBE NEWSWIRE) -- DeFi Development Corp. (Nasdaq: DFDV) (the \"Company\" or \"DeFi Dev Corp.\"), the first U.S. public company with a treasury strategy built to accumulate and compound Solana (\"SOL\"), today released its October & November 2026 Recap, “Par Is the Product.” The recap details how DFDV added SOL to its treasury every week through the market decline and why CHAD’s ability to trade near its $10 stated amount matters to common shareholders.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+   "link": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
+   "publishDate": "2026-12-14T20:50:22+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stellantis to Idle Nine Plants to Realign North American Inventory",
+   "link": "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a",
+   "publishDate": "2026-12-14T20:43:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The maker of Chrysler, Jeep and Maserati vehicles said the goal of its moves is to reduce inventories and improve efficiency.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Dollar Just Hit a 21-Month High — And 40% of S&P 500 Revenue Is Overseas. Here Are the Stocks at Risk",
+   "link": "https://www.benzinga.com/markets/forex/26/12/64142722/dollar-21-month-high-stocks-at-risk",
+   "publishDate": "2026-12-14T20:42:31.512000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "A surging dollar threatens overseas revenue for major S&P 500 companies, while utilities, regional banks and homebuilders face less direct currency exposure.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
+   "link": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+   "publishDate": "2026-12-14T20:36:11+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "WisdomTree exec says users will soon hold tokenized funds without knowing it",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/wisdomtree-exec-says-users-soon-203301562.html",
+   "publishDate": "2026-12-14T20:33:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Vinh Tran says partner apps will bring WisdomTree’s tokenized money market fund to new users, though the fund has shrunk from $1.2 billion in September to about $709 million.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
+   "link": "https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/",
+   "publishDate": "2026-12-14T20:30:06.047000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US President Donald Trump hosted world leaders on Monday at his sprawling Florida golf club for a Group of 20 summit focused on trade, artificial intelligence and global conflicts.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US, Mexico will not sign trade pact at G20, Sheinbaum says",
+   "link": "https://www.reuters.com/business/autos-transportation/us-mexico-will-not-sign-trade-pact-g20-sheinbaum-says-2026-12-14/",
+   "publishDate": "2026-12-14T20:26:10.274000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Mexico and the United States will not sign a bilateral trade pact during ​this week's G20 summit in Miami, Mexican President ‌Claudia Sheinbaum said on Monday, following a weekend of friction over manufacturing practices.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TL linehaul rates surge 12% in November as capacity tightens",
+   "link": "https://finance.yahoo.com/economy/articles/tl-linehaul-rates-surge-12-202124821.html",
+   "publishDate": "2026-12-14T20:21:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Truckload linehaul rates have been on the rise for 23 straight months, logging the biggest increase yet during November. The post TL linehaul rates surge 12% in November as capacity tightens appeared first on FreightWaves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dollar Rises on Hawkish Fed Comment and No US Government Shutdown",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-rises-hawkish-fed-no-202027845.html",
+   "publishDate": "2026-12-14T20:20:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The dollar index (DXY00 ) rose +0.39% on Monday. Bullish factors included hawkish comments from the St. Louis Fed President and higher oil prices, which were hawkish for Fed policy. In addition, foreign investors were relieved that the Senate last Friday approved the House’s stop-gap spending bill, avoiding a US...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Single and Couple Families: How Median Net Worth Compares",
+   "link": "https://finance.yahoo.com/real-estate/articles/single-couple-families-median-net-202000755.html",
+   "publishDate": "2026-12-14T20:20:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Couples had a median net worth of $410,100 in 2025, more than five times that of singles, new Federal Reserve data show.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Putin tells the G20 that Russia is open to peace with Ukraine",
+   "link": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730",
+   "publishDate": "2026-12-14T20:14:32+00:00",
+   "source": "abcnews.com",
+   "summary": "Russia’s President Vladimir Putin has told the world’s top economies that Moscow is open to a peaceful settlement with Ukraine",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "link": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "publishDate": "2026-12-14T20:12:53+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+   "link": "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d",
+   "publishDate": "2026-12-14T20:09:22+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "China Tariff Cuts Could Move Diageo Stock And Other Consumer Exporters",
+   "link": "https://finance.yahoo.com/economy/policy/articles/china-tariff-cuts-could-move-200916456.html",
+   "publishDate": "2026-12-14T20:09:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "China’s latest push to lower tariffs and open its market wider to consumer goods turns everyday items like coffee and wine into potential portfolio swing factors. Access to a huge base of shoppers and import channels can reshape how investors think about global consumer and agricultural exporters. This article breaks down three stocks exposed to these policy shifts and explains how the China angle could matter for your returns. The three stocks in this article are a starting sample. The wider...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Citigroup (C) Commits $2.4 Billion To India In Its Biggest Local Banking Bet",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/citigroup-c-commits-2-4-200811264.html",
+   "publishDate": "2026-12-14T20:08:11+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Citigroup (NYSE:C) is injecting a record US$2.4b into its India operations to expand institutional banking capacity. The capital will support treasury, trade finance, and corporate banking activities aimed at large institutional clients across India. Part of the funding is earmarked for growth through Citigroup's branch in Gujarat International Finance Tec City, known as GIFT City. This US$2.4b India expansion by Citigroup comes alongside a broader reset in its global institutional banking...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin to $10,000? Bloomberg's McGlone Says Trump Made Crypto 'Blow Its Top'",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64140520/bitcoin-to-10000-bloombergs-mcglone-says-trump-made-crypto-blow-its-top",
+   "publishDate": "2026-12-14T20:00:05.926000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Bitcoin could crash to $10,000 as Trump’s crypto embrace made the rally ‘blow its top,’ Bloomberg strategist Mike McGlone says",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Canadian yields fall as traders pick up bonds after better-than-expected CPI data",
+   "link": "https://www.investing.com/news/stock-market-news/canadian-yields-fall-as-traders-pick-up-bonds-after-betterthanexpected-cpi-data-5085785",
+   "publishDate": "2026-12-14T19:53:41+00:00",
+   "source": "www.investing.com",
+   "summary": "- Canadian yields slipped on Monday as traders snapped up bonds following a favorable consumer inflation report. At 14:50 ET (19:50 GMT), the benchmark Canadian 10-year yield was down 4.4 basis points to 3.556%, while at the furthest end of the curve, the 30-year yield shed 3.5 basis points to 3.993...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+   "link": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+   "publishDate": "2026-12-14T19:39:20+00:00",
+   "source": "www.theguardian.com",
+   "summary": "UK’s Andy Burnham and Italy’s Giorgia Meloni among leaders to rebuke Russian president, who spoke at summit via video linkG20 summit – live updatesEuropean leaders faced off with Russia’s Vladimir Putin as the US president, Donald Trump, opened the G20 economic forum at his Trump National Doral Miami golf club in a glitzy summit that was long on ceremony but short on concrete trade deals or progress toward resolving several regional wars.Putin was among those to speak first at the conference – via video link – heaping praise on Trump and China’s Xi Jinping, who was also in attendance, while attacking Europe for issuing sanctions against the Russian economy, demanding that Ukraine hold a referendum as a condition for a peace deal, and declaring that the Russian war against Ukraine was “not an invasion”. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitmine-one-weekly-buy-away-193604128.html",
+   "publishDate": "2026-12-14T19:36:04+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Verdence CIO Megan Horneman on Why She Expects a Choppy 2027. Plus, the Week’s Top News.",
+   "link": "https://www.barrons.com/advisor/articles/verdence-cio-megan-horneman-on-why-she-expects-a-choppy-2027-plus-the-weeks-top-news-a1c4100c",
+   "publishDate": "2026-12-14T19:36:00+00:00",
+   "source": "www.barrons.com",
+   "summary": "In this weekly newsletter, Megan Horneman explains how Federal Reserve policy and the AI trade could affect stocks in the coming year. We also review recent wealth management news.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Aluminium market has sleepwalked into current LME crisis",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/aluminium-market-has-sleepwalked-into-current-lme-crisis-2026-12-14/",
+   "publishDate": "2026-12-14T19:33:09.719000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The London Metal Exchange is in full fire-fighting mode as it battles to contain a historic aluminium squeeze.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022",
+   "link": "https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777",
+   "publishDate": "2026-12-14T19:32:33+00:00",
+   "source": "www.investing.com",
+   "summary": "- The loonie weakened on Monday, driven by a relentless rally in the U.S. dollar and a better-than-expected Canadian consumer inflation report. At 14:29 ET (19:29 GMT), the Canadian dollar slipped 0.3%, trading at 1.4425 against the greenback.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+   "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+   "publishDate": "2026-12-14T19:04:35+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Despite the politics around the area’s oil and gas production, there are still other companies capable of managing itBP announces $3.6bn deal to exit North Sea after more than 60 yearsThe surprise, perhaps, is that BP waited so long to sell its North Sea oil and gas assets. Most of the rest of the Big Oil brigade quit years ago, or shoved their operations into joint ventures. The unsentimental explanation offered by the BP chief executive, Meg O’Neill – that the business “doesn’t compete for capital” within a global portfolio – could have been given by her two predecessors.John Underhill, the professor for energy transition at the University of Aberdeen, explains it this way: “The combination of high taxation, licensing, regulatory uncertainty and reduced size of fields due to the maturity of the basin means that BP sees better opportunities elsewhere.” Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Transport minister used Welsh government car 100 times in six months",
+   "link": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno",
+   "publishDate": "2026-12-14T19:04:13+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Plaid Cymru's Mark Hooper previously described private car use as \"a massive problem\".",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Expect a Market ‘Reality Check’ in 2027. Here Is How to Prepare.",
+   "link": "https://www.barrons.com/advisor/articles/stock-market-investing-ai-federal-reserve-12227842",
+   "publishDate": "2026-12-14T19:04:00+00:00",
+   "source": "www.barrons.com",
+   "summary": "The CIO of the nearly $6 billion wealth management firm expects the Federal Reserve to raise rates more than markets anticipate, and she is wary of the AI trade and Bitcoin.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Goldman on playing defense in a tough market — without paying up for it",
+   "link": "https://www.cnbc.com/2026/12/14/goldman-on-playing-defense-in-a-tough-market-without-paying-up-for-it.html",
+   "publishDate": "2026-12-14T19:03:40+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Analysts at the Wall Street bank see opportunities in companies with modest valuations and improving earnings prospects.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar",
+   "link": "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
+   "publishDate": "2026-12-14T19:00:59+00:00",
+   "source": "www.investing.com",
+   "summary": "As traders approach another pivotal day for financial markets, a series of crucial decisions and economic data releases that could sway market dynamics are expected.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+   "link": "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/",
+   "publishDate": "2026-12-14T18:55:16.526000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Chinese President Xi Jinping said on Monday the ‌way to address trade imbalances was through greater cooperation, not new restrictions, sharply contrasting with US President Donald Trump's defense of tariffs as a driver of investment and growth at the G20 summit.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "McDonald’s exec asked customers what they want in 2028. About 21,000 replied",
+   "link": "https://finance.yahoo.com/media-advertising/articles/mcdonald-exec-asked-customers-want-185408281.html",
+   "publishDate": "2026-12-14T18:54:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A McDonald’s marketing director asked X users to help shape the chain’s 2028 plan. Thousands asked for warmer restaurants and old favorites.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais",
+   "publishDate": "2026-12-14T18:51:56+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "China’s Weary Underclass Turns Economic Bitterness Into Poetry",
+   "link": "https://www.wsj.com/world/china/chinas-weary-underclass-turns-economic-bitterness-into-poetry-5c5045ef",
+   "publishDate": "2026-12-14T18:50:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Young people like rapper Xia Jie came of age as the country’s boom slowed; “I’ve had my fill of hardship.”",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Kevin McCallister’s ‘Home Alone’ grocery run now costs $65.21, 31% more than inflation explains",
+   "link": "https://finance.yahoo.com/economy/articles/kevin-mccallister-home-alone-grocery-184423344.html",
+   "publishDate": "2026-12-14T18:44:23+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Mistress Melt’s yearly re-creation of the 1990 checkout rose 8.25% this year, more than double the 3.7% inflation rate, as Disney develops a new Home Alone.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tensions over Ukraine war dominate opening of Trump's G20 summit",
+   "link": "https://www.channelnewsasia.com/world/g20-summit-trump-russia-ukraine-war-putin-burnham-6715821",
+   "publishDate": "2026-12-14T18:29:07+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "“There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin,” UK Prime Minister Andy Burnham said during the opening of the G20 summit in Florida.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
+   "link": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
+   "publishDate": "2026-12-14T18:28:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In his opening remarks, Chinese President Xi Jinping said \"unfettered trade is critical to the metabolism of a healthy global economy\" as President Trump sat inches away.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stock Market Today: Wall Street Sinks at Midday, Anthropic Bucks the Selloff Ahead of Oracle Earnings",
+   "link": "https://www.benzinga.com/markets/market-summary/26/12/64135249/stock-market-today-wall-street-sinks",
+   "publishDate": "2026-12-14T18:18:12.819000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "U.S. stocks fell Monday as AI funding concerns, Iran tensions and high rates weighed; tech and financials led the declines.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+   "publishDate": "2026-12-14T18:17:42+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Is MercadoLibre (MELI) A Bargain On Revenue Growth And Mago Momentum?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-meli-bargain-revenue-growth-181248442.html",
+   "publishDate": "2026-12-14T18:12:48+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Why MercadoLibre Stock Is Back in Focus Now MercadoLibre (MELI) is back on investor radars after fresh updates on its revenue performance, market share in Brazil, Mexico, and Argentina, and rising usage of its AI fintech assistant Mago. Recent headlines about MercadoLibre's revenue growth and heavier investment in credit come against a tricky backdrop for holders. The share price is up 2.55% over the past day but down 26.22% year to date, while the 1 year total shareholder return has fallen...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Michael Burry Is Shorting CrowdStrike. How to Play CRWD Stock From Here.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-crowdstrike-play-181142746.html",
+   "publishDate": "2026-12-14T18:11:42+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Here’s why Michael Burry is betting against CrowdStrike, whether his bearish thesis holds water, and how investors should play CRWD stock from here.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brazil's Lula warns against weaponizing trade through discriminatory tariffs",
+   "link": "https://www.reuters.com/world/americas/brazils-lula-warns-against-weaponizing-trade-through-discriminatory-tariffs-2026-12-14/",
+   "publishDate": "2026-12-14T18:04:11.116000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Brazil's President Luiz Inacio Lula da Silva said on Monday that accepting tariff discrimination among ​countries is equivalent to weaponizing trade, adding trade relations should be ‌guided by mutual benefits, not geopolitical disputes.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?",
+   "link": "https://finance.yahoo.com/energy/articles/u-really-stopped-iranian-oil-180000542.html",
+   "publishDate": "2026-12-14T18:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Washington claims Iran’s oil exports have been effectively halted, but historical sanctions evasion raises doubts about these assertions.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Alphabet Stock Moves Higher: What's Going On?",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64133954/alphabet-stock-moves-higher-whats-going-on",
+   "publishDate": "2026-12-14T17:59:51.071000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Alphabet Inc. (NASDAQ: GOOG) shares are rising Monday. Some AI-linked stocks gain after a recent selloff over financing concerns.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Qualcomm President and CEO Cristiano Amon to Headline First CES Foundry Keynote as Program Expands to Three Days",
+   "link": "https://www.prnewswire.com/news-releases/qualcomm-president-and-ceo-cristiano-amon-to-headline-first-ces-foundry-keynote-as-program-expands-to-three-days-302966858.html",
+   "publishDate": "2026-12-14T17:59:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "Amon takes the keynote stage at CES Foundry, as the program returns to Fontainebleau Las Vegas, Jan. 6–8 ARLINGTON, Va., Dec. 14, 2026 /PRNewswire/ -- The Consumer Technology Association (CTA)® announces the first-ever CES Foundry keynote at CES® 2027, featuring Cristiano Amon, President...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "T1 Energy Wants Tariff Relief to Fuel Its Texas Solar Ambitions",
+   "link": "https://www.benzinga.com/markets/small-cap/26/12/64133850/t1-energy-wants-tariff-relief-to-fuel-its-texas-solar-ambitions",
+   "publishDate": "2026-12-14T17:58:01.853000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "T1 Energy seeks Section 232 duty relief for U.S. solar manufacturing as financing for its Texas cell plant remains pending.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Amazon Stock Has a Profitability Opportunity That Could Surprise Investors in 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-profitability-opportunity-could-174731517.html",
+   "publishDate": "2026-12-14T17:47:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Amazon posted record margins and its fastest AWS growth in five years, yet the stock barely moves while AI spending fears grip Wall Street. What would it take for shares to make a much bigger leap in 2027?",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}
