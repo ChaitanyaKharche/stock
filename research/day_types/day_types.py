@@ -35,16 +35,32 @@ def rows(path):
     return out
 
 
-def daily_bars(symbol, first, last):
+def chart(symbol, interval, first, last):
     p1 = int(dt.datetime.combine(first, dt.time(4, 0), ET).timestamp())
     p2 = int(dt.datetime.combine(last, dt.time(20, 0), ET).timestamp())
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
-           f"?interval=1d&period1={p1}&period2={p2}&includePrePost=false")
+           f"?interval={interval}&period1={p1}&period2={p2}&includePrePost=false")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     res = json.loads(urllib.request.urlopen(req, timeout=30).read())["chart"]["result"][0]
     q = res["indicators"]["quote"][0]
-    return {dt.datetime.fromtimestamp(ts, ET).date().isoformat(): (q["open"][i], q["high"][i], q["low"][i], q["close"][i])
-            for i, ts in enumerate(res.get("timestamp") or []) if q["close"][i] is not None}
+    return [(dt.datetime.fromtimestamp(ts, ET), q["open"][i], q["high"][i], q["low"][i], q["close"][i])
+            for i, ts in enumerate(res.get("timestamp") or [])]
+
+
+def daily_bars(symbol, first, last):
+    return {t.date().isoformat(): (o, h, l, c) for t, o, h, l, c in chart(symbol, "1d", first, last)
+            if None not in (o, h, l, c)}
+
+
+def bar_from_5m(symbol, day):
+    """The day's open, high, low, close from 5-minute bars, or None. The public daily bar for
+    the newest session can sit with no close for hours after the bell."""
+    d = dt.date.fromisoformat(day)
+    b = [x for x in chart(symbol, "5m", d, d)
+         if dt.time(9, 30) <= x[0].time() < dt.time(16, 0) and None not in x[1:]]
+    if len(b) < 40:
+        return None
+    return b[0][1], max(x[2] for x in b), min(x[3] for x in b), b[-1][4]
 
 
 def sessions():
@@ -62,6 +78,14 @@ def sessions():
     out = []
     for d in days:
         eff, move, up = [], [], 0
+        missing = [s for s in SYMBOLS if d not in bars[s]]
+        if missing and (last - dt.date.fromisoformat(d)).days < 55:     # 5-minute bars reach back 60 days
+            for s in missing:
+                b = bar_from_5m(s, d)
+                if b:
+                    bars[s][d] = b
+            print(f"note: {d} had no daily bar for {len(missing)} symbols; built from 5-minute bars "
+                  f"for {sum(d in bars[s] for s in missing)}")
         for s in SYMBOLS:
             if d not in bars[s]:
                 continue
@@ -71,6 +95,7 @@ def sessions():
                 move.append(abs(100 * (c / o - 1)))
                 up += c > o
         if len(eff) < 12:
+            print(f"WARNING: {d} DROPPED, prices for only {len(eff)} of 15 symbols")
             continue
         out.append({"date": d, "options": net[d][0], "shares": net[d][1], "net": sum(net[d]),
                     "straight": st.median(eff), "move": st.median(move), "same_way": max(up, len(eff) - up)})

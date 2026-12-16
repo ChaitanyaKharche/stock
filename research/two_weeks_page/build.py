@@ -47,10 +47,17 @@ first = dt.date.fromisoformat(DAYS[0])
 
 # QQQ: daily for the whole record (context chart, prior closes), 5-minute for the window
 daily = {t.date().isoformat(): (o, c) for t, o, h, l, c in yahoo("QQQ", "1d", dt.date(2026, 8, 20), dt.date.fromisoformat(last))}
-five = collections.defaultdict(list)
+five, five_open = collections.defaultdict(list), {}
 for t, o, h, l, c in yahoo("QQQ", "5m", first, dt.date.fromisoformat(last)):
     if dt.time(9, 30) <= t.time() < dt.time(16, 0):
         five[t.date().isoformat()].append((t.hour * 60 + t.minute, h, l, c))
+        five_open.setdefault(t.date().isoformat(), o)
+# The public daily bar for the newest session can arrive with no close for hours after the
+# bell. Build that day from its 5-minute bars and say so, never drop it.
+for d in sorted(five):
+    if d not in daily and len(five[d]) >= 40:
+        daily[d] = (five_open[d], five[d][-1][3])
+        print(f"   note: no daily bar for QQQ on {d} yet, built from {len(five[d])} five-minute bars")
 
 status, rank = {}, {"COLLECTED": 5, "PARTIAL": 4, "INTERRUPTED": 3, "ABORTED": 2, "OPENED": 1}
 for r in rows("live_lab_data/session_ledger.jsonl"):
@@ -87,7 +94,9 @@ for d in DAYS:
 sess = sorted({t["entry_ts"][:10] for t in op_all + sh_all} | set(DAYS))
 ctx = []
 for d in sess:
-    if d not in daily: continue
+    if d not in daily:
+        print(f"   WARNING: {d} left out of the whole-record chart, no QQQ price for it")
+        continue
     v = [0.0, 0.0, 0.0, 0.0]
     for arm, src in ((0, op_all), (1, sh_all)):
         for t in src:
