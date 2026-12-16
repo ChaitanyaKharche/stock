@@ -308,6 +308,18 @@ So:
   part traded live is **−$936**. Reconstructed, not live. 12-11: lab not running 14:36 to
   16:00, entries frozen, no trade flagged reconstructed. The two-week page now covers 11-30
   to 12-11: lost $13,226, shorts +$5,335, longs −$18,561, 3 of 9 sessions up.
+- **2026-12-14 and 12-15, both COLLECTED, nothing reconstructed.** Both days all 15 symbols
+  fell. 12-14 lost **$2,175**: QQQ rose 0.85% in the first half hour, then fell to close at
+  its low (−1.5% from the open); longs −$5,970 (6 of 87 won), shorts +$3,795, trades opened
+  before 10:00 −$4,270. 12-15 made **+$6,647**, the fourth best day of 73: QQQ opened 0.9%
+  higher and fell 1.7% from the open with its high at 09:30 and low at 15:55; shorts +$7,981
+  on 184 trades, longs −$1,335 on 33; options +$1,911, shares +$4,736. Fills 380/380 and
+  162/162 inside public minute bars. Whole record now **+$1,275** over 73 sessions, 25 up.
+  Two-week page 12-02 to 12-15: lost $8,418, shorts +$17,945, longs −$26,362, 4 of 10 up.
+  **The public daily bar for the newest session can have no close for hours after the bell**
+  (seen 00:05 ET on 12-16). `two_weeks_page/build.py` crashed on it and
+  `day_types/day_types.py` silently dropped the newest session; both now build that day from
+  5-minute bars and print a note, and a dropped session prints a WARNING.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
