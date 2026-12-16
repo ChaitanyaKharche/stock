@@ -6821,3 +6821,6 @@
 {"seq":29752,"ts":"2026-12-15T15:07:31.592528","kind":"feed","detail":"HTTPError('HTTP 503: HTTP status code 502\\ninvalid content-type: text/html\\nheaders: Metadata(:status=502,server=nginx,date=Tue, 15 Dec 2026 20')","path":"/stock/snapshot/quote"}
 {"seq":29753,"ts":"2026-12-15T15:07:31.604449","kind":"tick","detail":"UpstreamUnreachable(\"/stock/snapshot/quote failed after 4 attempts: HTTPError('HTTP 503: HTTP status code 502\\\\ninvalid content-type: text/html\\\\nheaders: Metadata(:status=502,server=nginx,date=Tue, 15 Dec 2026 20')\")"}
 {"seq":29754,"ts":"2026-12-15T15:07:36.739846","kind":"feed","detail":"upstream recovered after 5s and 1 failed call(s)","path":"__recovered__"}
+{"seq":29952,"ts":"2026-12-16T12:05:52.636589","kind":"feed","detail":"HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')","path":"/stock/snapshot/quote"}
+{"seq":29953,"ts":"2026-12-16T12:05:52.639576","kind":"tick","detail":"UpstreamUnreachable(\"/stock/snapshot/quote failed after 4 attempts: HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')\")"}
+{"seq":29954,"ts":"2026-12-16T12:05:57.834476","kind":"feed","detail":"upstream recovered after 5s and 1 failed call(s)","path":"__recovered__"}
