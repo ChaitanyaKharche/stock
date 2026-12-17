@@ -196,6 +196,12 @@ def plain(v: float) -> str:
     return f"${abs(round(v)):,}"
 
 
+def md(text: str) -> str:
+    """Escape dollar signs for Streamlit markdown, which reads a pair of them as maths and
+    garbles the words in between. Safe to apply twice."""
+    return text.replace("\\$", "$").replace("$", "\\$")
+
+
 def made_or_lost(v: float) -> str:
     return f"made {plain(v)}" if round(v) > 0 else f"lost {plain(v)}" if round(v) < 0 else "broke even"
 
