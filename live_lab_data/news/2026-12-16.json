@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-16",
+ "fetched_at_et": "2026-12-16T07:30:17",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-12-15T16:00:00",
+ "window_to": "2026-12-16T07:30:17.695289",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "European Indexes Decline, Following U.S., Asia",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1",
+   "publishDate": "2026-12-16T00:28:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "European indexes were down in early trade, following U.S. and Asia markets on the back of concerns regarding AI trade and expected interest-rate hikes.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin Price Prediction: How High Can BTC Go in 2027?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-high-btc-002322067.html",
+   "publishDate": "2026-12-16T00:23:22+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin has lost nearly half its value this year, a quantum warning has rattled holders, and forecasters cannot agree on what comes next. Three scenarios reveal which path 2027 is most likely to take.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's exports rise in November, but surging imports weigh on trade balance",
+   "link": "https://www.reuters.com/markets/asia/japans-exports-rise-november-surging-imports-weigh-trade-balance-2026-12-16/",
+   "publishDate": "2026-12-16T00:18:19.700000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Japan's exports rose for a 15th straight ​month in November, government data showed on Wednesday, supported by robust ‌demand for semiconductor-related products, while higher energy costs kept the trade balance in deficit.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's exports rise in November, but surging imports weigh on trade balance",
+   "link": "https://finance.yahoo.com/economy/policy/articles/japans-exports-rise-november-surging-001810965.html",
+   "publishDate": "2026-12-16T00:18:10+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Makiko Yamazaki TOKYO, Dec 16 (Reuters) - Japan's exports rose for a 15th straight month in November, government data showed on Wednesday, supported by robust demand for semiconductor-related",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Saia (SAIA) Stock Looks Stretched Despite Its 31% Three Year Fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/saia-saia-stock-looks-stretched-001741128.html",
+   "publishDate": "2026-12-16T00:17:41+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Saia shares have fallen away from their highs, with the stock down 30.7% over the past three years, and that slide puts fresh attention on whether the current US$296.58 price is still supported by the cash the business can generate over time. With a Discounted Cash Flow (DCF) intrinsic value estimate available, the key issue for you is how that cash flow picture lines up against a share price that has also declined over shorter time frames. The stock has declined 30.7% over the past three...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 AI Stocks With Revenue Growth Up To 35%",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-001547647.html",
+   "publishDate": "2026-12-16T00:15:47+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "AI is colliding with real world infrastructure. A senior Federal Reserve official has warned that data center construction and AI related cyber risks are creating a new kind of fragility for the US economy. That strain on power, chips, and cloud capacity is exactly where the biggest AI infrastructure buyers live. This article explains why that matters and highlights three AI focused platform stocks from the screener that may be worth a closer look. The three AI focused platforms in this...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What Starbucks Doubters Overlooked",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-doubters-overlooked-001443017.html",
+   "publishDate": "2026-12-16T00:14:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Starbucks spent 2026 busy on the ground, from closing about 250 underperforming North American stores to committing over US$1b to refresh thousands of cafés. For Starbucks shareholders, the return from the start of the year was 25.5%, including dividends. If you were deciding back on 1 January 2026 whether to buy, what would you have needed to believe about a turnaround that was still mostly on paper? The useful thing about a Narrative is that the reasoning is checkable: the assumptions sit...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australian shares slide to 3-week low as Westpac warning rattles banks",
+   "link": "https://www.reuters.com/business/finance/australian-shares-slide-3-week-low-westpac-warning-rattles-banks-2026-12-16/",
+   "publishDate": "2026-12-16T00:01:14.573000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Australian shares extended losses on Wednesday, with banks hitting a two-month low after major lender Westpac warned of higher bad debt charges, deepening ​concerns over the country's economic outlook amid rising mortgage stress.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Opus Bloom Capital and Tecogen Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure",
+   "link": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/opus-bloom-capital-and-tecogen-announce-strategic-partnership-to-deploy-150-mill-1554288",
+   "publishDate": "2026-12-16T00:00:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Opus Bloom Capital, LLC (\"Opus Bloom Capital\" or \"OBC\"), an operator-led alternative asset management firm focused on value-added infrastructure investments in the lower-middle market, and Tecogen Inc. (NYSE American:TGEN) (\"Tecogen\") today announced that they have signed a memorandum of understanding to launch an energy-as-a-service (\"EaaS\") program for Tecogen's behind-the-meter cooling and power equipment. Opus Bloom Capital will serve as...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+   "link": "https://finance.yahoo.com/energy/articles/bp-record-earnings-expose-cost-000000013.html",
+   "publishDate": "2026-12-16T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "BP’s record $8.5 billion quarterly underlying profit contrasts with $4 billion in impairment charges, largely tied to its energy transition businesses.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+   "publishDate": "2026-12-15T23:24:19+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exelon-corporation-exc-vs-aep-232024294.html",
+   "publishDate": "2026-12-15T23:20:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Is EXC a good stock to buy? We came across a bullish thesis on Exelon Corporation on Astute Optics – US’s Substack. In this article, we will summarize the bulls’ thesis on EXC. Exelon Corporation’s share was trading at $42.77 when that thesis was published. The stock is unchanged in 3 months. EXC’s trailing and forward P/E […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 US Stocks Built For Higher Interest Rates And A Stronger Dollar",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-higher-231805465.html",
+   "publishDate": "2026-12-15T23:18:05+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Interest rates are back in the spotlight, with markets now pricing an 80% chance of another Fed hike in January and policymakers signaling a longer period of tighter money. That combination, plus a stronger US dollar, can reward companies that earn most of their cash at home while putting others under pressure. This article walks through 3 US domestic focused stocks from the screener that appear especially exposed to these trends at the moment. The stocks that follow are only a small sample,...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Oppenheimer makes a bold call on S&P 500 heading into 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-makes-bold-call-p-231700188.html",
+   "publishDate": "2026-12-15T23:17:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Oppenheimer’s latest S&P 500 call has investors weighing their next move now.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "G20 leaders chart different course from Trump on key issues",
+   "link": "https://www.reuters.com/world/china/g20-leaders-chart-different-course-trump-key-issues-2026-12-15/",
+   "publishDate": "2026-12-15T23:12:10.614000+00:00",
+   "source": "www.reuters.com",
+   "summary": "World leaders voiced differences with US President Donald Trump at his G20 summit in Florida over trade, climate change and Ukraine, while calling for greater international cooperation to address challenges ranging from artificial intelligence to global security.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Leaked UK envoy memo calls Trump more ‘angry bird’ than ‘lame duck’ within hours of G20 handover",
+   "link": "https://www.foxnews.com/world/leaked-uk-envoy-memo-calls-trump-more-angry-bird-lame-duck-hours-g20-handover",
+   "publishDate": "2026-12-15T23:06:44+00:00",
+   "source": "www.foxnews.com",
+   "summary": "Leaked memo shows Britain's ambassador Christian Turner referencing Donald Trump more \"angry bird\" than \"lame duck\" as Downing Street launches a leak inquiry.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Retirement Savers Ages 45 to 54 Hit a Record, Federal Data Shows—How Do You Compare?",
+   "link": "https://finance.yahoo.com/markets/articles/retirement-savers-ages-45-54-230441088.html",
+   "publishDate": "2026-12-15T23:04:41+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The typical retirement account for savers ages 45 to 54 is the largest on record, Fed data shows. Yet fewer than half of Gen Xers feel on track.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Borr Drilling Limited - Appoints Rafael Andrade Chief Financial Officer",
+   "link": "https://www.prnewswire.com/news-releases/borr-drilling-limited---appoints-rafael-andrade-chief-financial-officer-302968473.html",
+   "publishDate": "2026-12-15T22:59:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "HAMILTON, Bermuda, Dec. 15, 2026 /PRNewswire/ -- Borr Drilling Limited (NYSE: BORR) (OSE: BORR) (\"Borr\", \"Borr Drilling\" or the \"Company\") today announced that its Board of Directors has appointed Rafael Andrade as Chief Financial Officer, effective January 1, 2027. Mr. Andrade, most...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dow Jones, Nasdaq Flip Red on the Year: Nvidia Slump Deepens, Oracle Rips 10%",
+   "link": "https://www.benzinga.com/markets/tech/26/12/64190472/nasdaq-dow-jones-red-on-the-year",
+   "publishDate": "2026-12-15T22:56:04.204000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Dow and Nasdaq turned negative for 2026 as markets fell. Oracle surged on strong cloud growth, while Pfizer and Nvidia sank.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+   "link": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0",
+   "publishDate": "2026-12-15T22:35:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, Trump is considering Bill Pulte for U.N. ambassador, and the secret to cheaper business-class flights.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin Is Down 24% in December but Anthony Pompliano Is Still Bullish",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64190203/bitcoin-is-down-24-in-december-but-anthony-pompliano-is-still-bullish",
+   "publishDate": "2026-12-15T22:30:06.276000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Bitcoin's 24% December drop may reverse through rate cuts, quantum security and the 2028 halving; Pompliano calls $45,000 attractive for long-term investors.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "China’s share of global manufacturing 'deeply concerning,' US industry leader warns",
+   "link": "https://www.foxbusiness.com/economy/chinas-share-global-manufacturing-deeply-concerning-us-industry-leader-warns",
+   "publishDate": "2026-12-15T22:22:05+00:00",
+   "source": "www.foxbusiness.com",
+   "summary": "Chinese manufacturers have seen their share of global manufacturing output rise to around 30%, as a U.S. manufacturing leader spotlights market distortions.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Eastern Company Declares 346th Consecutive Quarterly Cash Dividend",
+   "link": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/the-eastern-company-declares-346th-consecutive-quarterly-cash-dividend-1554002",
+   "publishDate": "2026-12-15T22:20:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "The Eastern Company (NASDAQ:EML) today announced the declaration of its regular quarterly cash dividend of eleven cents ($0.11) per share, payable March 15, 2027, to common shareholders of record as of February 15, 2027. This dividend represents the Company's 346th consecutive quarterly dividend. About The Eastern Company The Eastern Company manages businesses that design, manufacture and sell engineered products and solutions for industrial...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trading Day: S&P 500 posts lowest close since April",
+   "link": "https://finance.yahoo.com/news/trading-day-p-500-posts-222000461.html",
+   "publishDate": "2026-12-15T22:20:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Jamie McGeever ORLANDO, Florida, Dec 15 (Reuters) - The S&P 500 and Dow on Tuesday posted their lowest daily closes since April, as weakness in energy stocks and jitters over the resilience of the",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437",
+   "publishDate": "2026-12-15T22:20:00+00:00",
+   "source": "www.marketwatch.com",
+   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "TRADING DAY S&P 500 posts lowest close since April",
+   "link": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-15/",
+   "publishDate": "2026-12-15T22:18:02.810000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The S&P 500 and Dow on Tuesday posted their lowest daily closes since April, as weakness in energy stocks and jitters over the resilience of the US economy snuffed out earlier strength in tech stocks. This was also reflected in the slide in oil prices to a four-month low, and helped spur safe haven demand for Treasuries.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How a Tearful Chinese SUV Review Became a Symbol of Europe’s Auto Industry Crisis",
+   "link": "https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72",
+   "publishDate": "2026-12-15T22:14:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "A video test drive of the Li Auto L8 Livis has gone viral against the backdrop of Germany’s foundering car industry.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+   "publishDate": "2026-12-15T22:06:31+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Asian stocks were poised to decline after data pointing to persistent US inflation reinforced expectations for further interest-rate increases by the Federal Reserve.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-prices-today-dec-15-220235448.html",
+   "publishDate": "2026-12-15T22:02:35+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin remained under pressure Tuesday as a stronger dollar and uncertainty over interest rates weighed on cryptocurrency markets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "publishDate": "2026-12-15T22:01:15+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chile central bank surprises with first interest rate hike since 2022",
+   "link": "https://finance.yahoo.com/economy/policy/articles/chile-central-bank-surprises-first-220106102.html",
+   "publishDate": "2026-12-15T22:01:06+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Chile’s central bank unexpectedly raised its benchmark interest rate by 25 basis points to 4.75% late Tuesday, marking its first rate hike since 2022 as policymakers prioritized stubborn inflation and currency depreciation over a deepening domestic slowdown. The four-to-one decision by the Central Bank of Chile caught most market participants off guard, with 18 of 22 economists in a Bloomberg survey having forecast a hold and Vice Chairman Naudon dissenting in favor of a steeper",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "MSC Industrial Supply Co. Declares Regular Quarterly Dividend",
+   "link": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/msc-industrial-supply-co.-declares-regular-quarterly-dividend-1554016",
+   "publishDate": "2026-12-15T22:00:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "MSC Industrial Supply Co. (NYSE:MSM) (\"MSC,\" \"MSC Industrial,\" the \"Company,\" \"we,\" \"us,\" or \"our\"), a leading North American distributor of a broad range of metalworking, maintenance, repair and operations (MRO), and production fastener and hardware products and services, today announced that its Board of Directors has declared a cash dividend of $0.89 per share. The $0.89 dividend is payable on January 27, 2027 to shareholders of record at the...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Elmet Group advances 11% on funding update",
+   "link": "https://seekingalpha.com/news/4682983-the-elmet-group-advances-11-on-funding-update",
+   "publishDate": "2026-12-15T21:58:43+00:00",
+   "source": "seekingalpha.com",
+   "summary": "The Elmet Group says the Department of War waived conditions on remaining investment tranches, and Elmet intends to issue 250,000 preferred shares.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance",
+   "link": "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e",
+   "publishDate": "2026-12-15T21:55:21+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Optex Systems Holdings Announces Fiscal 2026 Financial Results",
+   "link": "https://www.accessnewswire.com/newsroom/en/electronics-and-engineering/optex-systems-holdings-announces-fiscal-2026-financial-results-1554048",
+   "publishDate": "2026-12-15T21:55:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "Optex Systems Holdings, Inc. (Nasdaq:OPXS), a manufacturer of precision optical sighting systems for military and commercial applications, today announced financial results for the twelve months ended September 27, 2026. Chad George, CEO of Optex Systems Holdings, Inc., commented: \"The team did an excellent job of recovering from contract delays caused by two government shutdowns, and achieved record revenue not only in the fourth quarter, but...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Telix Files TLX250-Px (Zircaix®) BLA with U.S. FDA",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422193/0/en/telix-files-tlx250-px-zircaix-bla-with-u-s-fda.html",
+   "publishDate": "2026-12-15T21:54:20+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "MELBOURNE, Australia and INDIANAPOLIS, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Telix Pharmaceuticals Limited (ASX: TLX, NASDAQ: TLX, “Telix”) today announced the resubmission of a Biologics License Application (BLA) to the United States (U.S.) Food and Drug Administration (FDA) for TLX250-Px (Zircaix®1, zirconium-89 (89Zr) girentuximab senvedoxam), its breakthrough positron emission tomography (PET) imaging candidate for the diagnosis and characterization of clear cell renal cell carcinoma (ccRCC), the most common type of kidney cancer.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
+   "link": "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/",
+   "publishDate": "2026-12-15T21:48:11.124000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US President Donald Trump hosted world leaders at his Florida golf resort for a second day on Tuesday, with discussions over how to regulate artificial intelligence and a fourth meeting this year with Chinese President Xi Jinping on the agenda.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Spin-Off Stocks Hedge Funds Love for This Hidden Value Trick",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-spin-off-stocks-hedge-214250969.html",
+   "publishDate": "2026-12-15T21:42:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Wall Street has a well-documented pricing quirk that frequently shows up when a large company splits itself in two. Research spanning decades suggests that spun-off companies tend to outperform the broader market, owing to indiscriminate selling by institutional shareholders who receive the new shares on day one, such as index funds forced to dump stocks […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-amazon-morgan-214000257.html",
+   "publishDate": "2026-12-15T21:40:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Amazon, Morgan Stanley and Applied Materials offer growth potential, backed by AI demand, expanding wealth management and semiconductor investments.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Del Monte closing 11 Costa Rica banana farms, cutting 3,000 jobs",
+   "link": "https://www.investing.com/news/assorted/del-monte-closing-11-costa-rica-banana-farms-cutting-3000-jobs-432SI-5088350",
+   "publishDate": "2026-12-15T21:38:04+00:00",
+   "source": "www.investing.com",
+   "summary": "Del Monte Corporation (DMC) said it will close 11 banana farms in Costa Rica covering approximately 4,000 hectares, a move that will eliminate nearly 3,000 permanent jobs. The closures follow the shutdown of four other banana farms in Costa Rica announced earlier this year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-lower-prospects-higher-213756973.html",
+   "publishDate": "2026-12-15T21:37:56+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed down -1.30% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.62%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.86%. December E-mini S&P futures (ESZ26 ) fell -1.26%, and December E-mini Nasdaq futures...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chile central bank surprises with first interest rate hike since 2022",
+   "link": "https://www.investing.com/news/stock-market-news/chile-central-bank-surprises-with-first-interest-rate-hike-since-2022-5088344",
+   "publishDate": "2026-12-15T21:31:06+00:00",
+   "source": "www.investing.com",
+   "summary": "- Chile’s central bank unexpectedly raised its benchmark interest rate by 25 basis points to 4.75% late Tuesday, marking its first rate hike since 2022 as policymakers prioritized stubborn inflation and currency depreciation over a deepening domestic slowdown.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BJ’s Restaurants Opens in Plainfield, Illinois",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422169/12013/en/bj-s-restaurants-opens-in-plainfield-illinois.html",
+   "publishDate": "2026-12-15T21:30:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "HUNTINGTON BEACH, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- BJ’s Restaurants, Inc. (NASDAQ: BJRI) today announced the opening of its restaurant in Plainfield, Illinois. The new BJ’s Restaurant & Brewhouse opened yesterday, December 14, 2026, at 16336 South Boulevard Place at The Boulevard Place, a large mixed-use retail and dining development. The restaurant features BJ’s extensive menu, including BJ’s signature deep-dish pizza, award-winning handcrafted beer and famous Pizookie® dessert. BJ’s unique, contemporary décor provides the perfect environment for all dining occasions. Current hours of operation are from 11:00 a.m. to 11:00 p.m. Monday through Thursday, 11:00 a.m. to midnight Friday and Saturday and 11:00 a.m. to 10:00 p.m. on Sundays.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "LightPath Technologies Receives $19.9 Million Follow-On Optical Assembly Order from Leading C-UAS & Defense Systems Supplier",
+   "link": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/lightpath-technologies-receives-19.9-million-follow-on-optical-as-1554225",
+   "publishDate": "2026-12-15T21:30:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "LightPath Technologies, Inc. (NASDAQ:LPTH) (\"LightPath,\" the \"Company,\" \"we,\" or \"our\"), a leading provider of next-generation optics and imaging systems for both defense and commercial applications, today announced it has received a $19.9 million follow-on purchase order for optical assemblies from a leading C-UAS and defense systems supplier. The order is the largest LightPath has received from this customer to date and continues the Company's...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Michael Saylor’s Strategy reveals a troubling financing problem",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-reveals-troubling-213000767.html",
+   "publishDate": "2026-12-15T21:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Strategy admits it issued too much preferred stock and is now selling common shares to fund buybacks.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dow Drifts Into Red Amid Inflation Fears",
+   "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78",
+   "publishDate": "2026-12-15T21:27:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, Oracle’s surge fails to lift tech stocks.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner",
+   "link": "https://www.reuters.com/world/china/us-trade-chief-eyes-short-term-china-truce-extension-ahead-trump-xi-dinner-2026-12-15/",
+   "publishDate": "2026-12-15T21:24:51.443000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US President Donald Trump will raise concerns with Chinese President Xi Jinping on Tuesday about the need to improve the flow of rare earths and critical minerals as they consider a short-term trade truce extension, the top US trade negotiator told Reuters.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+   "link": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8",
+   "publishDate": "2026-12-15T21:24:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Stocks settled lower as investors closed the year out with anxiety around artificial-intelligence and inflation.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Revolution Medicines (RVMD) Nearly Doubled Pancreatic Cancer Survival. Can the Stock Keep Climbing?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/revolution-medicines-rvmd-nearly-doubled-212139754.html",
+   "publishDate": "2026-12-15T21:21:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Revolution Medicines, Inc. (NASDAQ:RVMD) takes the seventh spot on our list of the 10 Best Large Cap Undervalued Stocks to Buy Now. The cheap-money hopes of early 2026 are gone. On December 9, the Federal Reserve raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% and signaled that more […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Copper Just Had Its Worst Month Since 2011. Is Freeport-McMoRan (FCX) a Bargain?",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/copper-just-had-worst-month-212052940.html",
+   "publishDate": "2026-12-15T21:20:52+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Freeport-McMoRan Inc. (NYSE:FCX) is number eight on our list of the 10 Best Large Cap Undervalued Stocks to Buy Now. The cheap-money hopes of early 2026 are gone. On December 9, the Federal Reserve raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% and signaled that more hikes could […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Capital One (COF) Hit a One-Year Low. Is the Market Overlooking the Discover Deal?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/capital-one-cof-hit-one-211954376.html",
+   "publishDate": "2026-12-15T21:19:54+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Capital One Financial Corporation (NYSE:COF) comes in ninth on our list of the 10 Best Large Cap Undervalued Stocks to Buy Now. The cheap-money hopes of early 2026 are gone. On December 9, the Federal Reserve raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% and signaled that more […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Dow just wiped out its 2026 gains",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dow-just-wiped-2026-gains-211950146.html",
+   "publishDate": "2026-12-15T21:19:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Dow slumped on Tuesday, erasing all of its gains for this year — the latest sign that the angst on Wall Street isn’t letting up.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Boeing (BA) Is Having Its Best Delivery Year Since 2018. So Why the Sell-Off?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-having-best-delivery-211844070.html",
+   "publishDate": "2026-12-15T21:18:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Boeing Company (NYSE:BA) rounds out our list of the 10 Best Large Cap Undervalued Stocks to Buy Now at number 10. The cheap-money hopes of early 2026 are gone. On December 9, the Federal Reserve raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% and signaled that more […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How major US stock indexes fared Tuesday 12/15/2026",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+   "publishDate": "2026-12-15T21:16:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Stocks slumped again on Wall Street as trading for big technology companies remained unsteady amid worries about AI profits, inflation and interest rates. The Dow Jones Industrial Average fell 786 points, or 1.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-falling-again-time-211518610.html",
+   "publishDate": "2026-12-15T21:15:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin (CRYPTO: BTC) is falling again, trading at $45,441. This marks a 2.8% drop over the past 24 hours, after falling below $44,000. The cryptocurrency hit a low of $43,629 and traded between $43,666 and $46,830. This latest slide follows a 3.9% decrease on December 14, when Bitcoin closed at $45,710, effectively erasing its 2.5% […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BNB Standard Corporation Reports Second Quarter Fiscal 2027 Financial Results",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422157/0/en/bnb-standard-corporation-reports-second-quarter-fiscal-2027-financial-results.html",
+   "publishDate": "2026-12-15T21:15:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "LOUISVILLE, CO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- BNB Standard Corporation (Nasdaq: BNC) (“BNB Standard,” “BNC,” or the “Company”), formerly CEA Industries Inc., a digital asset treasury company that focuses exclusively on BNB and manages the world’s largest corporate treasury of BNB, today announced its financial results for the second quarter of fiscal 2027, ended October 31, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Lemonade (LMND) More Than Doubled Premiums in Force With 50 Fewer Employees",
+   "link": "https://finance.yahoo.com/technology/ai/articles/lemonade-lmnd-more-doubled-premiums-211401742.html",
+   "publishDate": "2026-12-15T21:14:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Lemonade, Inc. (NYSE:LMND) ranks tenth on our list of AI Phase 2: Why the Smart Money Is Moving From Chipmakers to AI Adopters in 2027. Bridgewater Associates cut its position in Jensen Huang’s company by nearly 1.2 million shares in the third quarter of 2026. During the same quarter, the fund nearly doubled its stake […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dow-dives-786-points-american-211357949.html",
+   "publishDate": "2026-12-15T21:13:57+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Upstart (UPST) Automated Nearly 40% of Its Home Loans",
+   "link": "https://finance.yahoo.com/technology/ai/articles/upstart-upst-automated-nearly-40-211310171.html",
+   "publishDate": "2026-12-15T21:13:10+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Upstart Holdings, Inc. (NASDAQ:UPST) ranks ninth in AI Phase 2: Why the Smart Money Is Moving From Chipmakers to AI Adopters in 2027. In the third quarter of 2026, Bridgewater Associates cut its position in Jensen Huang’s company by nearly 1.2 million shares. Over those same three months, the hedge fund nearly doubled its stake […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Duolingo (DUOL) Is Phasing Out Its Most Expensive Subscription",
+   "link": "https://finance.yahoo.com/technology/ai/articles/why-duolingo-duol-phasing-most-211257191.html",
+   "publishDate": "2026-12-15T21:12:57+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Duolingo, Inc. (NASDAQ:DUOL) ranks eighth in AI Phase 2: Why the Smart Money Is Moving From Chipmakers to AI Adopters in 2027. Bridgewater Associates trimmed its stake in Jensen Huang’s company by nearly 1.2 million shares in the third quarter of 2026. During that stretch, the hedge fund nearly doubled its position in Mark Zuckerberg’s […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "AI Phase 2: Why the Smart Money Is Moving From Chipmakers to These 5 AI Adopters in 2027",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-phase-2-why-smart-211059434.html",
+   "publishDate": "2026-12-15T21:10:59+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bridgewater Associates cut its position in Jensen Huang’s company by nearly 1.2 million shares in the third quarter of 2026. Over the same three months, the hedge fund nearly doubled its position in Mark Zuckerberg’s tech giant. When AI models get better at picking out the shoppers most likely to buy something, advertisers can spend […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australian Stock Market Today: ASX Futures Flag Cautious Open On Higher Volatility Signals",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211025152.html",
+   "publishDate": "2026-12-15T21:10:25+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Morning Bull - Australian Market Morning Update Wednesday, 16 Dec 2026 Australian shares look set for a cautious, slightly negative open, with sentiment driven mainly by a risk off lead from Wall Street rather than local news. A jump in volatility points to investors prioritising capital preservation over adding exposure. US equities declined on 14 December, with the S&P 500 down 1.15% and the Nasdaq Composite lower by 1.18%. The VIX rose 1.36 points to 24.61, signalling demand for...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Can The Trade Desk (TTD) Turn Better Ad Results Into Revenue Growth?",
+   "link": "https://finance.yahoo.com/media-advertising/articles/trade-desk-ttd-turn-better-211022471.html",
+   "publishDate": "2026-12-15T21:10:22+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bridgewater Associates cut its stake in Jensen Huang’s company by nearly 1.2 million shares in the third quarter of 2026. Over the same period, the fund nearly doubled its position in Mark Zuckerberg’s tech giant. When AI models get better at picking out the shoppers most likely to buy something, advertisers can spend more with […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Worthington Enterprises Reports Second Quarter Fiscal 2027 Results",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422150/0/en/worthington-enterprises-reports-second-quarter-fiscal-2027-results.html",
+   "publishDate": "2026-12-15T21:10:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Worthington Enterprises today reported results for its fiscal 2027 second quarter ended Nov. 30, 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dave (DAVE) Advanced $2.5 Billion. How Did Its Past-Due Rate Fall?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dave-dave-advanced-2-5-210717543.html",
+   "publishDate": "2026-12-15T21:07:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Dave Inc. (NASDAQ:DAVE) comes in seventh on our list of AI Phase 2: Why the Smart Money Is Moving From Chipmakers to AI Adopters in 2027. Bridgewater Associates reduced its position in Jensen Huang’s company by nearly 1.2 million shares in the third quarter of 2026. In those same three months, the fund nearly doubled […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "National Healthcare Properties, Inc. Announces Launch of Public Offering of Common Stock",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422147/0/en/national-healthcare-properties-inc-announces-launch-of-public-offering-of-common-stock.html",
+   "publishDate": "2026-12-15T21:06:34+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- National Healthcare Properties, Inc. (Nasdaq: NHP) (the “Company”) announced today that it has commenced an underwritten public offering of 13,000,000 shares of its common stock, consisting of 6,000,000 shares of common stock offered directly by the Company and 7,000,000 shares of common stock offered on a forward basis in connection with the forward sale agreements described below.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
+   "link": "https://www.prnewswire.com/news-releases/realty-income-announces-holding-company-reorganization-into-upreit-structure-302968358.html",
+   "publishDate": "2026-12-15T21:05:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "- Enhances acquisition and capital formation capabilities through availability of tax-deferred structures - No expected material impact to stakeholders, financial position, or day-to-day operations SAN DIEGO, Dec. 15, 2026 /PRNewswire/ -- Realty Income Corporation (NYSE: O) (the...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "LPL Financial Reports Monthly Activity for November 2026",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422137/29579/en/lpl-financial-reports-monthly-activity-for-november-2026.html",
+   "publishDate": "2026-12-15T21:05:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "SAN DIEGO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- LPL Financial Holdings Inc. (Nasdaq: LPLA) (the “Company”) today released its monthly activity report for November 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Digital Currency X Technology Inc. Announces 5-for-1 Share Consolidation Effective December 18, 2026",
+   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422138/0/en/digital-currency-x-technology-inc-announces-5-for-1-share-consolidation-effective-december-18-2026.html",
+   "publishDate": "2026-12-15T21:05:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Digital Currency X Technology Inc. (Nasdaq: DCX) (the “Company”) announced today that, at the extraordinary general meeting of shareholders of the Company held on November 25, 2026 (the “EGM”), its shareholders approved, among other things, the implementation of a share consolidation of the Company’s issued and unissued Class A Ordinary Shares, par value US$0.0001 each, and Class B Ordinary Shares, par value US$0.0001 each, at a ratio of five (5)-for-one (1), such that every five (5) Class A Ordinary Shares be consolidated into one (1) Class A Ordinary Share of a par value of US$0.0005 each and every five (5) Class B Ordinary Shares be consolidated into one (1) Class B Ordinary Share of a par value of US$0.0005 each (the “Share Consolidation”), and the rounding up of any fractional shares resulting from the Share Consolidation to the next whole Class A Ordinary Share or Class B Ordinary Share, as applicable, which shall take effect at 12:01 a.m. (Eastern Time) on December 18, 2026 (the “Effective Date”).",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Innodata stands out in small-cap software screen despite sector pressure",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/innodata-stands-small-cap-software-210227882.html",
+   "publishDate": "2026-12-15T21:02:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Software sentiment is a tug-of-war between AI victims and AI beneficiaries, and small-cap names are bearing the brunt of the pressure.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "BoC’s Macklem urges caution as AI financing and cyber risks mount",
+   "link": "https://www.investing.com/news/economy-news/bocs-macklem-urges-caution-as-ai-financing-and-cyber-risks-mount-5088206",
+   "publishDate": "2026-12-15T21:00:09+00:00",
+   "source": "www.investing.com",
+   "summary": "- Bank of Canada Governor Tiff Macklem warned Tuesday that rapid artificial intelligence adoption and complex debt structures behind the sector’s infrastructure boom are creating new vulnerabilities for the global financial system.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Michael Saylor Calls Bitcoin 'On Sale,' but ETH, XRP Offer Even Deeper Discounts",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64186999/michael-saylor-calls-bitcoin-on-sale-but-eth-xrp-offer-even-deeper-discounts",
+   "publishDate": "2026-12-15T21:00:07.552000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Michael Saylor calls Bitcoin “on sale,” but Ethereum, Solana, XRP and Dogecoin trade at even deeper long-term discounts",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nokia stock analysis: fairly valued after a 50% six-month slide",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nokia-stock-analysis-fairly-valued-205427897.html",
+   "publishDate": "2026-12-15T20:54:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Nokia Corp ADR (NOK) is a +20.8% one-year winner that has lost about half its value in six months. Q3 and Q2 EPS beats of +45.7% and +33.3% still drew drops of -12.6% and -11.5%, so the market is pricing cash flow and valuation, not headline profit.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html",
+   "publishDate": "2026-12-15T20:50:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Strategy’s (MSTR) Bitcoin (BTC-USD) flywheel could start working against shareholders. When I made the bullish case in October, I liked how the Bitcoin treasury company was using capital markets to accumulate coins and strengthen its balance sheet. I still like the underlying strategy, especially as the company expands its preferred-stock offerings to fund purchases without immediate common-share dilution. However, the math is getting harder for common shareholders. As CEO Phong Le explained on",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+   "link": "https://finance.yahoo.com/economy/policy/articles/core-producer-prices-rise-4-204817822.html",
+   "publishDate": "2026-12-15T20:48:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "“Inflation is persistently too high, and its risks are tilted to the upside,” John Williams, president of the Federal Reserve Bank of New York, said in a speech.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Costco Is Outlining a New Growth Plan. What That Means for COST Stock Investors Here.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-outlining-growth-plan-means-204600340.html",
+   "publishDate": "2026-12-15T20:46:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Costco plans to expand its warehouse network to 1,000 locations by fiscal 2028, supported by strong membership growth and rising sales, although its premium valuation remains a concern.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Sell the British Pound Now Before the Fed Hikes Rates Again",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/sell-british-pound-now-fed-204458275.html",
+   "publishDate": "2026-12-15T20:44:58+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "March British pound futures present a selling opportunity on more price weakness.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Law school enrollment growth slows amid hiring uncertainty",
+   "link": "https://www.reuters.com/legal/litigation/law-school-enrollment-growth-slows-amid-hiring-uncertainty-2026-12-15/",
+   "publishDate": "2026-12-15T20:44:21.988000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US law schools enrolled about 2% more first-year students this year, according to new data released by the American Bar Association on Tuesday, marking a slowdown in admissions growth even ​as applications have surged.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Dollar Erases Early Gains as Crude Prices and Bond Yields Fall",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-erases-early-gains-crude-204012788.html",
+   "publishDate": "2026-12-15T20:40:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The dollar index (DXY00 ) fell from a 1.75-year high on Tuesday and finished down by -0.17%. The dollar gave up an early advance on Tuesday and moved lower after WTI crude oil fell to a 4.5-month low, lowering inflation expectations and T-note yields and potentially prompting the Fed to...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US Pens Trade Deal With Vietnam at G20",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+   "publishDate": "2026-12-15T20:33:58+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Brendan Murray, Bloomberg News trade tsar, said that a potential trade deal between the US and Vietnam introduces a market opening in the country with the widest trade imbalance with the United States with Vietnam set to slash tariffs on American goods. Murray also discussed the optics of a new Trump Tower being approved to go up in Hanoi only days before this deal was announced, saying that that it could look 'suspicious' and that the Trump administration will  come under scrutiny for the timing. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "CoreWeave Just Got Kicked Out of the Nasdaq-100 While Nebius Survived. Elon Musk Says Debt-Heavy AI Companies Have ‘Little Hope.’ What It Means for CRWV Stock.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-just-got-kicked-nasdaq-203003961.html",
+   "publishDate": "2026-12-15T20:30:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "CoreWeave was dropped from the Nasdaq-100, while Nebius stayed in. Musk's warning about AI debt puts the spotlight on CoreWeave's heavy borrowing.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Research shows one Bitcoin group down 41% and still buying",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/research-shows-one-bitcoin-group-203000911.html",
+   "publishDate": "2026-12-15T20:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin’s newest crowd is deep in the red, yet fresh money keeps arriving. Glassnode’s latest data shows why the mood is so split.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Boeing just scored a win from an unlikely partner",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-just-scored-win-unlikely-203000031.html",
+   "publishDate": "2026-12-15T20:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A Vietnamese airline that has flown for barely a year just ordered the largest jet Boeing builds today.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html",
+   "publishDate": "2026-12-15T20:27:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Scott DiSavino NEW YORK, Dec 15 (Reuters) - Oil prices fell about 2% to a four-month low on Tuesday as worries about economic growth and lower energy demand offset threats to shipping in the Middle",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. and Global Government Leaders Headline Innovation Policy Programming at CES 2027",
+   "link": "https://www.prnewswire.com/news-releases/us-and-global-government-leaders-headline-innovation-policy-programming-at-ces-2027-302968352.html",
+   "publishDate": "2026-12-15T20:25:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "Cabinet secretaries, ministers, legislators and regulators to address AI and other evolving technologies ARLINGTON, Va., Dec. 15, 2026 /PRNewswire/ -- Today, the Consumer Technology Association (CTA)® announces a high-powered lineup of government speakers at CES® 2027, the world's most...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+   "link": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68",
+   "publishDate": "2026-12-15T20:23:00+00:00",
+   "source": "www.marketwatch.com",
+   "summary": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Crocs vet to step in as Zumiez CFO",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/crocs-vet-step-zumiez-cfo-202137500.html",
+   "publishDate": "2026-12-15T20:21:37+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Aline de Best will become finance chief of Zumiez next month as the skateboard and streetwear retailer’s sales have slumped.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+   "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+   "publishDate": "2026-12-15T20:10:10+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+   "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20",
+   "publishDate": "2026-12-15T20:04:26+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-bought-just-200212715.html",
+   "publishDate": "2026-12-15T20:02:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Michael Saylor's Strategy (NASDAQ:MSTR) kept raising cash last week, but only a sliver of it went into the asset the company is built around. The company, where Saylor serves as executive chairman, bought just 500 Bitcoin (CRYPTO:BTC) between December 7 and December 13 for $23.8 million. Most of the remaining money went toward buying back […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Fed's Williams says 'flow of data' will drive future policy decisions",
+   "link": "https://www.reuters.com/business/feds-williams-says-flow-data-will-drive-future-policy-decisions-2026-12-15/",
+   "publishDate": "2026-12-15T20:01:20.663000+00:00",
+   "source": "www.reuters.com",
+   "summary": "New York Federal ​Reserve President John Williams cautioned ‌on Tuesday that while he expects more interest rate hikes are ​coming, how and when ​they arrive will be driven ⁠entirely by what happens ​with the economy.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin to $20,000 or $200,000? Anthony Scaramucci Says 'Both Possible'",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64183609/bitcoin-to-20000-or-200000-anthony-scaramucci-says-both-possible",
+   "publishDate": "2026-12-15T20:00:06.594000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Anthony Scaramucci sees Bitcoin trading anywhere from $20,000 to $200,000 as its January quantum-security deadline approaches",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Where are Energy Prices Heading in 2027?",
+   "link": "https://finance.yahoo.com/energy/articles/where-energy-prices-heading-2027-200003422.html",
+   "publishDate": "2026-12-15T20:00:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The energy sector composite in the commodities market rose 56.73% through Q3 2026. The energy sector posted the most significant gain in the commodities market over the first nine months of 2026. Prices are mostly below the September 30 closing level in December, but geopolitical uncertainty and seasonality are likely to drive price action in volatile energy commodities.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US Army specialist testifies he committed no crimes in Polymarket bet",
+   "link": "https://apnews.com/article/polymarket-maduro-raid-soldier-intel-1b5ce218efab02267c15b723553588ac",
+   "publishDate": "2026-12-15T19:59:26+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How falling oil prices can take pressure off the Fed and help stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+   "publishDate": "2026-12-15T19:51:50+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On?",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64182989/sofi-stock-has-lost-more-than-half-its-value-in-2026-whats-going-on",
+   "publishDate": "2026-12-15T19:48:13.234000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "SoFi Technologies is sliding Tuesday and on track for a one-year low, extending a 2026 selloff that has more than halved the stock's value.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
+   "publishDate": "2026-12-15T19:45:09+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Stocks find relief from Oracle’s cloud boom, but Nvidia’s wild swings keep AI jitters alive. Goldman’s Alex Blostein discusses private credit’s next test, LUXUS CEO Dana Auslander takes us inside the Birkin Fund returning nearly 24%,  Ares’ Julie Solomon highlights real estate opportunities, and Just Capital’s Martin Whittaker breaks down the data on AI-driven job cuts. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Canadian yields mixed as traders digest U.S. PPI data, stock market weakness",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-mixed-traders-digest-194233512.html",
+   "publishDate": "2026-12-15T19:42:33+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Canadian yields were mixed on Monday, taking a breather after a bond rally in the previous session driven by favorable consumer inflation data. Weakness in Canadian stocks also boosted demand for bonds, especially for shorter-term maturities.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
+   "link": "https://abcnews.com/Business/wireStory/carney-rules-bad-trade-deal-trump-warns-ai-138949327",
+   "publishDate": "2026-12-15T19:42:32+00:00",
+   "source": "abcnews.com",
+   "summary": "Canadian Prime Minister Mark Carney says trade talks with the United States made no progress at President Donald Trump’s Group of 20 summit, with Canada facing the threat of higher auto tariffs in January",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Circle Stock Tumbles as Bitcoin Dips Below $45,000",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64182381/circle-stock-tumbles-as-bitcoin-dips-below-45000",
+   "publishDate": "2026-12-15T19:35:45.215000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Circle Internet Group shares are dropping Tuesday as Bitcoin extends its decline amid weaker risk appetite and tighter policy concerns.",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}
