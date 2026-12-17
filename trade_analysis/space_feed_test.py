@@ -217,3 +217,33 @@ def test_a_good_token_sends_exactly_the_named_files(monkeypatch, capsys):
     assert U.main(["--only", "lab_feed.py", "two_weeks_tab.py", "--push"]) == 0
     assert hub.commits == [["lab_feed.py", "two_weeks_tab.py"]]
     assert "token accepted; it belongs to someone" in capsys.readouterr().out
+
+
+# ---- dollar amounts in page text ---------------------------------------------------------------
+# Streamlit reads a pair of dollar signs in markdown as maths and garbles the words between them.
+# Seen on the live Space 2026-12-17: "made $14,314 on 1,205 trades, 50% winners; longs lost
+# $23,845" came out as italic run-together letters.
+
+def test_md_escapes_every_dollar_sign_once():
+    assert F.md("made $14,314 and lost $23,845") == "made \\$14,314 and lost \\$23,845"
+    assert F.md(F.md("lost $5")) == "lost \\$5"            # safe to apply twice
+    assert F.md("no money here") == "no money here"
+
+
+def test_every_page_sentence_that_can_carry_money_is_escaped():
+    import ast
+    tab = SRC.with_name("two_weeks_tab.py")
+    tree = ast.parse(tab.read_text(encoding="utf-8"))
+    money_makers = {"money", "plain", "made_or_lost", "statements", "biggest_piece"}
+    unescaped = []
+    for node in ast.walk(tree):
+        if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+                and node.func.attr in {"markdown", "info", "caption", "write", "warning", "success", "error"}):
+            continue
+        for arg in node.args:
+            carries = any(isinstance(n, ast.Attribute) and n.attr in money_makers for n in ast.walk(arg)) or any(
+                isinstance(n, ast.Constant) and isinstance(n.value, str) and "$" in n.value for n in ast.walk(arg))
+            wrapped = isinstance(arg, ast.Call) and isinstance(arg.func, ast.Attribute) and arg.func.attr == "md"
+            if carries and not wrapped:
+                unescaped.append(node.lineno)
+    assert not unescaped, f"two_weeks_tab.py lines {unescaped} put a dollar amount into markdown without F.md()"

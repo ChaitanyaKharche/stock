@@ -261,6 +261,16 @@ So:
   A byte-range fetch of only the file tails does not work on raw.githubusercontent.com (it
   ranges the gzip stream; `bytes=-N` answers 501), so whole files are fetched, 1.7 MB on
   the wire. Uploading to the Space needs a Hugging Face write token; never paste one in chat.
+  **Uploaded by him 2026-12-08 13:47 UTC; the tab is live and follows the record** (checked
+  2026-12-17: Space RUNNING, six tabs, record through 12-16, three charts, no exception).
+  **Live defect found the same day: Streamlit markdown reads a pair of dollar signs as maths**,
+  so "made $14,314 on 1,205 trades ... lost $23,845" came out as run-together italics in the
+  "Where the result sat" list and the whole-record box. My local check on 12-07 missed it.
+  Fixed in the repo (`lab_feed.md`, used on every sentence that can carry money; two tests in
+  `space_feed_test.py` that fail on the old code and name the lines). **Not on the Space until
+  he uploads again**: `python huggingface_space/tools/upload_space.py --only lab_feed.py
+  two_weeks_tab.py --push`. The deployed files differ from the repo in size only by Windows
+  line endings.
 - **The two-week page is one command (2026-12-11).** `python research/two_weeks_page/build.py
   OUT.html` builds "where the money went" for the last ten trading days from the lab's
   files; publish it to https://claude.ai/artifact/UFWrycxHyQaLns5G33ussU so the link stays

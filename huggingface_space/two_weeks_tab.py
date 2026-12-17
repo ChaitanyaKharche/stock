@@ -149,7 +149,7 @@ def render() -> None:
     s, ran = F.split(rows), [d for d in days if d["ran"]]
     qqq = _qqq(tuple(feed["days"]))
 
-    st.markdown(f"#### The last two weeks: the lab {F.made_or_lost(s['net'])} on paper")
+    st.markdown(F.md(f"#### The last two weeks: the lab {F.made_or_lost(s['net'])} on paper"))
     st.caption(f"{_lab(feed['days'][0], True)} to {_lab(feed['days'][-1], True)}, {len(ran)} sessions run of "
                f"{len(days)} trading days. Read from the lab's own trade files on GitHub, which it pushes after "
                f"every session; this page follows within about fifteen minutes. Record through {feed['as_of']}. "
@@ -169,15 +169,16 @@ def render() -> None:
         tile(m[3], "QQQ over the window", "n/a", "the price source did not answer")
 
     st.markdown("**Where the result sat**")
-    st.markdown("\n".join(f"- {line}" for line in F.statements(feed, arm)))
-    st.markdown(f"{F.biggest_piece(feed, arm)}")
+    st.markdown(F.md("\n".join(f"- {line}" for line in F.statements(feed, arm))))
+    st.markdown(F.md(f"{F.biggest_piece(feed, arm)}"))
     b = F.before_window(feed, arm)
     if b:
-        st.info(f"**Read it against the whole record.** In the {b['sessions']} sessions before this window "
-                f"(since {b['first']}), shorts {F.made_or_lost(b['short'])} and longs {F.made_or_lost(b['long'])}. "
-                "Ten sessions are too few to judge a setup or a side, and which side wins has followed which "
-                "way the market went. These are descriptions of where the money sat, not findings. The forward "
-                "test is frozen: nothing on this page changes what it trades.")
+        st.info(F.md(
+            f"**Read it against the whole record.** In the {b['sessions']} sessions before this window "
+            f"(since {b['first']}), shorts {F.made_or_lost(b['short'])} and longs {F.made_or_lost(b['long'])}. "
+            "Ten sessions are too few to judge a setup or a side, and which side wins has followed which "
+            "way the market went. These are descriptions of where the money sat, not findings. The forward "
+            "test is frozen: nothing on this page changes what it trades."))
 
     st.markdown("##### Day by day: shorts against longs")
     st.caption("A short is a bet that a price falls (a put in the options arm, a short sale in the shares arm). "
