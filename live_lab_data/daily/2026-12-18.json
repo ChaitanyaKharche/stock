@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-18",
+  "config_hash": "ccd00ac71f8243e9",
+  "symbols": [
+    "QQQ",
+    "SPY"
+  ],
+  "signals_decided": 23,
+  "signals_skipped": 280,
+  "fills_skipped": 0,
+  "trades_closed": 69,
+  "degraded_bars": {},
+  "atm_net": 2548.14,
+  "feed": {
+    "calls": 16789,
+    "retries": 0,
+    "bar_cache_hits": 7838,
+    "bar_cache_misses": 394,
+    "outage_episodes": 0,
+    "upstream_down_now": false
+  }
+}

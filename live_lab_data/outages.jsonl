@@ -6824,3 +6824,4 @@
 {"seq":29952,"ts":"2026-12-16T12:05:52.636589","kind":"feed","detail":"HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')","path":"/stock/snapshot/quote"}
 {"seq":29953,"ts":"2026-12-16T12:05:52.639576","kind":"tick","detail":"UpstreamUnreachable(\"/stock/snapshot/quote failed after 4 attempts: HTTPError('HTTP 503: Unable to resolve host mdds-01.thetadata.us')\")"}
 {"seq":29954,"ts":"2026-12-16T12:05:57.834476","kind":"feed","detail":"upstream recovered after 5s and 1 failed call(s)","path":"__recovered__"}
+{"seq":30493,"ts":"2026-12-18T09:41:39.417284","kind":"stale_quote","detail":"QQQ age=9.7s"}
