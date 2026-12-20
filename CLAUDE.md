@@ -267,10 +267,18 @@ So:
   so "made $14,314 on 1,205 trades ... lost $23,845" came out as run-together italics in the
   "Where the result sat" list and the whole-record box. My local check on 12-07 missed it.
   Fixed in the repo (`lab_feed.md`, used on every sentence that can carry money; two tests in
-  `space_feed_test.py` that fail on the old code and name the lines). **Not on the Space until
-  he uploads again**: `python huggingface_space/tools/upload_space.py --only lab_feed.py
-  two_weeks_tab.py --push`. The deployed files differ from the repo in size only by Windows
-  line endings.
+  `space_feed_test.py` that fail on the old code and name the lines). **Uploaded by him
+  2026-12-20 05:38 UTC** (`python huggingface_space/tools/upload_space.py --only lab_feed.py
+  two_weeks_tab.py --push`) **and checked on the live page after the rebuild: the sentences
+  read correctly.** The deployed files match the repo apart from Windows line endings. What
+  finally got a token into `HF_TOKEN` without it touching the chat: start a loop that waits
+  for the clipboard to look like a token, THEN press the copy button on the token page.
+  Copying the command after the token overwrites the clipboard (it failed that way five times).
+  **Open, his question 2026-12-20: the other five tabs are unchanged.** On 12-07 his "looks
+  more like a statistics project than an AI project" was answered with one line and a new
+  tab, nothing else. Proposed to him, not done, his call: lead with the live system, then the
+  model demo and the bug gallery, fold the research into one last tab, drop the *Live forward
+  test* snapshot that stops at 09-24. Do not restructure the public Space without his yes.
 - **The two-week page is one command (2026-12-11).** `python research/two_weeks_page/build.py
   OUT.html` builds "where the money went" for the last ten trading days from the lab's
   files; publish it to https://claude.ai/artifact/UFWrycxHyQaLns5G33ussU so the link stays
@@ -330,6 +338,11 @@ So:
   (seen 00:05 ET on 12-16). `two_weeks_page/build.py` crashed on it and
   `day_types/day_types.py` silently dropped the newest session; both now build that day from
   5-minute bars and print a note, and a dropped session prints a WARNING.
+- **2026-12-16 to 12-18, all COLLECTED, nothing reconstructed (ledger and totals only, fills
+  not checked).** 12-16 −$4,362 (shorts −$4,814). 12-17 **+$14,998, the second best day of
+  76**: longs +$15,392, options +$6,263, shares +$8,735. 12-18 +$5,294 (longs +$8,092). Whole
+  record **+$17,206** over 76 sessions, 27 up. Still resting on a handful of days: the five
+  best sum to +$75,101.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
