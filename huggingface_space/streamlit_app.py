@@ -205,6 +205,14 @@ st.markdown(
     [data-testid='stHeader'] { height: 0rem; background: transparent; }
     [data-testid='stToolbar'] { right: 0.5rem; }
 
+    /* On the Space page this app sits in a frame that is resized to fit its content. When
+       the content came out taller than the frame, a scrollbar appeared, the page got a
+       scrollbar's width narrower, the text re-wrapped to a different height and the frame
+       was resized again: the layout flipped about three times a second (measured
+       2026-12-20, at one window width in a few dozen). Always keeping room for the
+       scrollbar means the width cannot change, so nothing re-wraps. */
+    [data-testid='stMain'] { scrollbar-gutter: stable; }
+
     h1 { font-weight: 700 !important; letter-spacing: -0.02em; margin-bottom: 0.2rem; }
     h2, h3 { font-weight: 600 !important; letter-spacing: -0.01em; }
     [data-testid='stMetricValue'] { font-weight: 600 !important; }

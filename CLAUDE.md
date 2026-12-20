@@ -313,6 +313,18 @@ So:
     loses only its QQQ line (that fetch is wrapped), **the analyzer loses all its bars**.
     Not fixed. The guard would be a NumPy ceiling at the version the Space runs, which is
     not visible from here; it is in the Space build log's "Successfully installed" line.
+  - **Flicker on the Space page, he reported it 2026-12-20: a paragraph re-wrapping several
+    times a second.** Cause measured on the live page: the Space page resizes the app's
+    frame to fit its content; at one window width (2784 px with real scrollbars) the content
+    came out taller than the frame, a scrollbar appeared, the page got 10 px narrower, the
+    text re-wrapped 25 px taller, the frame grew, the scrollbar went, and round again: **19
+    flips in 7 s**. Fix, one CSS rule in the `<style>` block of `streamlit_app.py`:
+    `[data-testid='stMain'] { scrollbar-gutter: stable; }` (0 flips at every width tried with
+    it injected into the live page). In the repo with a test. **He chose to put it on the
+    Space himself**; until then the live page still flickers at some widths.
+    **A headless browser hides scrollbars by default, so no check of mine could have seen
+    this.** Launch with `ignoreDefaultArgs: ['--hide-scrollbars']` and watch for several
+    seconds when checking layout inside the Space page.
   - **Do not touch the Space's `requirements.txt` for tidiness.** The Dockerfile installs
     from it in a cached layer; any edit forces a fresh install of every unpinned package
     (numpy, torch, streamlit) on the public page. A floor for streamlit was written and

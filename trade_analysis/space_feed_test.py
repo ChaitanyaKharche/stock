@@ -326,3 +326,18 @@ def test_the_page_uses_no_option_streamlit_has_said_it_will_remove():
             hits += [f"{path.name}:{n} {old} -> {new}" for old, new in gone_soon.items()
                      if re.search(rf"\b{old}\s*=", code)]
     assert not hits, "deprecated options still in use:\n  " + "\n  ".join(hits)
+
+
+# ---- the flicker inside the Space page -----------------------------------------------------------
+# The Space page resizes the app's frame to fit its content. Measured on the live page
+# 2026-12-20: at one window width (2784 px, real scrollbars) the content came out taller than
+# the frame, a scrollbar appeared, the page got 10 px narrower, the text re-wrapped 25 px taller,
+# the frame grew, the scrollbar went, and round again: 19 flips in 7 seconds. With room for the
+# scrollbar always kept, the width cannot change: 0 flips at every width tried.
+
+def test_the_page_always_keeps_room_for_its_scrollbar():
+    import re
+    css = APP.read_text(encoding="utf-8").split("<style>", 1)[1].split("</style>", 1)[0]
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)                  # a rule, not a comment about one
+    assert re.search(r"\[data-testid='stMain'\]\s*\{[^}]*scrollbar-gutter:\s*stable", css), \
+        "streamlit_app.py no longer reserves the scrollbar's space; the Space page flickers without it"
