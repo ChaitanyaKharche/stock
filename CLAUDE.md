@@ -119,7 +119,7 @@ So:
 ## OPERATIONAL
 
 - Tests: `pip install -r requirements-dev.txt && pytest` — offline, any OS, **1,161 tests**
-  (counted 2026-10-21). `psutil` was missing from `requirements-dev.txt` until 2026-10-22,
+  (counted 2026-10-21; **1,414** on 2026-12-20, all passing). `psutil` was missing from `requirements-dev.txt` until 2026-10-22,
   so one `stranded_test.py` test failed on every fresh clone; now pinned at 7.0.0.
   Do NOT use `requirements.txt`; it is a pip freeze of the trading machine and no longer
   installable (`pandas_ta` was deleted from PyPI).
@@ -274,11 +274,28 @@ So:
   finally got a token into `HF_TOKEN` without it touching the chat: start a loop that waits
   for the clipboard to look like a token, THEN press the copy button on the token page.
   Copying the command after the token overwrites the clipboard (it failed that way five times).
-  **Open, his question 2026-12-20: the other five tabs are unchanged.** On 12-07 his "looks
+  **His question 2026-12-20: why were the other five tabs unchanged.** On 12-07 his "looks
   more like a statistics project than an AI project" was answered with one line and a new
-  tab, nothing else. Proposed to him, not done, his call: lead with the live system, then the
-  model demo and the bug gallery, fold the research into one last tab, drop the *Live forward
-  test* snapshot that stops at 09-24. Do not restructure the public Space without his yes.
+  tab, nothing else.
+  **Reordered 2026-12-20, he approved ("Reorder Space tabs").** Four tabs: *Live system*
+  (what it is, counts read from the record at view time, how a session runs in five steps,
+  then the two weeks), *Signal analyzer (demo)*, *Silent-bug gallery*, *Research* (what was
+  found, then the fill-price explorer). *Live forward test* is gone: `render_live` deleted,
+  its data still sits unused in `research_snapshot.json`. **The analyzer was put LAST on
+  2026-09-25 because it calls direction; it is now second, still not first, caption kept.**
+  `lab_feed.record` gives the counts (12-20: 76 sessions, 13,336 trades at the main strike,
+  44 full days, 28 partial, 4 cut short). Every sentence in "How a session runs" was checked
+  against the lab's code that day. `space_feed_test.py` pins the tab order and fails on any
+  sentence that names a removed tab (4 new tests, all fail on the old app). All four tabs
+  opened at 1280 and 390 px in a local run: no exception, no sideways scroll.
+  **Also corrected on the Research tab:** the card "Capping winners lost money every time it
+  was measured ... on three different datasets", retracted in this file on 2026-10-21, now
+  says both mechanical tests and that the journal is fragile. Builder and snapshot both.
+  **In the repo; on the Space only after he uploads:** `python
+  huggingface_space/tools/upload_space.py --only streamlit_app.py two_weeks_tab.py lab_feed.py
+  README.md research_snapshot.json tools/build_research_snapshot.py --push`. Not done: a
+  visible link to the GitHub repo on the page (never asked). Do not restructure the public
+  Space again without his yes.
 - **The two-week page is one command (2026-12-11).** `python research/two_weeks_page/build.py
   OUT.html` builds "where the money went" for the last ten trading days from the lab's
   files; publish it to https://claude.ai/artifact/UFWrycxHyQaLns5G33ussU so the link stays

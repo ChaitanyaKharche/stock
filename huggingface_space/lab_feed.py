@@ -99,7 +99,8 @@ def window(last: dt.date, n: int, is_session=_weekday_session) -> list[str]:
 
 def load(n_sessions: int = N_SESSIONS, get=_default_get, is_session=_weekday_session,
          base: str = RAW) -> dict:
-    """-> {"days", "rows" (the window), "all" (every trade), "status", "as_of"}."""
+    """-> {"days", "rows" (the window), "all" (every trade), "status" (window days),
+    "ledger" (every day the lab's own ledger labels), "as_of"}."""
     every = []
     for arm, name in FILES.items():
         for t in fetch_rows(base + name, get):
@@ -111,16 +112,32 @@ def load(n_sessions: int = N_SESSIONS, get=_default_get, is_session=_weekday_ses
     last = max(r["day"] for r in every)
     days = window(dt.date.fromisoformat(last), n_sessions, is_session)
     rows = sorted((r for r in every if r["day"] in days), key=lambda r: (r["day"], r["exit_min"]))
-    status = {}
+    ledger = {}
     try:
         rank = {"COLLECTED": 5, "PARTIAL": 4, "INTERRUPTED": 3, "ABORTED": 2, "OPENED": 1}
         for r in fetch_rows(base + LEDGER, get):
             d, o = r.get("date"), r.get("outcome")
-            if d in days and rank.get(o, 0) >= rank.get(status.get(d), 0):
-                status[d] = o
+            if d and o in rank and rank[o] >= rank.get(ledger.get(d), 0):
+                ledger[d] = o
     except FeedError:
         pass                                    # the labels are a nicety; the trades are the page
-    return {"days": days, "rows": rows, "all": every, "status": status, "as_of": last}
+    status = {d: o for d, o in ledger.items() if d in days}
+    return {"days": days, "rows": rows, "all": every, "status": status, "ledger": ledger, "as_of": last}
+
+
+def record(feed: dict) -> dict:
+    """The whole record in a few counts, for the top of the page. A session is a day with at
+    least one closed trade. The labels are the lab's own ledger's (its best state for the
+    day); a day the ledger does not label is counted as unlabelled, never as a full day."""
+    days = sorted({r["day"] for r in feed["all"]})
+    led = feed.get("ledger") or {}
+    label = [led.get(d) for d in days]
+    return {"sessions": len(days), "trades": len(feed["all"]), "first": days[0], "last": days[-1],
+            "full": label.count("COLLECTED"), "partial": label.count("PARTIAL"),
+            "cut_short": label.count("INTERRUPTED"),
+            "unlabelled": sum(x not in ("COLLECTED", "PARTIAL", "INTERRUPTED") for x in label),
+            "last_status": led.get(days[-1]),
+            "not_traded": sorted(d for d, o in led.items() if o == "ABORTED" and d not in set(days))}
 
 
 # ------------------------------------------------------------------ where the money went

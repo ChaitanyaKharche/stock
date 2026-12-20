@@ -247,3 +247,65 @@ def test_every_page_sentence_that_can_carry_money_is_escaped():
             if carries and not wrapped:
                 unescaped.append(node.lineno)
     assert not unescaped, f"two_weeks_tab.py lines {unescaped} put a dollar amount into markdown without F.md()"
+
+
+# ---- the whole record, for the "Live system" tab ------------------------------------------------
+
+def test_the_record_summary_counts_sessions_and_takes_labels_from_the_ledger(feed):
+    r = F.record(feed)
+    assert (r["sessions"], r["trades"], r["first"], r["last"]) == (4, 7, "2026-11-20", "2026-11-30")
+    # 11-25 COLLECTED; 11-30 OPENED then PARTIAL, the later state wins; 11-20 and 11-24 have no row
+    assert (r["full"], r["partial"], r["cut_short"], r["unlabelled"]) == (1, 1, 0, 2)
+    assert r["last_status"] == "PARTIAL"
+    assert r["not_traded"] == ["2026-11-27"]            # a session the pre-open check refused
+
+
+def test_without_the_ledger_the_record_still_counts_and_claims_no_labels():
+    no_ledger = {k: v for k, v in FILES.items() if "ledger" not in k}
+    r = F.record(F.load(n_sessions=4, get=_get(no_ledger), is_session=_session, base="https://x/live_lab_data/"))
+    assert (r["sessions"], r["trades"]) == (4, 7)
+    assert (r["full"], r["partial"], r["cut_short"], r["unlabelled"], r["last_status"]) == (0, 0, 0, 4, None)
+
+
+# ---- the page's layout ---------------------------------------------------------------------------
+# 2026-12-20, owner's call: lead with the live system, then the model demo and the bug gallery,
+# the research last in one tab, and no "Live forward test" snapshot (it stopped at 2026-09-24).
+
+APP = SRC.with_name("streamlit_app.py")
+TABS = ["Live system", "Signal analyzer (demo)", "Silent-bug gallery", "Research"]
+GONE = ["Live forward test", "What I found", "Fill-price explorer* tab", "Last two weeks* tab"]
+
+
+def _app_tree():
+    import ast
+    return ast, ast.parse(APP.read_text(encoding="utf-8"))
+
+
+def test_the_tabs_are_the_four_agreed_ones_in_order_and_each_shows_the_right_thing():
+    ast, tree = _app_tree()
+    labels = [[e.value for e in n.value.args[0].elts] for n in ast.walk(tree)
+              if isinstance(n, ast.Assign) and isinstance(n.value, ast.Call)
+              and getattr(n.value.func, "attr", "") == "tabs"]
+    assert labels == [TABS]
+    shown = {}
+    for n in tree.body:
+        if isinstance(n, ast.With) and isinstance(n.items[0].context_expr, ast.Subscript):
+            i = n.items[0].context_expr.slice.value
+            shown[i] = [c.func.attr if isinstance(c.func, ast.Attribute) else c.func.id
+                        for c in ast.walk(n) if isinstance(c, ast.Call)]
+    assert shown == {0: ["render_system", "render"], 1: ["render_analyzer"], 2: ["render_bugs"],
+                     3: ["render_found", "divider", "render_fill"]}
+
+
+def test_no_sentence_on_the_page_points_at_a_tab_that_is_gone():
+    import ast
+    stale = []
+    for path in (APP, SRC.with_name("two_weeks_tab.py")):
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+        docs = {id(n.body[0].value) for n in ast.walk(tree)
+                if isinstance(n, (ast.Module, ast.FunctionDef, ast.ClassDef)) and n.body
+                and isinstance(n.body[0], ast.Expr) and isinstance(n.body[0].value, ast.Constant)}
+        for n in ast.walk(tree):
+            if isinstance(n, ast.Constant) and isinstance(n.value, str) and id(n) not in docs:
+                stale += [(path.name, n.lineno, g) for g in GONE if g in n.value]
+    assert not stale, f"text still names a tab that no longer exists: {stale}"

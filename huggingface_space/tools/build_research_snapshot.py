@@ -161,12 +161,15 @@ HEADLINES = [
               "its profit comes from a handful of days.",
      "number": "+$3.34/trade, 2,905 trades, Holm p = 0.0043; 74% of P&L from the top 1%",
      "source": "research/PROJECT_REPORT.md §1"},
-    {"title": "Capping winners lost money every time it was measured",
-     "plain": "A profit target raises the win rate and lowers the money, on three "
-              "different datasets.",
-     "number": "+25% target: 71.6% win rate, breakeven needs 75.3%; −1.17 bp and −0.72 bp "
-               "on two breakout rules",
-     "source": "CLAUDE.md; research/six_lines_results.md §3"},
+    # Corrected 2026-12-20. This used to read "lost money every time it was measured ... on
+    # three different datasets". The journal is not a third agreeing dataset: in returns the
+    # +25% target loses, in dollars it gains $4.22 a trade (p = 0.487). CLAUDE.md, 2026-10-21.
+    {"title": "Capping winners cost money on both mechanical tests",
+     "plain": "A profit target lowered the money on two mechanical breakout rules. On the "
+              "trader's own journal the evidence is fragile: the sign flips with the weighting.",
+     "number": "−1.17 bp and −0.72 bp on two breakout rules; journal, +25% target: 71.6% win "
+               "rate against 75.3% needed, yet +$4.22 a trade in dollars (p = 0.49)",
+     "source": "CLAUDE.md; research/six_lines_results.md §3; research/journal_reverse_engineering_results.md"},
     {"title": "The big model was a constant",
      "plain": "A 398,854-parameter TFT gave the same answer in a crash and in a flat "
               "market. It was replaced by a six-parameter volatility model that responds.",

@@ -1,4 +1,5 @@
-"""Tab: the last two weeks of the paper lab, and where the money went.
+"""Tab "Live system": what the paper lab is and how it runs, then its last two weeks and
+where the money went.
 
 Everything here is drawn from `lab_feed`, which reads the lab's public record at view time
 and is cached for fifteen minutes, so the page follows each session's push without anyone
@@ -133,6 +134,71 @@ def _breakdown_chart(rows: list[dict], dim: str):
         order=alt.Order("side:N", sort="descending"),
         tooltip=["what", "side", alt.Tooltip("net:Q", format="+$,.0f"), "trades"],
     ).properties(height=alt.Step(26))
+
+
+# What the system does, in the order it does it. Every sentence describes code in the public
+# repository (preflight.py, runner.py and shares_runner.py, store.py, autostart.py, catchup.py,
+# stranded.py, the session ledger); checked against it 2026-12-20. Keep it that way.
+HOW_IT_RUNS = [
+    ("1 · Start", "A scheduled task starts the lab before the open. A pre-open check tests the data "
+                  "feed, the option chain and the prior sessions' bars. If a check fails, the day is "
+                  "not traded and the ledger records why."),
+    ("2 · Decide", "Two runners, one for options and one for shares, read one-minute bars. Each "
+                   "decision is written to disk before the trade is priced, so a price cannot shape "
+                   "the record."),
+    ("3 · Survive", "A supervisor restarts a runner that dies mid-session. After a network drop or a "
+                    "sleeping laptop the runner catches up from recorded history with new entries "
+                    "frozen. Positions left open are settled from history and flagged as "
+                    "reconstructed."),
+    ("4 · Record", "At the close the day is labelled full, partial or cut short. The trade files are "
+                   "committed and pushed to a public GitHub repository."),
+    ("5 · Show", "This page reads that push when you open it. Nothing is uploaded by hand, and a "
+                 "day the lab did not run is shown as a gap."),
+]
+
+
+def render_system() -> None:
+    """The top of the first tab: what the system is, a few counts read from its record at view
+    time, and how a session runs. If the record cannot be read the description still shows and
+    `render` below reports the error once."""
+    st.markdown("#### A paper-trading system that runs every trading day")
+    st.write("Fifteen intraday setups run unattended on QQQ and SPY same-day options and on 15 stocks "
+             "and ETFs. It never places an order: every trade is a paper trade priced from live "
+             "quotes, and it pays the spread both ways (buys at the ask, sells at the bid). The rules "
+             "were written down before the test began, changes are dated amendments, and every trade "
+             "row carries the hash of the rules that produced it.")
+    try:
+        r = F.record(_feed())
+    except Exception:                                        # noqa: BLE001
+        r = None
+    if r:
+        m = st.columns(4)
+
+        def tile(col, label, value, note):
+            col.metric(label, value)
+            col.caption(note)
+
+        tile(m[0], "Sessions traded", f"{r['sessions']:,}", f"since {_lab(r['first'], True)} {r['first'][:4]}")
+        tile(m[1], "Paper trades recorded", f"{r['trades']:,}", "options counted at the main strike")
+        if r["full"] + r["partial"] + r["cut_short"]:
+            rest = [f"{r['partial']} partial", f"{r['cut_short']} cut short"]
+            if r["unlabelled"]:
+                rest.append(f"{r['unlabelled']} not labelled")
+            tile(m[2], "Full days", f"{r['full']} of {r['sessions']}",
+                 ", ".join(rest) + ": a network drop or a sleeping laptop")
+        else:
+            tile(m[2], "Full days", "n/a", "the session ledger could not be read just now")
+        tile(m[3], "Last session", _lab(r["last"], True), STATUS.get(r["last_status"]) or "not labelled")
+
+    st.markdown("##### How a session runs")
+    for col, (title, text) in zip(st.columns(len(HOW_IT_RUNS)), HOW_IT_RUNS):
+        with col.container(border=True):
+            st.markdown(f"**{title}**")
+            st.write(text)
+    st.caption("Over 1,400 automated tests run offline on any machine. Paper trading only: whether any "
+               "setup has an edge is a separate question, judged under rules fixed in advance, and "
+               "nothing on this page is that verdict.")
+    st.divider()
 
 
 def render() -> None:

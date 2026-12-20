@@ -28,6 +28,16 @@ Design notes, because several of these were bug reports rather than taste:
   * The analyzer used to refetch and refit on every submit. Identical requests are now
     cached for five minutes. Inside tabs, `st.stop()` would blank every tab after the one
     that called it, so the analyzer returns instead.
+
+  * 2026-12-20, owner's call: the page read as a statistics project. It now opens on the
+    live system (what it is, how a session runs, the last two weeks from the lab's own
+    record), then the analyzer, then the bug gallery, with the research folded into one
+    last tab. The "Live forward test" tab is gone: it was a hand-built snapshot that
+    stopped at 2026-09-24 and the first tab now reads the record itself. The analyzer is
+    second, not first, and keeps the caption saying it calls direction, which the
+    research found no edge in -- the 2026-09-25 reason for not opening on it still holds.
+    trade_analysis/space_feed_test.py pins the tab order and fails if any sentence names
+    a tab that no longer exists.
 """
 import inspect
 import json
@@ -204,14 +214,14 @@ st.markdown(
 )
 
 st.title("📈 ProfitBook")
-st.caption("A year of 0DTE options research on QQQ and SPY: what was tested, what failed, "
-           "and what is being forward-tested now. A research demo — not investment advice, "
-           "and nothing here places an order.")
+st.caption("A paper-trading system that forward-tests fifteen intraday setups every trading "
+           "day, and the year of 0DTE options research on QQQ and SPY behind it. A demo — not "
+           "investment advice, and nothing here places an order.")
 
 SNAP = load_snapshot()
 
 
-# =========================================================================== tab 1
+# ================================================================ Research, first half
 def render_found():
     if not SNAP:
         st.warning("research_snapshot.json is missing from this build.")
@@ -243,7 +253,7 @@ def render_found():
     a.markdown("**HPC** — settles what old data can settle, in hours. The straddle cost "
                "model and the volatility forecasts ran on Northeastern's cluster.")
     b.markdown("**Live lab** — a frozen, pre-registered paper-trading test that records "
-               "every decision *before* it can see a price. See *Live forward test*.")
+               "every decision *before* it can see a price. See *Live system*.")
     c.markdown("**This demo** — shows the work to someone in minutes, and shares no code "
                "with the live lab so nothing here can disturb it.")
 
@@ -288,99 +298,7 @@ def render_found():
                    f"mostly sort days by how they closed, which is only known at 16:00.")
 
 
-# =========================================================================== tab 2
-def render_live():
-    if not SNAP:
-        st.warning("research_snapshot.json is missing from this build.")
-        return
-    ft = SNAP["forward_test"]
-    st.markdown("#### A paper-trading lab that cannot cheat")
-    st.write("Thirteen setups (now fifteen) run live every weekday on QQQ and SPY 0DTE "
-             "options and on 15 stocks and ETFs. Each decision is written to disk *before* "
-             "any price is requested, the rules are frozen by hash, and the trade counter "
-             "never resets. It never places an order.")
-    m = st.columns(4)
-    m[0].metric("Running since", ft["start"])
-    m[1].metric("Option sessions", ft["sessions_options"])
-    m[2].metric("Option trades (ATM)", sum(r["trades"] for r in ft["options_atm"]))
-    m[3].metric("Share trades", sum(r["trades"] for r in ft["shares"]))
-    st.caption(f"This tab is a snapshot through {ft['through']}, rebuilt by hand. The *Last two weeks* "
-               "tab reads the lab's record directly and follows every session.")
-    st.warning("**Not evidence yet.** The pre-registered bar is 200 trades per setup. "
-               + ft["note"], icon="⚠️")
-
-    daily = pd.DataFrame(ft["daily"])
-    if not daily.empty:
-        long = daily.melt("day", var_name="arm", value_name="net")
-        st.altair_chart(alt.Chart(long).mark_bar().encode(
-            x=alt.X("day:N", title=None), y=alt.Y("net:Q", title="net $ per session"),
-            color=alt.Color("arm:N", scale=alt.Scale(range=["#2e86ab", "#f18f01"])),
-            xOffset="arm:N", tooltip=["day", "arm", alt.Tooltip("net:Q", format="+,.2f")]
-        ).properties(height=260), use_container_width=True)
-
-    a, b = st.columns(2)
-    with a:
-        st.markdown("**Options, at-the-money contract**")
-        st.dataframe(pd.DataFrame(ft["options_atm"]), hide_index=True,
-                     use_container_width=True)
-    with b:
-        st.markdown("**Shares, $10,000 per trade**")
-        st.dataframe(pd.DataFrame(ft["shares"]), hide_index=True, use_container_width=True)
-    st.caption("INSUFFICIENT = below the pre-registered bar: 200 trades per setup on options; "
-               "200 trades AND 60 sessions on shares, because 15 correlated names reach 200 "
-               "raw trades in weeks without adding 15x the information.")
-
-    bf = SNAP.get("backfill")
-    if bf:
-        st.markdown("#### The trader's own six lines, replayed over the sessions already run")
-        st.info("**Backfill, not prospective.** Replayed on "
-                f"{len(bf['days'])} past sessions through the real runner code with "
-                "historical 1-minute bars and quotes, config "
-                f"`{bf['config_hash']}`. Kept apart from the record above and never counted "
-                "toward it. Differences from live: " + "; ".join(bf["differences_from_live"])
-                + ".", icon="🔁")
-        days = pd.DataFrame(bf["days"])
-        days["note"] = days["live_n"].map(
-            lambda n: "" if n else "live options blocked (entitlement lapsed)")
-        show = days.rename(columns={
-            "day": "session", "live_net": "live record $", "back13_net": "replay, 13 old $",
-            "six_net": "Six_Lines $", "sixnc_net": "Six_Lines_NoCap $",
-            "newcfg_net": "replay, new config $"})[
-            ["session", "live record $", "replay, 13 old $", "Six_Lines $",
-             "Six_Lines_NoCap $", "replay, new config $", "note"]]
-        st.dataframe(show, hide_index=True, use_container_width=True)
-
-        # Compare like with like: only the sessions the live options arm actually traded.
-        # The replay also runs 2026-09-08..11, when the live arm was blocked, and summing
-        # those into one side only would compare two different sets of days.
-        same = [d for d in bf["days"] if d["live_n"]]
-        blocked = [d for d in bf["days"] if not d["live_n"]]
-        tot = {k: sum(d[k] for d in same) for k in
-               ("live_net", "back13_net", "six_net", "sixnc_net", "newcfg_net")}
-        flips = sum(1 for d in same if (d["live_net"] > 0) != (d["newcfg_net"] > 0))
-        st.markdown(f"**On the {len(same)} sessions the live options arm traded**")
-        c = st.columns(5)
-        c[0].metric("Live record", _money(tot["live_net"]))
-        c[1].metric("Replay, same 13 setups", _money(tot["back13_net"]),
-                    delta=f"{100 * (tot['back13_net'] / tot['live_net'] - 1):+.1f}% vs live"
-                    if tot["live_net"] else None, delta_color="off")
-        c[2].metric("Six_Lines (his spec)", _money(tot["six_net"]))
-        c[3].metric("Six_Lines_NoCap", _money(tot["sixnc_net"]))
-        c[4].metric("Sessions that flip sign", f"{flips} of {len(same)}")
-        if blocked:
-            st.caption(f"The replay also covers {len(blocked)} sessions the live options arm "
-                       f"could not trade ({blocked[0]['day']} → {blocked[-1]['day']}); there "
-                       f"the new config would have made "
-                       f"{_money(sum(d['newcfg_net'] for d in blocked))}. "
-                       "The replay of the same 13 setups landing within a few percent of the "
-                       "live record is the check that the replay is faithful.")
-        if bf.get("six_trades"):
-            with st.expander("Every six-line trade in the replay"):
-                st.dataframe(pd.DataFrame(bf["six_trades"]), hide_index=True,
-                             use_container_width=True)
-
-
-# =========================================================================== tab 3
+# =============================================================== Research, second half
 def render_fill():
     if not SNAP:
         st.warning("research_snapshot.json is missing from this build.")
@@ -424,7 +342,7 @@ def render_fill():
                "months. Source: " + fe["source"] + ".")
 
 
-# =========================================================================== tab 4
+# ================================================================== Silent-bug gallery
 def render_bugs():
     if not SNAP:
         st.warning("research_snapshot.json is missing from this build.")
@@ -445,11 +363,11 @@ def render_bugs():
     st.caption("Source: " + tr["source"])
 
 
-# =========================================================================== tab 5
+# ===================================================================== Signal analyzer
 def render_analyzer():
     st.caption("The original engineering demo: multi-timeframe momentum, sentiment and an "
                "options chain combined into a verdict. **It calls direction, which the "
-               "research above found no edge in** — it is here to show the plumbing, the "
+               "research in the last tab found no edge in** — it is here to show the plumbing, the "
                "permutation-tested strategy modes and the honest volatility panel.")
     problem = api_startup_problem()
     if problem:
@@ -663,7 +581,7 @@ def render_analyzer():
             f"-- {'beats' if vol['beats_naive'] else 'does NOT beat'} it.  "
             "**A positive premium is not a trade:** measured over 618 sessions of SPY "
             "0DTE data it is real (t=+7.5 gross) and 1.84x too small to survive the "
-            "straddle spread, losing at t=-5.4 net. See the *Fill-price explorer* tab.")
+            "straddle spread, losing at t=-5.4 net. See the fill-price explorer under *Research*.")
     elif vol.get("reason"):
         st.caption(f"Volatility forecast unavailable: {vol['reason']}")
 
@@ -687,17 +605,15 @@ def render_analyzer():
         st.json(data)
 
 
-tabs = st.tabs(["What I found", "Last two weeks", "Live forward test", "Fill-price explorer",
-                "Silent-bug gallery", "Signal analyzer (demo)"])
+tabs = st.tabs(["Live system", "Signal analyzer (demo)", "Silent-bug gallery", "Research"])
 with tabs[0]:
-    render_found()
-with tabs[1]:
+    two_weeks_tab.render_system()
     two_weeks_tab.render()
-with tabs[2]:
-    render_live()
-with tabs[3]:
-    render_fill()
-with tabs[4]:
-    render_bugs()
-with tabs[5]:
+with tabs[1]:
     render_analyzer()
+with tabs[2]:
+    render_bugs()
+with tabs[3]:
+    render_found()
+    st.divider()
+    render_fill()

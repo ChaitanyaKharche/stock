@@ -5,36 +5,49 @@ colorFrom: blue
 colorTo: green
 sdk: docker
 app_port: 8501
-short_description: A year of pre-registered 0DTE research, and a live paper lab
+short_description: A live paper-trading system and the research behind it
 ---
 
 # ProfitBook — 0DTE research, a live paper-trading lab, and the demo that shows them
 
-**What it is now (2026-09-25).** The Space opens on what a year of pre-registered research
-on QQQ/SPY 0DTE options found:
-- intraday direction is not predictable with these tools;
-- a straddle "edge" at mid prices loses at the bid/ask;
-- one published momentum rule survives, on shares.
+**What it is now (2026-12-20).** The Space opens on the live system and ends on the
+research. Four tabs, in this order:
 
-It then shows a frozen forward test that records every decision before it can see a
-price, and a gallery of the silent bugs found along the way. The research tabs read
-`research_snapshot.json`, built by `tools/build_research_snapshot.py` from the parent
-repo's data. They never import the live lab.
+1. **Live system.** What the paper lab is, a few counts read from its record when the page
+   is viewed (sessions traded, paper trades, how many days ran start to finish), how a
+   session runs in five steps, and then the last ten trading days: where the profit or
+   loss sat by side, by time opened, by how trades closed, by setup and symbol, with QQQ
+   alongside.
+2. **Signal analyzer (demo).** The original FastAPI + Streamlit engine. See below.
+3. **Silent-bug gallery.** The defects that produced a confident number measuring nothing,
+   and the 398,854-parameter model that collapsed.
+4. **Research.** What a year of pre-registered research on QQQ/SPY 0DTE options found
+   (intraday direction is not predictable with these tools; a straddle "edge" at mid
+   prices loses at the bid/ask; one published momentum rule survives, on shares), and the
+   fill-price explorer.
 
-**The second tab follows the lab by itself (2026-12-06).** *Last two weeks* shows the last
-ten trading days of the paper lab and where the profit or loss sat: by side, by time
-opened, by how trades closed, by setup and symbol, with QQQ alongside.
-- It reads the lab's own trade files from the public GitHub repository when the page is
-  viewed (`lab_feed.py`, cached fifteen minutes). The lab pushes those files after every
-  session, so nothing is uploaded here each day and nothing extra runs on the trading
-  machine.
+The order was changed on 2026-12-20 because the page read as a statistics project. It was
+last reordered on 2026-09-25, when it stopped opening on the signal analyzer; it still
+does not open on it. The *Live forward test* tab was removed: it was a hand-built snapshot
+that stopped at 2026-09-24, and the first tab reads the record itself.
+
+**The first tab follows the lab by itself (since 2026-12-06).**
+- It reads the lab's own trade files and session ledger from the public GitHub repository
+  when the page is viewed (`lab_feed.py`, cached fifteen minutes). The lab pushes those
+  files after every session, so nothing is uploaded here each day and nothing extra runs
+  on the trading machine.
 - It describes; it does not recommend. The page says ten sessions cannot judge a setup and
   shows the same split over the whole record beside it.
 - If GitHub cannot be read it shows an error, never a stale chart. QQQ prices are optional
   context from yfinance.
-- Its arithmetic is tested offline in the parent repo: `trade_analysis/space_feed_test.py`.
+- Its arithmetic and the tab order are tested offline in the parent repo:
+  `trade_analysis/space_feed_test.py`.
 
-**The original engine is still here, as the last tab.** It is a FastAPI + Streamlit
+The research tab and the bug gallery read `research_snapshot.json`, built by
+`tools/build_research_snapshot.py` from the parent repo's data. They never import the
+live lab.
+
+**The original engine is still here, as the second tab.** It is a FastAPI + Streamlit
 service that turns multi-timeframe price history, news/social sentiment and an options
 chain into a directional verdict. It is kept as an engineering demo and labelled as one,
 because it calls direction, which is the thing the research found no edge in.
