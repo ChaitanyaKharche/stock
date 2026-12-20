@@ -304,8 +304,9 @@ So:
     chart and table on the public page raises. Fixed in the repo: all 13 are now
     `width="stretch"` (checked on 1.68.0: charts 1120 of 1120 px, the Analyze button fills
     its column, zero deprecation lines in the app log). `space_feed_test.py` fails if the
-    option comes back. **Not on the Space until he uploads** `--only streamlit_app.py
-    two_weeks_tab.py`.
+    option comes back. **He uploaded it 2026-12-20 07:59 UTC and it is live:** the new
+    start-up log has no such line, the deployed file has zero uses, and on the live page the
+    charts are 1120 of 1120 px, the button fills its column, four tabs, no exception.
   - `yfinance/utils.py:611 ... 'generic' unit for NumPy timedelta is deprecated, and will
     raise`. It is the comparison `(dt2 - dt1) < pd.Timedelta(interval)` under pandas 2.3 with
     NumPy 2.5, so every interval is affected. When NumPy makes it an error: the first tab
