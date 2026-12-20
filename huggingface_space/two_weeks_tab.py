@@ -249,17 +249,17 @@ def render() -> None:
     st.markdown("##### Day by day: shorts against longs")
     st.caption("A short is a bet that a price falls (a put in the options arm, a short sale in the shares arm). "
                "The grey tick is the day's net.")
-    st.altair_chart(_day_chart(days), use_container_width=True)
+    st.altair_chart(_day_chart(days), width="stretch")
 
     st.markdown("##### Running total" + (" against QQQ" if qqq and qqq["bars"] else ""))
     st.caption("Profit and loss is banked at the minute each trade closes and added up across the window. "
                + ("Top: QQQ in five-minute steps." if qqq and qqq["bars"] else "QQQ prices were not available just now."))
-    st.altair_chart(_running_chart(feed, arm, qqq), use_container_width=True)
+    st.altair_chart(_running_chart(feed, arm, qqq), width="stretch")
 
     st.markdown("##### Where it went")
     dim = {"Setup": "setup", "How the trade closed": "exit", "Time opened": "time", "Symbol": "symbol"}[st.selectbox(
         "Break the result down by", ["Setup", "How the trade closed", "Time opened", "Symbol"], key="tw_dim")]
-    st.altair_chart(_breakdown_chart(rows, dim), use_container_width=True)
+    st.altair_chart(_breakdown_chart(rows, dim), width="stretch")
 
     table = []
     for d in days:
@@ -269,7 +269,7 @@ def render() -> None:
                       "Net": round(d["net"]) if d["ran"] else None, "Trades": d["n"] if d["ran"] else None,
                       "QQQ gap": _pct(100 * (q[1] / q[0] - 1)) if q else "", "QQQ open to close": _pct(100 * (q[2] / q[1] - 1)) if q else ""})
     with st.expander("The same numbers as a table"):
-        st.dataframe(pd.DataFrame(table), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(table), hide_index=True, width="stretch")
     st.caption("Source: live_lab_data/trades.jsonl (main strike only) and live_lab_data/shares/trades.jsonl in the "
                "public repository. A session marked partial lost minutes to a network drop or a sleeping laptop; "
                "its trades are still counted.")

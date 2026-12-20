@@ -296,6 +296,26 @@ So:
   README.md research_snapshot.json tools/build_research_snapshot.py --push`. Not done: a
   visible link to the GitHub repo on the page (never asked). Do not restructure the public
   Space again without his yes.
+  **He uploaded it 2026-12-20 07:43 UTC and it is live** (checked: serving that commit, four
+  tabs in order, no exception at 1280 or 390 px, files match the repo apart from line endings).
+  **The Space's start-up log, which he pasted, showed two warnings:**
+  - `use_container_width will be removed after 2025-12-31`, 13 calls. `streamlit` is
+    unpinned in the Space's `requirements.txt`, so the day a release drops the option every
+    chart and table on the public page raises. Fixed in the repo: all 13 are now
+    `width="stretch"` (checked on 1.68.0: charts 1120 of 1120 px, the Analyze button fills
+    its column, zero deprecation lines in the app log). `space_feed_test.py` fails if the
+    option comes back. **Not on the Space until he uploads** `--only streamlit_app.py
+    two_weeks_tab.py`.
+  - `yfinance/utils.py:611 ... 'generic' unit for NumPy timedelta is deprecated, and will
+    raise`. It is the comparison `(dt2 - dt1) < pd.Timedelta(interval)` under pandas 2.3 with
+    NumPy 2.5, so every interval is affected. When NumPy makes it an error: the first tab
+    loses only its QQQ line (that fetch is wrapped), **the analyzer loses all its bars**.
+    Not fixed. The guard would be a NumPy ceiling at the version the Space runs, which is
+    not visible from here; it is in the Space build log's "Successfully installed" line.
+  - **Do not touch the Space's `requirements.txt` for tidiness.** The Dockerfile installs
+    from it in a cached layer; any edit forces a fresh install of every unpinned package
+    (numpy, torch, streamlit) on the public page. A floor for streamlit was written and
+    reverted for that reason the same day.
 - **The two-week page is one command (2026-12-11).** `python research/two_weeks_page/build.py
   OUT.html` builds "where the money went" for the last ten trading days from the lab's
   files; publish it to https://claude.ai/artifact/UFWrycxHyQaLns5G33ussU so the link stays

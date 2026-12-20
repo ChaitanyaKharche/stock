@@ -309,3 +309,20 @@ def test_no_sentence_on_the_page_points_at_a_tab_that_is_gone():
             if isinstance(n, ast.Constant) and isinstance(n.value, str) and id(n) not in docs:
                 stale += [(path.name, n.lineno, g) for g in GONE if g in n.value]
     assert not stale, f"text still names a tab that no longer exists: {stale}"
+
+
+# ---- options the page library has announced it will remove ---------------------------------------
+# The Space's requirements leave `streamlit` unpinned, so every rebuild installs the newest one.
+# 2026-12-20: its log printed "use_container_width will be removed after 2025-12-31" thirteen
+# times. The day a release drops the option, every chart and table on the public page raises.
+
+def test_the_page_uses_no_option_streamlit_has_said_it_will_remove():
+    import re
+    gone_soon = {"use_container_width": "width='stretch'"}
+    hits = []
+    for path in (APP, SRC.with_name("two_weeks_tab.py")):
+        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            code = line.split("#", 1)[0]
+            hits += [f"{path.name}:{n} {old} -> {new}" for old, new in gone_soon.items()
+                     if re.search(rf"\b{old}\s*=", code)]
+    assert not hits, "deprecated options still in use:\n  " + "\n  ".join(hits)

@@ -283,14 +283,14 @@ def render_found():
             size=alt.Size("n:Q", scale=alt.Scale(range=[600, 3000]), legend=None),
             color=alt.Color("type:N", scale=scale, legend=None),
             tooltip=["type", alt.Tooltip("n:Q", title="sessions")])
-        st.altair_chart((dots + bubbles).properties(height=380), use_container_width=True)
+        st.altair_chart((dots + bubbles).properties(height=380), width="stretch")
         tab = pd.DataFrame([{"day type": s["name"], "what it looks like": s["looks_like"],
                              "sessions": s["sessions"], "days he traded": s["traded_days"],
                              "his total": _money(s["total"]),
                              "his median day": _money(s["median_per_day"]),
                              "95% CI of mean day": f"{s['ci'][0]:+.0f} to {s['ci'][1]:+.0f}"}
                             for s in dc["summary"]])
-        st.dataframe(tab, hide_index=True, use_container_width=True)
+        st.dataframe(tab, hide_index=True, width="stretch")
         s = dc["stability"]
         st.caption(f"Stable, but not tradeable: the same {dc['k']} types reappear across "
                    f"seeds (ARI ≥ {s['seeds_ari_min']}) and when fitted on 2016–20 and "
@@ -330,7 +330,7 @@ def render_fill():
     zero = alt.Chart(pd.DataFrame({"t": [2, -2]})).mark_rule(strokeDash=[4, 4],
                                                                color="#999").encode(y="t:Q")
     here = alt.Chart(pd.DataFrame({"f": [g["f"]]})).mark_rule(color="#d1495b").encode(x="f:Q")
-    st.altair_chart((line + zero + here).properties(height=300), use_container_width=True)
+    st.altair_chart((line + zero + here).properties(height=300), width="stretch")
     sig_until = max((r["f"] for r in fe["grid"] if r["t"] > 2), default=None)
     flips_at = min((r["f"] for r in fe["grid"] if r["mean"] < 0), default=None)
     if sig_until is not None and flips_at is not None:
@@ -353,13 +353,13 @@ def render_bugs():
              "what would make a number wrong, and testing that.")
     st.dataframe(pd.DataFrame(SNAP["silent_bugs"]).rename(columns={
         "where": "where", "defect": "the defect", "cost": "what it cost"}),
-        hide_index=True, use_container_width=True)
+        hide_index=True, width="stretch")
     st.markdown("#### The 398,854-parameter model that collapsed")
     tr = SNAP["tft_regimes"]
     st.write("Fed three deliberately opposite markets, the Temporal Fusion Transformer's "
              "gap probability barely moved. It was removed from the decision and replaced "
              "by a six-parameter HAR volatility model that does respond to its input.")
-    st.dataframe(pd.DataFrame(tr["rows"], index=tr["columns"]).T, use_container_width=True)
+    st.dataframe(pd.DataFrame(tr["rows"], index=tr["columns"]).T, width="stretch")
     st.caption("Source: " + tr["source"])
 
 
@@ -414,7 +414,7 @@ def render_analyzer():
             "Strategy", STRATEGIES, index=0,
             help="  \n\n".join(f"**{k}** — {v}" for k, v in STRATEGY_HELP.items()))
         c4.markdown("<div style='height:1.85rem'></div>", unsafe_allow_html=True)
-        submitted = c4.form_submit_button("Analyze", use_container_width=True,
+        submitted = c4.form_submit_button("Analyze", width="stretch",
                                           type="primary")
 
         if SYMBOL_OPTIONS and not _FREE_TEXT_OK:
@@ -524,7 +524,7 @@ def render_analyzer():
     df = timeframe_table(data)
     if df is not None:
         st.markdown("**What each timeframe contributed**")
-        st.dataframe(df, use_container_width=True)
+        st.dataframe(df, width="stretch")
         sel = {"15m": "15m", "1h": "hourly", "4h": "4h", "1d": "daily"}.get(timeframe)
         if sel:
             st.caption(f"Your **{timeframe}** selection weights these bars most heavily "
@@ -533,7 +533,7 @@ def render_analyzer():
     opts = data.get("options_strategy") or {}
     if opts.get("contracts"):
         st.markdown("**Suggested options structure**")
-        st.dataframe(pd.DataFrame(opts["contracts"]), use_container_width=True)
+        st.dataframe(pd.DataFrame(opts["contracts"]), width="stretch")
         if opts.get("risk_management"):
             st.caption(f"Risk management: {opts['risk_management']}")
     elif opts.get("reasoning"):
@@ -588,7 +588,7 @@ def render_analyzer():
     with st.expander("Headlines the sentiment model read"):
         themes = sent.get("key_themes") or []
         if themes:
-            st.dataframe(pd.DataFrame(themes), use_container_width=True)
+            st.dataframe(pd.DataFrame(themes), width="stretch")
         else:
             st.caption("No headlines available for this symbol.")
 
