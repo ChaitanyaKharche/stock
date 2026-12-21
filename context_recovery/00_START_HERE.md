@@ -1,5 +1,20 @@
 # START HERE — recovered project context
 
+> **2026-12-21: this file is two months old and was never updated.** For anything from
+> 2026-11-08 on, read `20_handoff_2026-12-21.md` first. Reports 21 to 23 are its day-by-day
+> ledgers and 24 is the state check behind it. Reports 18 and 19 also exist and are not in the
+> table in section 10.
+>
+> **Superseded below** (checked 2026-12-21, report 24 section H): the Space *was* uploaded,
+> at the end of October 2026 and several times since, and was rebuilt on 2026-12-20; the running total is
+> not about −$16,239 (report 20 section 1); `CLAUDE.md` now carries the corrections listed in
+> section 4 (the merged "88–95.7%" figure only since 2026-12-21); the test count is 1,416, not 327; the daylight-saving change and the 51 stranded
+> positions are settled; questions 1, 4, 5, 9 and 10 in section 8 are answered.
+>
+> **Still live below:** section 5 (security; the GitHub repo **is** public, which answers
+> question 3 and makes its first bullet matter), section 6 items 2 to 5 and 8 to 11,
+> section 7, and questions 2, 6, 7 and 8.
+
 Written 2026-10-13 by the lead session, from seventeen agent reports in this folder. The
 owner lost the Claude account that held three months of working sessions on this project.
 This folder rebuilds that context from four sources: the code, the research write-ups, the

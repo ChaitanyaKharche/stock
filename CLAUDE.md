@@ -95,7 +95,11 @@ spent exactly once.
 
 Every serious defect here has been the same shape: **no crash, no error, a confident
 number that measured nothing.** A 5-minute bar-label lookahead once supplied 88–95.7% of a measured
-edge (`PROJECT_REPORT.md:90`; earlier written here as "1-minute"). A coverage tool reported 100% with six sessions missing. A profit cap filled after
+edge (`PROJECT_REPORT.md:90`; earlier written here as "1-minute"). **Corrected 2026-12-21: that
+sentence merges two bugs.** The 5-minute bar-label bug was **88% of a backtested signal** on QQQ
+(`trade_analysis/backtesting/decision_time_audit.py`, opening note). A separate one-minute lookahead
+was **95.7% of another measured edge** (`research/walkforward_results.md`). `context_recovery/04`
+flagged the merge on 2026-10-13. `PROJECT_REPORT.md:90` and the Space's bug gallery still merge them. A coverage tool reported 100% with six sessions missing. A profit cap filled after
 the position had already exited.
 
 So:
@@ -119,13 +123,19 @@ So:
 ## OPERATIONAL
 
 - Tests: `pip install -r requirements-dev.txt && pytest` — offline, any OS, **1,161 tests**
-  (counted 2026-10-21; **1,414** on 2026-12-20, all passing). `psutil` was missing from `requirements-dev.txt` until 2026-10-22,
+  (counted 2026-10-21; 1,414 on 2026-12-20; **1,416** on 2026-12-21: 1,415 pass and 1 is skipped,
+  `day_charts_test.py::test_premarket_volume_is_visible`, because `matplotlib` is not in
+  `requirements-dev.txt`). `psutil` was missing from `requirements-dev.txt` until 2026-10-22,
   so one `stranded_test.py` test failed on every fresh clone; now pinned at 7.0.0.
   Do NOT use `requirements.txt`; it is a pip freeze of the trading machine and no longer
   installable (`pandas_ta` was deleted from PyPI).
 - The lab runs on his Windows box under pyenv 3.12.10, **not** the repo venv.
 - Lost context after the 2026-10 account loss is rebuilt in `context_recovery/`. Start at
   `context_recovery/00_START_HERE.md`; section 8 lists the questions only he can answer.
+  **For anything from 2026-11-08 on, start at `context_recovery/20_handoff_2026-12-21.md`**
+  (the handoff of the session that ran 11-08 to 12-21: checked state, every decision, every
+  open item). Reports 21 to 23 are its day-by-day ledgers and 24 is the state check behind it.
+  Report 00 was written 2026-10-13 and is stale on the totals and the Space; its top says where.
 - The lab trades **15** setups, not 13: two `Six_Lines` setups were added by dated amendment
   on 2026-09-25 (`levels_live.py`, `backfill.py:80`). The six-line *research* family is
   closed; the live forward test of it is not.
@@ -161,6 +171,8 @@ So:
   terminated both arms with every position open because the terminal hung after the sleep;
   the 19:01 stranded settle reconstructed them (options +$11,350.55 on 18, shares
   +$2,874.26 on 40, 13 of them estimated at the 15:55 flatten). Reconstructed, not live.
+  Corrected 2026-12-21: the 40 rebuilt shares rows sum to **+$3,801.91**. $2,874.26 is the 27
+  rebuilt from history; the 13 estimated at the flatten add $927.65.
   Suspends so far: Nov 2, Nov 5, Nov 9 — three of six sessions. The lid `powercfg` fix
   (`context_recovery/19`) has still not been run.
 - **Session gaps: owner's call, 2026-11-14. Do not raise the lid fix again.** He carries the
@@ -189,6 +201,8 @@ So:
     dated amendment; not done.**
   - Daily summary files are missing for 11-06, 11-09 and 11-19 in both arms (trades are all
     in `trades.jsonl`). `backfill_daily --apply` on the laptop rebuilds them, flagged.
+    Counted 2026-12-21: more are missing than that. Options: 10-05, 10-06, 10-07, 10-23,
+    11-06, 11-09, 11-19, 12-10. Shares: the same without 10-23.
 - **2026-11-30 was lost to the pre-open check, and the half day before it is a bad record.**
   Friday 2026-11-27 closed at 13:00, the first half day in the lab's life.
   - **11-30 ABORTED at 09:07 ET, both arms.** `preflight` wanted 300 one-minute bars from
@@ -322,6 +336,10 @@ So:
     `[data-testid='stMain'] { scrollbar-gutter: stable; }` (0 flips at every width tried with
     it injected into the live page). In the repo with a test. **He chose to put it on the
     Space himself**; until then the live page still flickers at some widths.
+    **He did, 2026-12-21 03:23 UTC** (two commits under his account titled "Update
+    streamlit_app.py"; the deployed file equals the repo's apart from line endings). How he
+    did it is not established: the site's editor and the one-file uploader write the same
+    title. Whether the flicker is gone on his own screen has not been confirmed.
     **A headless browser hides scrollbars by default, so no check of mine could have seen
     this.** Launch with `ignoreDefaultArgs: ['--hide-scrollbars']` and watch for several
     seconds when checking layout inside the Space page.
@@ -389,10 +407,35 @@ So:
   `day_types/day_types.py` silently dropped the newest session; both now build that day from
   5-minute bars and print a note, and a dropped session prints a WARNING.
 - **2026-12-16 to 12-18, all COLLECTED, nothing reconstructed (ledger and totals only, fills
-  not checked).** 12-16 −$4,362 (shorts −$4,814). 12-17 **+$14,998, the second best day of
+  not checked; checked 2026-12-21, all inside public minute bars).** 12-16 −$4,362 (shorts −$4,814). 12-17 **+$14,998, the second best day of
   76**: longs +$15,392, options +$6,263, shares +$8,735. 12-18 +$5,294 (longs +$8,092). Whole
   record **+$17,206** over 76 sessions, 27 up. Still resting on a handful of days: the five
   best sum to +$75,101.
+- **What the record's total is made of, counted 2026-12-21 for the handoff
+  (`context_recovery/20_handoff_2026-12-21.md` section 1; hashes: options `ccd00ac71f8243e9`,
+  shares `7c6414fc549315f3`, unchanged since the 2026-09-25 amendment).** Plain sum of the
+  rows through 12-18: **+$17,205.64**, 76 sessions, 13,336 trades.
+  - **368 rows flagged `reconstructed` sum to +$20,187.82; every other row sums to
+    −$2,982.18.** 309 of the 368 are positions held to the close and carry all of it. **Do not
+    read that as "live trading loses"**: a position still open at an outage is one not yet
+    stopped out, so removing the rebuilt rows removes held-to-close winners and keeps every
+    stop (whole record: held to close +$118,215, targets +$164,276, stops, trailing stops and
+    failed breaks together −$266,124). It does mean about $20,000 of the record was priced
+    from history, not live, plus $4,232 on 209 exits caught up from history. The assistant told him
+    the first half without the second on 2026-12-21 and corrected it the same day.
+  - **Every total in this file, on the Space and on the pages ignores
+    `trade_corrections.jsonl`.** With the lab's own repairs applied the total is +$18,223.31
+    (exact repairs) or +$19,289.62 (all). Repairs in force: two options days (09-17, 09-18)
+    and six shares days between 2026-09-11 and 2026-11-04.
+  - **"44 full days of 76" is ledger labels.** Six of the 44 contain rebuilt trades.
+  - **The lab's own dashboard** (`python -m trade_analysis.live_lab.dashboard --lab-dir COPY`,
+    and `--arm SHARES` on the shares folder; run it on a copy, it opens the lab's store).
+    Options: 1 of 15 setups has reached 200 trades, the first evaluation point (MOMO_CHASE,
+    293): `no effect (Holm)`; none has reached the powered 377. Shares: past its governing bar
+    (60 sessions; 74 run), 13 of 15 setups past 200 trades, 12 past 377: `no effect (Holm)` for
+    all 13. Options is at a first look. Shares is not.
+  - Fills of 12-16, 12-17 and 12-18 checked against public minute bars: all inside. The two
+    scripts used all session are now `research/lab_checks/fetch_bars.py` and `check_fills.py`.
 - **Short side against long side, descriptive, not audited (computed 2026-12-02, both arms,
   options main strike).** Whole record through 12-02: shorts **+$29,271**, longs **−$22,826**.
   The 58 sessions before 11-23: shorts +$55,680, longs −$24,428, and three falling days
@@ -412,6 +455,12 @@ So:
 
 - **HF token exposed in `~/.bash_history` on the shared Discovery filesystem —
   revocation unconfirmed.** Highest-priority item in the project. Not code.
+- **Old keys in this repo's git history, and the repo is public** (`context_recovery/00_START_HERE.md`
+  section 5, rotation recorded as "NO" on 2026-10-13). Not touched since; he was reminded on
+  2026-12-21. Not code.
+- **Everything else open on 2026-12-21 is listed in `context_recovery/20_handoff_2026-12-21.md`
+  section 6.** Two dates in it: Thu 2026-12-24 is the first half day under the 13:00 rule and
+  Mon 2026-12-28 the first morning that uses a half day as yesterday. Neither has run live.
 - The unwritten selection rule: 92% of sessions break a line by 09:40. Whatever picks
   *which* break he takes has never been written down, and every measurement says the entry
   is null while the exits carry his record.
