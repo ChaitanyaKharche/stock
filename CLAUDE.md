@@ -248,7 +248,10 @@ So:
     yesterday.** Prior-day open, high, low and close, the six lines' yesterday and the
     indicator seed come from its bars before 13:00 (at least 160). He approved "close, high
     and low"; the six lines and the seed follow from the same rule and are in, stated in
-    the amendment. **The four multi-day baselines still use full sessions only. Hashes
+    the amendment. (Corrected 2026-12-21: "close, high and low" were the assistant's words
+    in the proposal; his were "yes write the amendment and then push it". The open, the six
+    lines and the seed go beyond what he was shown; he was told and did not reply. The
+    amendment text carries the same correction.) **The four multi-day baselines still use full sessions only. Hashes
     unchanged. Half days from 2026-12-24 on; 11-27 is never used** (`clock.half_day`).
     `half_day_prior_test.py`: 4 tests fail on the old code, 5 pin what must not move. First
     morning under it: **2026-12-28**. This replaces "two sessions back" above for dates

@@ -271,6 +271,15 @@ indicator seed follow from the same rule and are included, stated here so that n
 discovered later. With a stale seed the moving averages start the day a whole session's
 move away from the price.
 
+**Corrected 2026-12-21, with the owner's approval that day: the words in quotation marks
+above are not the owner's.** They are the assistant's, from the proposal put to him on
+2026-12-01: "the morning after a half day uses the half day's own close, high and low. It
+touches one to three mornings a year." His reply was "yes write the amendment and then push
+it". So he approved the proposal as worded. The prior-day open, the six lines' "yesterday"
+and the indicator seed go beyond those words. They were built in, he was told the same day
+and offered their removal, and he did not reply. They remain in. This note changes no rule:
+the table above is what the lab does. The original sentence is left in place.
+
 **Why.** Both arms kept only sessions with 300 bars, so the morning after a half day they
 reached back one session further and nothing said so. The session of 2026-11-30 never ran
 (the pre-open check aborted it), but its replay shows what it would have traded on:

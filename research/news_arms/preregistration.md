@@ -596,6 +596,26 @@ read of holdout numbers and is logged here as one. Mitigation for the options ho
 run with `--workers 3` and do not paste the console; the exit code and `RUN.json` are
 enough.
 
+**Corrected 2026-12-21, with the owner's approval that day: "roughly one in five" above was a
+miscount, and too low.** Counted from the owner's paste of 2026-11-09 03:01 UTC as it
+survives in the session record, a daily net was printed for **365 of the 908** holdout
+sessions, about two in five:
+
+| holdout year | sessions | daily net seen in the paste |
+|---|---|---|
+| 2023 | 248 | 63 |
+| 2024 | 249 | 65 |
+| 2025 | 247 | 73 |
+| 2026, to 08-27 | 164 | **164, all of them** (that slice ran as one chunk, which prints every day) |
+| total | 908 | **365** |
+
+The rest of the paragraph stands: no sum, mean or event join was computed from those lines
+and no event calendar was beside them. The holdout read of 2026-11-11 and its result are
+not changed by this. What changes is how much unaggregated holdout the analyst had seen
+before discovery was analysed, which anyone weighing the holdout's independence should
+know. The original sentence is left in place above. Found on 2026-12-21 by an agent
+re-reading the session record for a handoff, and recounted independently.
+
 ## 20. Step 5 record: options discovery replay 2020–2022, 2026-11-08/09
 
 Replayed on the laptop at `13e8f5c`, 36 monthly chunks with 3 workers, every month rc 0
@@ -627,6 +647,11 @@ Options 2023 (the pre-registered C2 holdout, §6/13.6) replayed, 12 months rc 0.
 not read.** The same console exposure as §19 happened again: the owner pasted the heartbeat
 output, so the assistant saw about one in five 2023 holdout sessions' daily nets,
 unaggregated, with no event calendar beside them. Logged, not hidden.
+
+**Corrected 2026-12-21, same approval: "about one in five" was too high here.** The paste of
+2026-11-10 05:56 UTC shows a daily net for **27 of the 248** options sessions of 2023, about
+one in nine. It also shows 33 sessions of 2024 and 33 of 2025, the two years outside the
+design described in the next paragraph. The original sentence is left in place above.
 
 Options **2024 and 2025 were also replayed** (12 months each, rc 0). Neither year is in any
 pre-registered table: the options design is discovery 2020–2022 and holdout 2023 only
