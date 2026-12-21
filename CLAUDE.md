@@ -268,6 +268,26 @@ So:
   only. **Any future tool that reads lab files during a session must use `open_shared`.**
   The Windows path of `open_shared` has only been run by its self-check, not on this
   sandbox. Not started by autostart; he runs it by hand.
+  **Corrected 2026-12-21, measured on the laptop while a session was running: `open_shared`
+  does not do what this entry says, and the sentence in bold above is wrong as a safety
+  rule.** `python -m trade_analysis.live_lab.live_screen --check` printed `FAILED -- a held
+  file could NOT be replaced: PermissionError(13, 'Access is denied')`. A probe on throwaway
+  files, in the temp folder and again in a folder under `Documents\stock`, gave the same four
+  answers both times: a file held open through `open_shared` blocks `os.replace` exactly as
+  an ordinary `open` does, and an append gets through with either.
+  - **The rule that holds: while a session runs, never open `positions_open.json` (replaced
+    after every tick, `store.py:318`) or `signals.jsonl` (replaced at the start-up roll,
+    `store.py:213`) by any method.** Those are the only two lab files the lab replaces.
+  - The append-only files (`trades.jsonl`, `session_ledger.jsonl`, `events.jsonl`,
+    `outages.jsonl`, both arms) can be read during a session: an open read handle does not
+    block the lab's append.
+  - The self-check did its job. The screen refuses to start, so it has not hurt the lab, and
+    **it cannot run on the laptop as built**: it follows `signals.jsonl`. The docstring of
+    `live_screen.py` still states the false premise; the code was not changed.
+  - Run from inside the Claude desktop app on Windows 11 with Python 3.12.10. Not yet
+    repeated from his own PowerShell window. Both arms kept writing through it.
+  - This was the open item "the live screen on Windows" in
+    `context_recovery/20_handoff_2026-12-21.md` section 6.2: now run, and it failed.
 - **The Space follows the lab by itself, added 2026-12-06.** `huggingface_space/lab_feed.py`
   and `two_weeks_tab.py` add a *Last two weeks* tab: the last ten trading days and where the
   result sat, read from the PUBLIC GitHub repo's trade files at view time (cached 15 min).
