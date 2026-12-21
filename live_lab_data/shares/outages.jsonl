@@ -14670,3 +14670,12 @@
 {"seq":902142,"ts":"2026-12-16T14:04:06.001343","kind":"degraded_bar","detail":"1m gap before 14:03","symbol":"DIA"}
 {"seq":931889,"ts":"2026-12-18T13:56:03.711970","kind":"degraded_bar","detail":"1m gap before 13:55","symbol":"DIA"}
 {"seq":932592,"ts":"2026-12-18T14:10:08.108966","kind":"degraded_bar","detail":"1m gap before 14:09","symbol":"DIA"}
+{"seq":939167,"ts":"2026-12-21T10:42:03.435239","kind":"degraded_bar","detail":"1m gap before 10:41","symbol":"DIA"}
+{"seq":941945,"ts":"2026-12-21T12:04:04.133950","kind":"stale_quote","detail":"XLF age=5.4s"}
+{"seq":942227,"ts":"2026-12-21T12:11:06.895465","kind":"stale_quote","detail":"WMT age=5.2s"}
+{"seq":943753,"ts":"2026-12-21T12:51:07.580570","kind":"stale_quote","detail":"WMT age=5.3s"}
+{"seq":944007,"ts":"2026-12-21T12:58:04.418056","kind":"stale_quote","detail":"XLP age=5.2s"}
+{"seq":946050,"ts":"2026-12-21T13:50:05.341382","kind":"degraded_bar","detail":"1m gap before 13:49","symbol":"DIA"}
+{"seq":947113,"ts":"2026-12-21T14:16:02.823370","kind":"degraded_bar","detail":"1m gap before 14:15","symbol":"DIA"}
+{"seq":948170,"ts":"2026-12-21T14:41:05.072786","kind":"stale_quote","detail":"XLF age=5.7s"}
+{"seq":951774,"ts":"2026-12-21T16:00:00.166175","kind":"flatten_after_close","detail":"XLP VWAP_Reclaim closed at 16:00 on the last in-session NBBO from 2026-12-21 15:59:14.284000"}

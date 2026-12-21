@@ -215,3 +215,7 @@
 {"date": "2026-12-17", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-17T16:00:20", "utc_offset_hours": null, "supervisor_rc": 0}
 {"date": "2026-12-18", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-18T09:06:50", "utc_offset_hours": null, "started_et": "09:06:50", "late_start": false, "arms": ["options", "shares"]}
 {"date": "2026-12-18", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-18T16:00:14", "utc_offset_hours": null, "supervisor_rc": 0}
+{"date": "2026-12-19", "outcome": "NOT_A_SESSION", "reason": "market holiday or weekend", "attempts": 1, "is_session": false, "recorded_at_et": "2026-12-21T08:35:14", "utc_offset_hours": null}
+{"date": "2026-12-20", "outcome": "NOT_A_SESSION", "reason": "market holiday or weekend", "attempts": 1, "is_session": false, "recorded_at_et": "2026-12-21T08:35:14", "utc_offset_hours": null}
+{"date": "2026-12-21", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-21T09:06:39", "utc_offset_hours": null, "started_et": "09:06:39", "late_start": false, "arms": ["options", "shares"]}
+{"date": "2026-12-21", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-21T16:00:09", "utc_offset_hours": null, "supervisor_rc": 0}

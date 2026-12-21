@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-21",
+ "fetched_at_et": "2026-12-21T08:35:18",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-12-18T16:00:00",
+ "window_to": "2026-12-21T08:35:18.359027",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
+   "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999",
+   "publishDate": "2026-12-21T01:13:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "U.S. personal consumption expenditures price data due on Wednesday have the ability to trigger big moves in Treasury yields and the dollar, VT Markets said.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What PGE Group (WSE:PGE) Holders Saw Before A 91% Jump",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/pge-group-wse-pge-holders-010735524.html",
+   "publishDate": "2026-12-21T01:07:35+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "If PGE Polska Grupa Energetyczna sat on your watchlist instead of in your portfolio, the move over the last year may feel expensive. For PGE Polska Grupa Energetyczna shareholders, the return over the past year was 90.9%, including dividends. That kind of outcome invites a simple question. Back on 18 December 2025, when analysts were split between bullish decarbonization upside and coal risk, what business evidence could have helped you judge whether PGE’s heavy coal exposure was a problem or...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gold Falls Ahead of U.S. Inflation Data",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930",
+   "publishDate": "2026-12-21T01:05:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Gold prices fell  as markets await key U.S. inflation data due this week.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Dollar Index Eases Back After String of Weekly Gains",
+   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca",
+   "publishDate": "2026-12-21T01:02:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "The ICE U.S. Dollar index was lower. Scotiabank said the challenge for the currency in the new year might be the perception that the U.S. rate cycle was looking fully priced for what the Fed is likely to deliver in 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
+   "link": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
+   "publishDate": "2026-12-21T01:00:17+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "Singapore is seeking clarity on the US licensing process, with the country's standing as a trusted business and technology hub at stake, says Minister for Digital Development and Information Josephine Teo.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "India’s Gen Z Hustle for A Second Paycheck in Booming Economy",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-gen-z-hustle-for-a-second-paycheck-in-booming-economy",
+   "publishDate": "2026-12-21T01:00:00+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Bengaluru-based Rishita, 25, makes about 25,000 rupees ($280) a month as a personal trainer but her day doesn’t end when she puts down the weights. Outside of her training hours, Rishita freelances remotely for a public relations company, earning slightly more from her second job than her primary one.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
+   "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+   "publishDate": "2026-12-21T00:58:26+00:00",
+   "source": "www.investing.com",
+   "summary": "- Gold prices advanced on Monday, recovering some ground after last week’s decline, as investors assessed the impact of a stronger U.S. dollar and awaited key inflation data that could offer further clues on the Federal Reserve’s interest-rate outlook beyond this year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-steady-investors-005812332.html",
+   "publishDate": "2026-12-21T00:58:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com-- U.S. stock futures were little changed on Sunday evening as investors remained cautious about the outlook for artificial intelligence and interest rates ahead of a holiday-shortened trading week.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+   "publishDate": "2026-12-21T00:51:19.761000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to ​underline the risk that yet higher interest rates are coming from the Federal Reserve.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "link": "https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621",
+   "publishDate": "2026-12-21T00:51:07+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "SYDNEY, Dec 21 : Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. Concerns over the AI boom are also unlikely to go away as the US Hous",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
+   "publishDate": "2026-12-21T00:51:07+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "By Wayne Cole SYDNEY, Dec 21 (Reuters) - Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
+   "link": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621",
+   "publishDate": "2026-12-21T00:51:07+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "SYDNEY, Dec 21 : Asian share markets crept higher on Monday, tracking gains on Wall Street, though a key US inflation report this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. Concerns over the AI boom are also unlikely to go away as the US House of",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks post gains as investors weigh AI, inflation risks",
+   "link": "https://www.channelnewsasia.com/business/stocks-post-gains-investors-weigh-ai-inflation-risks-6728621",
+   "publishDate": "2026-12-21T00:51:07+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "LONDON/SYDNEY, Dec 21 : Global shares edged higher on Monday as markets showed fresh signs of shaking off recent turmoil, although doubts over the AI boom and a looming US inflation report kept investors on edge.European stocks were up 0.2 per cent in early trading after advances across Asia, with Wall Stree",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+   "publishDate": "2026-12-21T00:28:22+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
+   "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+   "publishDate": "2026-12-21T00:28:12+00:00",
+   "source": "www.investing.com",
+   "summary": "- U.S. stock futures were little changed on Sunday evening as investors remained cautious about the outlook for artificial intelligence and interest rates ahead of a holiday-shortened trading week.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "We're optimistic about the new Spanish government",
+   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+   "publishDate": "2026-12-21T00:27:51+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+   "link": "https://finance.yahoo.com/energy/articles/oil-exports-hormuz-rebounded-cost-000000649.html",
+   "publishDate": "2026-12-21T00:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Gulf oil exports have rebounded to near pre-war levels thanks to shuttle shipping and ship-to-ship transfers.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "There will be no escape from inflation in 2027 as Corporate America’s price hikes and Trump’s new tariffs take hold—also, don’t forget the Iran war",
+   "link": "https://finance.yahoo.com/economy/policy/articles/no-escape-inflation-2027-corporate-235703977.html",
+   "publishDate": "2026-12-20T23:57:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "In the first quarter of 2027, “you’re going to see a significant amount of effort on price increases, and a higher than normal percentage of them will stick.”",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "publishDate": "2026-12-20T23:45:53+00:00",
+   "source": "www.cnbc.com",
+   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-steadies-traders-track-higher-234411751.html",
+   "publishDate": "2026-12-20T23:44:11+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Robinhood Stock And Other Rate Sensitive Financials Worth Watching Now",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stock-other-rate-sensitive-231203733.html",
+   "publishDate": "2026-12-20T23:12:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "With fresh US inflation and jobs data set to steer the next Fed moves, interest-rate-sensitive banks, brokers, and exchanges sit squarely in the market’s spotlight. Tight Treasury yields, shifting rate expectations, and fading AI enthusiasm are pushing investors to rethink where risk really lives. This article unpacks how that backdrop filters through to three specific stocks exposed to these forces, and why their stories matter now. The three stocks featured below are just a sample, and the...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "China's Winning From a Green Trade Boom That Trump Rejected",
+   "link": "https://finance.yahoo.com/energy/articles/chinas-winning-green-trade-boom-230013459.html",
+   "publishDate": "2026-12-20T23:00:13+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Beijing’s dominance of clean technology is helping it capture new markets and extend its global influence, though it remains an inconsistent climate leader.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Apimeds Pharmaceuticals US, Inc. Secures Up to $50 Million Financing Facility, Comprising $5 Million in Convertible Notes and a $45 Million Equity Line of Credit",
+   "link": "https://www.globenewswire.com/news-release/2026/12/20/3424840/0/en/apimeds-pharmaceuticals-us-inc-secures-up-to-50-million-financing-facility-comprising-5-million-in-convertible-notes-and-a-45-million-equity-line-of-credit.html",
+   "publishDate": "2026-12-20T23:00:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Financing provides Apimeds Pharmaceuticals US, Inc. with additional access to capital as it serves enterprise clients across RoboTech, InsurTech, ClimateTech, HealthTech and other business verticals Financing provides Apimeds Pharmaceuticals US, Inc. with additional access to capital as it serves enterprise clients across RoboTech, InsurTech, ClimateTech, HealthTech and other business verticals",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Elliott reopens its PepsiCo 'underperformer' fight after truce",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elliott-reopens-pepsico-underperformer-fight-223300101.html",
+   "publishDate": "2026-12-20T22:33:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Last year’s deal with PepsiCo cut products and prices but left the activist off the board. That gap now sits at the center of its next move.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Canadian Export Stocks Retail Investors Should Watch Now",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-canadian-export-stocks-retail-220638795.html",
+   "publishDate": "2026-12-20T22:06:38+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Canadian exporters have quietly shifted gears, with non U.S. shipments climbing to $225.5b and opening the door to a much wider customer base. That change creates both opportunity and risk for investors who care where a company’s revenue really comes from, not just what it sells. This article walks through three Canadian export oriented stocks exposed to this trade story, and why each might deserve a closer look now. The stocks highlighted below are just a small sample of Canadian export...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+   "link": "https://finance.yahoo.com/energy/articles/hormuz-crisis-redrawing-india-energy-220000040.html",
+   "publishDate": "2026-12-20T22:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Iran war is accelerating a potentially permanent shift in India’s energy imports as the country diversifies suppliers and expands its refining capacity.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A Federal Reserve for Main Street",
+   "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d",
+   "publishDate": "2026-12-20T21:44:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein",
+   "link": "https://www.benzinga.com/crypto/26/12/64327397/bitcoin-had-a-brutal-year-2027-price-targets-from-citi-standard-chartered-cowen-and-bernstein",
+   "publishDate": "2026-12-20T21:10:05.565000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Bitcoin price plunged this year as it continues facing some major headwinds. Explore the top targets for 2027 from top analysts",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html",
+   "publishDate": "2026-12-20T21:08:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Morning Bull - Australian Market Morning Update Monday, 21 Dec 2026 Australian shares look set for a firm start, with sentiment driven mainly by a strong Wall Street lead. A broad US equity rally is feeding into a global risk-on mood that local investors are likely to test at the open. US benchmarks climbed on 18 December, with the Nasdaq Composite up 1.92% and the Dow rising 1.23%. The US 10 year Treasury yield edged to 4.98%, a level that still keeps global borrowing costs elevated...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "2027 internet outlook: Key themes and stocks to watch",
+   "link": "https://www.investing.com/news/analyst-ratings/2027-internet-outlook-key-themes-and-stocks-to-watch-5097236",
+   "publishDate": "2026-12-20T20:19:41+00:00",
+   "source": "www.investing.com",
+   "summary": "- BMO Capital Markets remains bullish on the artificial intelligence trade, citing several reasons ranging from limited impact on 2027 capital expenditure spend from a sweeping Democratic victory in the U.S. midterms to the proliferation of AI agent adoption.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+   "publishDate": "2026-12-20T20:19:08+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-defensive-stocks-investors-200556794.html",
+   "publishDate": "2026-12-20T20:05:56+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rising interest rates, stickier inflation and a live geopolitical shock around oil prices have pushed many investors to rethink how exposed their portfolios are to another rough patch for markets. Some are hunting for companies that might hold up better if growth stocks come under pressure again. This article looks at three stocks from our US Inflation-Resilient Defensive Stocks screener that appear closely tied to these risks and potential openings. The three companies highlighted below are...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+   "publishDate": "2026-12-20T20:01:23+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+   "publishDate": "2026-12-20T20:00:00+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
+   "link": "https://finance.yahoo.com/economy/policy/articles/bond-traders-look-beyond-holidays-200000887.html",
+   "publishDate": "2026-12-20T20:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle. ‘People are sick of living in their houses’",
+   "link": "https://finance.yahoo.com/real-estate/articles/top-wall-street-strategist-reveals-194218373.html",
+   "publishDate": "2026-12-20T19:42:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "\"OK, so here's my most contrarian call where people think I'm crazy: I think we could see a housing cycle over the next couple of years.\"",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+   "link": "https://www.barrons.com/articles/anthropic-nasdaq-100-pce-inflation-data-e6836274",
+   "publishDate": "2026-12-20T19:00:00+00:00",
+   "source": "www.barrons.com",
+   "summary": "The shortened holiday week is also notorious for thin trading, so exaggerated moves in stocks are likely.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+   "link": "https://abcnews.com/Business/wireStory/doomsday-leads-box-office-bonanza-despite-bad-reviews-139076085",
+   "publishDate": "2026-12-20T18:50:52+00:00",
+   "source": "abcnews.com",
+   "summary": "Marvel’s “Avengers: Doomsday” shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million in U.S. and Canadian theaters",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "publishDate": "2026-12-20T18:18:35+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Santa Rally, AI Bounce and Other Key Things to Watch this Week",
+   "link": "https://finance.yahoo.com/markets/articles/santa-rally-ai-bounce-other-180003850.html",
+   "publishDate": "2026-12-20T18:00:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Wall Street heads into a holiday-shortened Christmas week after a sharp three-day rally. The Nasdaq climbed back out of correction territory, reviving hopes for a Santa Claus rally. Wednesday's PCE inflation and final Q3 GDP readings are the week's key tests.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘Doomsday’ leads a box-office bonanza despite bad reviews as ‘Dune’ scores with audiences",
+   "link": "https://apnews.com/article/doomsday-dune-dunesday-box-office-4549d0e79e1546418144cca71bb7b836",
+   "publishDate": "2026-12-20T17:46:08+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/strategy-admits-sold-too-much-172903866.html",
+   "publishDate": "2026-12-20T17:29:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Strategy's investor relations chief just conceded the company raised billions more in preferred stock than it needed, right before Bitcoin slid. With dividends due every quarter, the real question is what actually keeps the treasury safe.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+   "link": "https://abcnews.com/Business/wireStory/brutal-job-market-hits-black-women-hardest-long-139073025",
+   "publishDate": "2026-12-20T17:02:28+00:00",
+   "source": "abcnews.com",
+   "summary": "Black women are experiencing the highest long-term unemployment rates among women",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+   "publishDate": "2026-12-20T16:46:28+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Butterfly Network’s Narrower Losses Add Context to Jim Cramer’s Speculative Buy",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/butterfly-network-narrower-losses-add-164601967.html",
+   "publishDate": "2026-12-20T16:46:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Stocks Jim Cramer Changed His Mind About in 2026, and Butterfly Network, Inc. (NYSE:BFLY) ranked 10th on this list. The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rocket Lab Reached 100 Launches Just Before Jim Cramer Reconsidered the Stock",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-reached-100-launches-164533742.html",
+   "publishDate": "2026-12-20T16:45:33+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Stocks Jim Cramer Changed His Mind About in 2026, and Rocket Lab Corporation (NASDAQ:RKLB) ranked 9th on this list. The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Arm Holdings’ Data Center Royalties Doubled After Jim Cramer’s Trust Exited",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-data-center-royalties-164509001.html",
+   "publishDate": "2026-12-20T16:45:09+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Stocks Jim Cramer Changed His Mind About in 2026, and Arm Holdings plc (NASDAQ:ARM) ranked 8th on this list. The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Texas Roadhouse Looked Better to Jim Cramer as One Key Cost Eased",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/texas-roadhouse-looked-better-jim-164442416.html",
+   "publishDate": "2026-12-20T16:44:42+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Stocks Jim Cramer Changed His Mind About in 2026, and Texas Roadhouse, Inc. (NASDAQ:TXRH) ranked 7th on this list. The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Honeywell Aerospace’s First Post-Spin-Off Earnings Prompted Jim Cramer’s Trust to Sell",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/honeywell-aerospace-first-post-spin-164414904.html",
+   "publishDate": "2026-12-20T16:44:14+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published the list of 10 Stocks Jim Cramer Changed His Mind About in 2026, and Honeywell Aerospace Inc. (NASDAQ:HONA) ranked 6th on this list. The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-changed-164353832.html",
+   "publishDate": "2026-12-20T16:43:53+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered much of the day’s decline, but the questions behind the selling carried into December. Investors were trying to determine how much the rush to build data […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-161808933.html",
+   "publishDate": "2026-12-20T16:18:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Anthropic joins the Nasdaq-100 on Monday after a 27.5% weekly rally, giving investors an early read on how much appetite remains for AI stocks once the index funds have done their buying.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Have Moving Averages Moved?",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/moving-averages-moved-161610850.html",
+   "publishDate": "2026-12-20T16:16:10+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "My job has changed over the decades. But as it turns out, some of the tools I use remain the same.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/prediction-bitcoin-worth-2027-wall-160831632.html",
+   "publishDate": "2026-12-20T16:08:31+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Wall Street slashed its 2027 Bitcoin targets, yet even the lowered numbers demand a price that more than doubles from here. What would have to go right with ETF flows, the Fed, and quantum fears to make it happen?",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5-star analyst resets SanDisk stock price target with blunt warning",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-star-analyst-resets-sandisk-160700021.html",
+   "publishDate": "2026-12-20T16:07:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "One quiet worry just rattled a booming winner.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+   "link": "https://finance.yahoo.com/energy/articles/pakistan-solar-boom-shielding-hormuz-160000615.html",
+   "publishDate": "2026-12-20T16:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Pakistan’s rapid solar expansion is reducing its dependence on imported fossil fuels and strengthening energy security amid the Hormuz crisis.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
+   "publishDate": "2026-12-20T15:55:49+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-two-major-options-154825857.html",
+   "publishDate": "2026-12-20T15:48:25+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Inflation data lands hours before roughly $10 billion in Bitcoin options expire, and a 16-hour gap leaves some hedges exposed on a thinly traded holiday. Traders sound calm, but one number could prove them wrong.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026",
+   "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
+   "publishDate": "2026-12-20T15:48:08+00:00",
+   "source": "www.investing.com",
+   "summary": "- Anthropic joins the Nasdaq-100 on Monday after a 27.5% weekly rally, giving investors an early read on how much appetite remains for AI stocks once the index funds have done their buying. Tuesday’s earnings bring the impact of higher rates into focus.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+   "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working",
+   "publishDate": "2026-12-20T15:16:10+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Signet Jewelers (SIG) Stock Dropped, So What Is Driving Attention Now?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/signet-jewelers-sig-stock-dropped-150825415.html",
+   "publishDate": "2026-12-20T15:08:25+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Signet Jewelers (SIG) is back in focus after longtime finance and operations leader Joan Hilson told the company she plans to leave in March 2027 to pursue another role outside jewelry. Recent trading shows that some of the enthusiasm around Signet Jewelers has cooled in the very short term, with the 1-day share price return down 3.26% and the 7-day share price return down 3.64% despite a 15.14% year to date share price gain and a 20.70% 1-year total shareholder return, so the latest...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What We Learned About AI in 2026",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+   "publishDate": "2026-12-20T15:04:11+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "From unprecedented spending to market volatility and growing fears of a bubble, 2026 was a topsy-turvy year in AI. Harvard Economics Professor Jason Furman explains why he’s getting nervous about the US jobs market and would push the pause button if he could, while Craig Moffett of MoffettNathanson explains the ‘tug of war’ going on in markets over AI. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Get Ready for Kevin Warsh to Decide the 10-Year Bond’s Fate in 2027 — and How You Can Succeed No Matter What",
+   "link": "https://finance.yahoo.com/markets/options/articles/ready-kevin-warsh-decide-10-150003078.html",
+   "publishDate": "2026-12-20T15:00:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rather than betting the farm on a single Fed press conference or a break of a trendline, I treat yields near 5% as an attractive starting foundation and manage the two-way rate risk around it.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Principal Financial Group Has Taken a Hit, But is Still Ticking - What's the Best PFG Play?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/principal-financial-group-taken-hit-143003587.html",
+   "publishDate": "2026-12-20T14:30:03+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Principal Financial Group stock is recuperating from a 10-day shutdown due to \"suspicious activity\" on its financial network. Customers can now access their accounts. PFG stock looks cheap.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Is Wall Street too bullish for 2027?",
+   "link": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
+   "publishDate": "2026-12-20T14:01:42+00:00",
+   "source": "www.investing.com",
+   "summary": "- A slide in the artificial intelligence trade has slammed the U.S. stock market in the fourth quarter of this year, paring the benchmark S&P 500’s YTD advance to 6.7% from as much as 14.2%.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+   "link": "https://apnews.com/article/black-unemployment-rate-women-labor-participation-52e96d31f86d4c7f5c6c255a098a05d3",
+   "publishDate": "2026-12-20T14:00:06+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+   "link": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+   "publishDate": "2026-12-20T14:00:01+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html",
+   "publishDate": "2026-12-20T14:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Most Gulf stocks close higher, Saudi shares extend rebound",
+   "link": "https://www.reuters.com/world/middle-east/most-gulf-stocks-close-higher-saudi-shares-extend-rebound-2026-12-20/",
+   "publishDate": "2026-12-20T13:25:54.115000+00:00",
+   "source": "www.reuters.com",
+   "summary": "Most Gulf stock markets closed higher on Sunday, with Saudi shares extending gains as investors looked beyond the latest outbreak of hostilities ​between Saudi Arabia and Iran.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 LNG Stocks With Direct Exposure To The Global Gas Trade Reset",
+   "link": "https://finance.yahoo.com/energy/articles/3-lng-stocks-direct-exposure-130713803.html",
+   "publishDate": "2026-12-20T13:07:13+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Global gas trade is being reshaped in real time as energy security, war damage in the Middle East, and a fresh wave of LNG and pipeline construction collide. That mix is creating pressure, but also potential openings, for businesses exposed to liquefaction, export terminals, and long-haul infrastructure. This article walks through three stocks from our Global Natural Gas & LNG Exporters screener that look most directly exposed to these shifts, and explains what that could mean for your...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How China’s Milk Tea Wars Sparked an Export Boom",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
+   "publishDate": "2026-12-20T13:03:43+00:00",
+   "source": "www.bloomberg.com",
+   "summary": "Chinese milk tea brands are expanding rapidly in the US as the market becomes saturated at home. HeyTea has opened more than 50 US locations since entering the market in late 2023 while its footprint at home has slowed. The shift reflects a broader problem across the Chinese consumer economy where investment and capacity have grown faster than demand can absorb. (Source: Bloomberg)",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "publishDate": "2026-12-20T13:00:01+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+   "link": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "publishDate": "2026-12-20T12:33:47+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+   "publishDate": "2026-12-20T12:33:11+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How severe is Iran’s energy crisis as winter sets in?",
+   "link": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
+   "publishDate": "2026-12-20T12:08:06+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "MPs’ pension fund raises its investment in Britain after backlash",
+   "link": "https://finance.yahoo.com/news/mps-pension-fund-raises-investment-120412919.html",
+   "publishDate": "2026-12-20T12:04:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The MPs’ pension scheme has boosted its investment in the UK after criticism it has not done enough to back Britain.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "MPs’ pension fund raises its investment in Britain after backlash",
+   "link": "https://finance.yahoo.com/real-estate/articles/mps-pension-fund-raises-investment-120412284.html",
+   "publishDate": "2026-12-20T12:04:12+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The MPs’ pension scheme has boosted its investment in the UK after criticism it has not done enough to back Britain.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What does a ‘wonderful middle-class life’ look like today?",
+   "link": "https://finance.yahoo.com/economy/articles/does-wonderful-middle-class-life-120000692.html",
+   "publishDate": "2026-12-20T12:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Millions are asking what a wonderful life costs.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Indian Export Stocks Gaining From New Trade Deals Investors Should Watch",
+   "link": "https://finance.yahoo.com/economy/policy/articles/indian-export-stocks-gaining-trade-110939916.html",
+   "publishDate": "2026-12-20T11:09:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "India just stitched together three big trade deals with Canada, the EU, and the US, pulling its exporters closer to markets that account for roughly half of global GDP. That kind of access can reshape order books, supply chains, and where capital flows next, which matters if you own or are tracking Indian manufacturing stocks. This article breaks down how that backdrop ties into three specific exporters from our screener and why their exposure to these agreements could be worth your...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Export controls are the new hottest issue in AI: What to watch this week",
+   "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+   "publishDate": "2026-12-20T11:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The week before Christmas may have a light calendar, but a volatile — if resurgent — stock market still has a lot on its mind. Here's a preview.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The race to build AI is turning into a race to keep it in check",
+   "link": "https://finance.yahoo.com/technology/ai/articles/race-build-ai-turning-race-110000955.html",
+   "publishDate": "2026-12-20T11:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "From state fights to guardrail talks, here’s what comes next in 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Investors need to stop chasing the next hot stock in 2027",
+   "link": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html",
+   "publishDate": "2026-12-20T10:30:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "It's back-to-basics time for investors in 2027!",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-tried-buy-tesla-failed-102501021.html",
+   "publishDate": "2026-12-20T10:25:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "SpaceX has called off its merger with Tesla. Amazon has called on Blue Origin to provide 120 rocket rides to space.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘Is this even a real company?’: The little-known shippers behind your late packages",
+   "link": "https://finance.yahoo.com/small-business/articles/even-real-company-little-known-100023927.html",
+   "publishDate": "2026-12-20T10:00:23+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Budget last-mile delivery carriers like SpeedX, GOFO and UniUni have grown rapidly, but that has led to consumer complaints like long wait times and missing packages.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rich retirees use a special trick to make required minimum distributions a total non-issue. How to stop worrying in 2027",
+   "link": "https://finance.yahoo.com/markets/articles/rich-retirees-special-trick-required-100000665.html",
+   "publishDate": "2026-12-20T10:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Without careful planning, a six- or seven-figure nest egg could become a ticking tax bomb down the road.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/billionaires-long-time-bitcoin-investors-095001359.html",
+   "publishDate": "2026-12-20T09:50:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Even if high-profile investors are selling, the fundamental thesis for Bitcoin hasn't changed.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Luckin Coffee (OTCPK:LKNC.Y) Could Be 52% Undervalued On Fresh Earnings Revisions",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/luckin-coffee-otcpk-lknc-y-090748712.html",
+   "publishDate": "2026-12-20T09:07:48+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Luckin Coffee (OTCPK:LKNC.Y) just landed on the Zacks Rank #1 list after analysts raised their current year earnings estimates by 5.7% over the past two months, putting fresh attention on the stock. Short term momentum for Luckin Coffee has cooled, with the share price down 7.0% over the past week and 6.1% over the past month, yet a modestly positive 90 day share price return and strong 3 and 5 year total shareholder returns suggest the longer term story remains constructive. Spot...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "‘We want to give hope to our children’: a first Christmas in Israeli-occupied south Lebanon",
+   "link": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+   "publishDate": "2026-12-20T09:00:01+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Like other Christian villages isolated and abandoned in the ‘security zone’, families in Rmeish are attempting to preserve a sense of normalityThe force of the explosion shook the handicrafts on display at the Christmas market in the besieged Christian town of Rmeish in southern Lebanon. It was the market’s opening day, and Israeli soldiers had just blown up part of a neighbouring village.“And not a single child flinched,” said Carole el-Hajj, a member of the cultural association that organised the Christmas market. “I still don’t know whether it’s a good or a bad thing that they’ve gotten used to it,” she said, sighing. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned",
+   "link": "https://finance.yahoo.com/energy/articles/global-energy-construction-beginning-boom-081300030.html",
+   "publishDate": "2026-12-20T08:13:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Worley CEO sees plenty of potential to grow in a chaotic geopolitical world in constant flux.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/citi-weighs-bitcoin-four-cycle-080750705.html",
+   "publishDate": "2026-12-20T08:07:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Citi questioned the predictive power of Bitcoin’s four-year halving cycle, warning that recurring historical price patterns may offer limited guidance for future investment decisions.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/aave-turned-crypto-market-chaos-075830701.html",
+   "publishDate": "2026-12-20T07:58:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Aave saw a decrease in the number of users taking out loans over the same month, with fewer users arriving on a daily basis.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "British universities can no longer take international students for granted",
+   "link": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted",
+   "publishDate": "2026-12-20T07:47:06+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
+   "link": "https://www.investing.com/news/cryptocurrency-news/citi-weighs-bitcoins-fouryear-cycle-historical-pattern-or-predictive-tool-5096897",
+   "publishDate": "2026-12-20T07:37:50+00:00",
+   "source": "www.investing.com",
+   "summary": "- Citi questioned the predictive power of Bitcoin’s four-year halving cycle, warning that recurring historical price patterns may offer limited guidance for future investment decisions.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bernie Sanders Renews Push for 10% Credit Card Rate Cap: ‘Would Save Americans $100 Billion a Year’",
+   "link": "https://www.benzinga.com/news/politics/26/12/64326630/bernie-sanders-10-percent-credit-card-interest-rate-cap",
+   "publishDate": "2026-12-20T07:16:35.385000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Bernie Sanders pushes a 10% credit card interest rate cap, saying high borrowing costs are burdening American households.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 U.S. Service Stocks Where Labor Costs Could Reshape Margins",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-u-stocks-where-labor-071518412.html",
+   "publishDate": "2026-12-20T07:15:18+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A shrinking U.S. workforce is quietly rewiring how service businesses grow, price and protect profit, even when payroll headlines look soft. That shift creates an opening for investors who pay more attention to productivity, pricing power and labor intensity than to the monthly jobs print. This article walks through three stocks from a labor-intensive services screener that appear especially exposed to these forces, and why that matters for your portfolio decisions. The three stocks covered...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The empath strikes back",
+   "link": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
+   "publishDate": "2026-12-20T06:00:57+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Contempt for empathy has recently been a badge of honour for many politicians as well as philosophers. But the tide may be turningWhat has the suffering of shrimp got to do with Robert Jenrick? This is not about his physical appearance. Nor is it about his job – as Reform UK’s Treasury spokesperson, fishery policy is well outside his remit. Instead, it’s a question of empathy, or rather the perceived problem with having too much of it. Jenrick is one of a new breed of politicians who have started to talk about “suicidal empathy”, their label for the sort of bleeding-heart indulgence of asylum seekers and welfare claimants that they believe threatens national survival. Meanwhile, a group of philosophers associated with the movement known as Effective Altruism (EA) have begun a campaign to take seriously the suffering of shrimp, who die horribly every year in their trillions to satisfy our taste for seafood. They worry empathy makes us fixate on human cries of pain at the expense of creatures that can’t speak for themselves. Just because it’s very hard to empathise with shrimp – how exactly do you put yourself in the shoes of a crustacean? – that doesn’t mean we should neglect their distress. Both Jenrick and the Effective Altruists believe that championing empathy gets in the way of thinking straight. They prefer their love to come in much tougher varieties.These are two sides of the empathy wars that have been rumbling away in the US in recent years and have now reached the UK. At first glance, radical animal welfare activism and a hard-as-nails immigration policy don’t seem to have much in common. Jenrick, I am sure, couldn’t care less about the plight of prawns. What connects them is their shared contempt for the empaths. And it is contempt. As one writer puts it on an EA shrimp forum: “There’s virtue in helping those you don’t feel empathy towards. The virtuous person does not prance about, only pursuing what resonates with him emotionally, but values what really matters. For this reason, the virtuous person cares about shrimp.” Meanwhile, Jenrick has taken the phrase “suicidal empathy” from the title of a 2026 book by the psychologist Gad Saad, who rails against, among other things, “the West’s suicidally empathetic open-borders policy”. Saad declares “reality does not abide by your feelings. Knowledge is either true or false, irrespective of your level of offense.” Most of us tend to view empathy as a good thing. Shouldn’t we try to feel the suffering of others? Well, these people think it’s a fatal moral weakness and a form of narcissistic self-regard. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Europe’s super-rich are flocking to Greece",
+   "link": "https://finance.yahoo.com/economy/policy/articles/europe-super-rich-flocking-greece-060000264.html",
+   "publishDate": "2026-12-20T06:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Alex and Emma have both started successful businesses in Britain, his one managing private jets and hers a modelling agency.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Volkswagen Stock And Other European Industrials Riding The EU India Trade Deal",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/volkswagen-stock-other-european-industrials-051523999.html",
+   "publishDate": "2026-12-20T05:15:23+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A once theoretical EU–India Free Trade Agreement is now a signed reality, and that reshapes how money, goods and profit pools can move between two vast markets. Tariff cuts on European machinery, vehicles and chemicals into India, plus better access for Indian exporters into Europe, create a fresh set of winners and risks. This article walks through three stocks directly exposed to that shift and why their India angle deserves a closer look today. The three stocks discussed next are just a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "As 2027 housing freezes, Bank of America sees one real estate boom",
+   "link": "https://finance.yahoo.com/real-estate/articles/2027-housing-freezes-bank-america-050300398.html",
+   "publishDate": "2026-12-20T05:03:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Record low supply just created rare landlord power.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Shipping Stocks Retail Investors Are Watching as Global Trade Flows Reset",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-shipping-stocks-retail-investors-041235000.html",
+   "publishDate": "2026-12-20T04:12:35+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Global trade is gearing up for a potential reset, with projected 2026 flows of $31.2 trillion and AI linked goods pulling more cargo across oceans, air routes and rail lines. Investors watching container movements and freight hubs do not just see steel and concrete. They see possible winners from heavier traffic and fresh policy risk. This article walks through three stocks exposed to these trade currents and why each might matter for your portfolio watchlist. The three stocks below are just...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "VEON (VEON) Stock Fair Value Edges Higher On Digital Finance Growth Views",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/veon-veon-stock-fair-value-041204561.html",
+   "publishDate": "2026-12-20T04:12:04+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The fair value estimate for VEON has been updated from US$107.31 to US$112.45, which gives you a fresh reference point for the stock’s analyst price target. Recent research links this move to more constructive views on VEON’s growth plans, including telecom and digital finance expansion, as well as confidence in execution and capital return. As you read on, you will see how this revised target fits into the broader analyst debate and how to keep track of the evolving VEON story. Stay updated...",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}
