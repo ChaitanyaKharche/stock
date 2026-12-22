@@ -473,6 +473,25 @@ So:
   picking first-half winners earns +$0 (shares) and +$18 (options) a session afterwards.
   Live totals rest on 11-05, 11-09 and 11-20: without the two largest days options is −$75
   and shares −$194 a session. The holdout has never been read per setup.
+- **BTC 15-minute market: recorder and paper test, added 2026-12-21 at his request
+  (`trade_analysis/btc15/`). An experiment, separate from the lab. Real trading is off and
+  there is no order code; a test fails if any is added. The assistant does not place trades.**
+  The contract is KalshiEX series `KXBTC15M` ("BTC price up in next 15 mins?"), which
+  Robinhood's pages say it offers; matched by the settlement wording, not by comparing quotes.
+  Public data, no login. `python -m trade_analysis.btc15.recorder` (add `--status` for
+  coverage counted from the clock), `python -m trade_analysis.btc15.paper --rule ...
+  --fee-rate R --broker-fee F` (no default fee on purpose). Data goes to `btc15_data/`, git
+  ignores it, and the recorder refuses to write under `live_lab_data/`.
+  - **The public market LIST is cached 15 seconds on the server (single market: 5). The order
+    book is not.** Measured: the book moved 11 cents in 10 seconds while the list stood still.
+    Prices come from the order book only.
+  - Paper fills are the ask one poll after the rule decides; a market first seen more than
+    30 s into its window is not traded. Still an estimate, and a kind one.
+  - Published fees: exchange 0.07 x price x (1 - price) a contract; Robinhood says at most 1
+    cent commission, whether on top is unconfirmed. A coin flip at 50 cents needs about 52 to
+    53 wins in 100 to break even.
+  - His position, 2026-12-21: the shares and options nulls do not settle BTC; measure first.
+    Any rule is written down before its data is read. 24 tests; 18 deliberate breaks caught.
 
 ## STILL OPEN
 
