@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pytest
 
-from . import feed, paper
+from . import feed, frozen, paper
 from . import recorder as R
 
 UTC = dt.timezone.utc
@@ -318,8 +318,8 @@ def test_every_market_lands_in_exactly_one_count():
     }
     trades, c = paper.replay(quotes, RESULT, paper.always("yes", 1), 0.07, 0.02)
     assert [t["ticker"] for t in trades] == ["A"]
-    assert c == {"markets": 7, "traded": 1, "started_late": 1, "no_signal": 1, "no_later_quote": 1,
-                 "bad_quote": 1, "thin_quote": 1, "no_result": 1}
+    assert c == {"markets": 7, "traded": 1, "before_start": 0, "started_late": 1, "no_signal": 1,
+                 "no_later_quote": 1, "bad_quote": 1, "thin_quote": 1, "no_room": 0, "no_result": 1}
     assert sum(v for k, v in c.items() if k != "markets") == c["markets"]
 
 
@@ -361,6 +361,127 @@ def test_same_files_give_the_same_answer(tmp_path):
     assert one == two
     text = paper.report(*one, 100)
     assert "won 1 of 2 (50.0%)" in text and "break even" in text and "$-17.48" in text
+
+
+# ------------------------------------------------------------------ the frozen rule
+
+F0 = dt.datetime(2026, 12, 22, 9, 0, tzinfo=feed.UTC)           # the first window that counts
+
+
+def half(ticker, asks, k=0):
+    """A window `k` quarter hours after the freeze; `asks` start 5 s before half time, so the
+    second one is what the rule sees and the third is the fill."""
+    return tape(ticker, asks, opened=F0 + dt.timedelta(seconds=900 * k), start=445)
+
+
+def write(tmp_path, tapes, results, later=True):
+    with open(tmp_path / "quotes-2026-12-22.jsonl", "w", encoding="utf-8") as fh:
+        for rows in tapes:
+            fh.writelines(json.dumps(r) + "\n" for r in rows)
+        if later:                                   # one poll after every close, so all are over
+            last = max(r["close"] for rows in tapes for r in rows)
+            fh.write(json.dumps({"kind": "quote", "ticker": "LATER", "secs_left": 890, "secs_in": 10,
+                                 "ts": feed.stamp(feed.parse_time(last) + dt.timedelta(seconds=10)),
+                                 "open": last, "close": feed.stamp(feed.parse_time(last)
+                                                                   + dt.timedelta(seconds=900)),
+                                 "flags": []}) + "\n")
+    with open(tmp_path / "settlements.jsonl", "w", encoding="utf-8") as fh:
+        fh.writelines(json.dumps({"ticker": t, "result": r, "flags": []}) + "\n"
+                      for t, r in results.items())
+
+
+def test_the_frozen_numbers_are_the_ones_written_down():
+    """Changing any of these needs a dated amendment in research/btc15/preregistration.md."""
+    assert frozen.FROZEN == {"rule": "favourite", "minute": 7.5, "contracts": 10, "fee_rate": 0.07,
+                             "broker_fee": 0.01, "from": "2026-12-22T09:00:00Z", "checkpoint": 400}
+    text = (Path(frozen.__file__).parents[2] / "research" / "btc15" / "preregistration.md").read_text(
+        encoding="utf-8")
+    for must in ("2026-12-22T09:00:00Z", "7 minutes 30 seconds", "10 contracts", "0.07", "400 trades",
+                 "UNVERIFIED"):
+        assert must in text, must
+
+
+def test_favourite_buys_the_side_above_fifty_cents_and_looks_once():
+    up = paper.favourite(7.5)(half("A", [0.60, 0.62])[:3])       # yes bid 0.61, ask 0.62
+    down = paper.favourite(7.5)(half("A", [0.60, 0.30])[:3])
+    assert (up, down) == ("yes", "no")
+    tie = half("A", [0.50, 0.505, 0.70, 0.70])                   # bid 0.495 + ask 0.505: exactly even
+    assert paper.favourite(7.5)(tie[:3]) is None
+    assert paper.favourite(7.5)(tie[:4]) is None                 # 5 s later it is 70 cents: too late
+    early = half("A", [0.70])
+    assert paper.favourite(7.5)(early[:2]) is None               # 7:25, not yet half time
+    one_sided = half("A", [0.60, 0.62])
+    one_sided[2]["yes_bid"] = None
+    assert paper.favourite(7.5)(one_sided[:3]) is None
+
+
+def test_the_rule_and_both_no_skill_bets_are_scored_on_the_same_window(tmp_path):
+    write(tmp_path, [half("A", [0.6, 0.62, 0.64, 0.64])], {"A": "yes"})
+    (t,), c = frozen.evaluate(tmp_path)
+    # 10 contracts of yes at 0.64: win 3.60, fee ceil(0.07 x 10 x 0.64 x 0.36 = 0.1613) 0.17 + 0.10
+    assert (t["side"], t["price"], t["fee"], t["pnl"]) == ("yes", 0.64, 0.27, 3.33)
+    # the no ask on that row is 1 - 0.63 = 0.37: lose 3.70 and the same fee
+    assert (t["pnl_yes"], t["pnl_no"]) == (3.33, -3.97)
+    assert c["traded"] == 1
+
+
+def test_windows_before_the_freeze_and_windows_not_yet_over_are_not_counted(tmp_path):
+    before = tape("OLD", [0.6, 0.62, 0.64, 0.64], opened=F0 - dt.timedelta(seconds=900), start=445)
+    write(tmp_path, [before, half("A", [0.6, 0.62, 0.64, 0.64])], {"OLD": "yes", "A": "yes"}, later=False)
+    trades, c = frozen.evaluate(tmp_path)                        # A's close has not been seen
+    assert trades == [] and c["before_start"] == 1 and c["markets"] == 1
+    write(tmp_path, [before, half("A", [0.6, 0.62, 0.64, 0.64])], {"OLD": "yes", "A": "yes"})
+    trades, c = frozen.evaluate(tmp_path)
+    assert [t["ticker"] for t in trades] == ["A"] and c["before_start"] == 1
+
+
+def test_a_price_that_cannot_pay_is_not_traded_and_a_worse_fill_costs_more(tmp_path):
+    write(tmp_path, [half("A", [0.9, 0.98, 0.99, 0.99]), half("B", [0.6, 0.62, 0.64, 0.66], 1)],
+          {"A": "yes", "B": "yes"})
+    trades, c = frozen.evaluate(tmp_path)                        # 0.99: win 0.10, fee 0.11
+    assert [t["ticker"] for t in trades] == ["B"] and c["no_room"] == 1
+    (slow,), _ = frozen.evaluate(tmp_path, delay_rows=2, slip=0.01)
+    assert slow["price"] == 0.67 and slow["pnl"] < trades[0]["pnl"]
+
+
+def test_the_scheduled_check_says_nothing_about_who_won(tmp_path):
+    """The same quotes with every result flipped must print the same check, word for word."""
+    tapes = [half(f"M{k}", [0.6, 0.62, 0.64, 0.64], k) for k in range(4)]
+    write(tmp_path, tapes, {f"M{k}": "yes" for k in range(4)})
+    won = frozen.blind_report(tmp_path)
+    write(tmp_path, tapes, {f"M{k}": "no" for k in range(4)})
+    lost = frozen.blind_report(tmp_path)
+    assert won == lost and "traded: 4 of the 400" in won and "$" not in won
+    assert "result not shown" in won
+    shown = frozen.reveal_report(tmp_path)
+    assert "EARLY LOOK" in shown and "FEES UNVERIFIED" in shown and "-$" in shown
+    assert "NOT MET" in shown and "always up" in shown and "always down" in shown
+
+
+def test_a_window_nobody_recorded_is_counted_as_never_seen(tmp_path):
+    write(tmp_path, [half("A", [0.6, 0.62, 0.64, 0.64], 0), half("C", [0.6, 0.62, 0.64, 0.64], 2)],
+          {"A": "yes", "C": "yes"})
+    assert frozen.coverage(tmp_path)["expected"] == 3
+    assert frozen.coverage(tmp_path)["never_seen"] == 1
+    assert "1 never seen" in frozen.blind_report(tmp_path)
+
+
+def test_the_range_is_repeatable_and_wider_when_days_move_together():
+    pnl = [5.0, 5.0, 5.0, 5.0, -5.0, -5.0, -5.0, -5.0] * 10
+    days = (["a"] * 4 + ["b"] * 4) * 10                          # a whole day wins or loses together
+    lone, by_day = frozen.interval(pnl), frozen.interval(pnl, days)
+    assert lone == frozen.interval(pnl)
+    assert lone[0] < 0 < lone[1] and by_day[1] - by_day[0] > lone[1] - lone[0]
+    assert frozen.interval([1.0]) is None
+
+
+def test_only_one_recorder_can_hold_a_folder(tmp_path):
+    first = R.hold_lock(tmp_path)
+    assert first is not None and R.hold_lock(tmp_path) is None
+    first.close()
+    again = R.hold_lock(tmp_path)
+    assert again is not None
+    again.close()
 
 
 # ------------------------------------------------------------------ what the package may not do

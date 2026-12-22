@@ -492,6 +492,19 @@ So:
     53 wins in 100 to break even.
   - His position, 2026-12-21: the shares and options nulls do not settle BTC; measure first.
     Any rule is written down before its data is read. 24 tests; 18 deliberate breaks caught.
+  - **One rule frozen 2026-12-22 before 09:00 UTC (`research/btc15/preregistration.md`,
+    `trade_analysis/btc15/frozen.py`).** He had no hypothesis and asked the assistant to propose
+    one: at 7 min 30 s buy the side priced above 50 cents, 10 contracts, hold to the result.
+    Counts only windows opening from 2026-12-22T09:00:00Z. His requirements: profit after costs
+    above zero AND ahead of always-up and always-down on the identical windows. **400 trades is
+    a review, not proof. The fees (0.07, plus 1 cent) are UNVERIFIED until seen on an order
+    ticket.** `python -m trade_analysis.btc15.frozen` is the scheduled check: it starts the
+    recorder if it is down and prints counts only, never who won (a test flips every result and
+    demands the same text). `--reveal` prints the result with ranges, worse fills and other fee
+    readings; before 400 trades it is labelled an early look. Do not reveal early unasked. A
+    second rule on the same data is a new test with its own freeze. 33 tests; 12 more breaks
+    caught. The recorder now takes a lock, one per folder: on 12-22 two ran side by side for 15
+    seconds (before the freeze) because the process id noted for the first was its launcher's.
 
 ## STILL OPEN
 

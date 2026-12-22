@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import sys
 import time
 import uuid
@@ -41,6 +42,26 @@ def safe_out(out) -> Path:
     if "live_lab_data" in p.parts:
         raise ValueError("refusing to write under live_lab_data: that is the frozen lab's record")
     return p
+
+
+def hold_lock(out):
+    """One recorder per folder. Returns an open handle to keep, or None if another process
+    already holds it. Two recorders on one folder would double every row."""
+    out = safe_out(out)
+    out.mkdir(parents=True, exist_ok=True)
+    fh = open(out / "recorder.lock", "a+", encoding="utf-8")
+    try:
+        if os.name == "nt":
+            import msvcrt
+            fh.seek(0)
+            msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        fh.close()
+        return None
+    return fh
 
 
 def read_rows(path):
@@ -312,6 +333,10 @@ def main(argv=None) -> int:
     if a.status:
         print_status(a.out)
         return 0
+    lock = hold_lock(a.out)
+    if lock is None:
+        print(f"[btc15] another recorder is already writing to {a.out}; not starting a second")
+        return 3
     rec = Recorder(a.out, every=a.every, spot=not a.no_spot)
     print(f"[btc15] recording to {rec.out} every {a.every:g} s. Ctrl+C to stop.", flush=True)
     rec.run(a.minutes)

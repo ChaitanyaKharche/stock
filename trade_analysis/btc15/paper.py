@@ -32,6 +32,7 @@ import math
 import sys
 from pathlib import Path
 
+from . import feed
 from .recorder import DEFAULT_OUT, read_rows
 
 BAD_FLAGS = ("no_book", "crossed", "closed", "not_open", "cached")
@@ -68,13 +69,33 @@ def order_fee(price: float, contracts: int, fee_rate: float, broker_fee: float) 
     return exchange + broker_fee * contracts
 
 
+def _usable(row, side, contracts):
+    """None if `side` can be bought on this row, else the count it falls under."""
+    px = row.get(f"{side}_ask")
+    if px is None or not 0.0 < px < 1.0 or any(f in BAD_FLAGS for f in row.get("flags") or []):
+        return "bad_quote"
+    size = row.get(f"{side}_ask_size")
+    return "thin_quote" if size is not None and size < contracts else None
+
+
 def replay(quotes: dict, results: dict, rule, fee_rate: float, broker_fee: float,
-           contracts: int = 100, delay_rows: int = 1):
-    """Returns (trades, counts). Every market lands in exactly one count."""
+           contracts: int = 100, delay_rows: int = 1, slip: float = 0.0, since: str | None = None,
+           both_sides: bool = False):
+    """Returns (trades, counts). Every market lands in exactly one count.
+
+    `slip` is added to the price paid (a worse fill). `since` leaves out every market that
+    opened before that moment and counts it. `both_sides` trades a market only if BOTH sides
+    could have been bought on the fill row, so "always yes" and "always no" can be scored on
+    exactly the markets the rule traded."""
     trades = []
-    counts = {"markets": len(quotes), "traded": 0, "started_late": 0, "no_signal": 0,
-              "no_later_quote": 0, "bad_quote": 0, "thin_quote": 0, "no_result": 0}
+    counts = {"markets": len(quotes), "traded": 0, "before_start": 0, "started_late": 0,
+              "no_signal": 0, "no_later_quote": 0, "bad_quote": 0, "thin_quote": 0, "no_room": 0,
+              "no_result": 0}
     for ticker in sorted(quotes, key=lambda t: quotes[t][0]["ts"]):
+        opened = feed.parse_time(quotes[ticker][0].get("open"))
+        if since is not None and (opened is None or opened < feed.parse_time(since)):
+            counts["before_start"] += 1
+            continue
         rows = [r for r in quotes[ticker] if r["secs_left"] > 0 and (r.get("secs_in") or 0) >= 0]
         if not rows or rows[0]["secs_in"] > LATE_START:
             counts["started_late"] += 1
@@ -92,24 +113,32 @@ def replay(quotes: dict, results: dict, rule, fee_rate: float, broker_fee: float
             counts["no_later_quote"] += 1
             continue
         fill = rows[at + delay_rows]
-        px = fill.get(f"{side}_ask")
-        if px is None or not 0.0 < px < 1.0 or any(f in BAD_FLAGS for f in fill.get("flags") or []):
-            counts["bad_quote"] += 1
+        other = "no" if side == "yes" else "yes"
+        why = _usable(fill, side, contracts) or (both_sides and _usable(fill, other, contracts))
+        if why:
+            counts[why] += 1
             continue
-        size = fill.get(f"{side}_ask_size")
-        if size is not None and size < contracts:
-            counts["thin_quote"] += 1
+        px = round(fill[f"{side}_ask"] + slip, 4)
+        fee = order_fee(min(px, 1.0), contracts, fee_rate, broker_fee)
+        if contracts * (1.0 - px) - fee <= 0:              # right or wrong, this cannot make money
+            counts["no_room"] += 1
             continue
         if ticker not in results:
             counts["no_result"] += 1
             continue
-        fee = order_fee(px, contracts, fee_rate, broker_fee)
-        won = results[ticker]["result"] == side
+        result = results[ticker]["result"]
+        won = result == side
         pnl = contracts * ((1.0 if won else 0.0) - px) - fee
+        trade = {"ticker": ticker, "day": fill["ts"][:10], "side": side, "decided": rows[at]["ts"],
+                 "filled": fill["ts"], "price": px, "fee": round(fee, 2), "won": won,
+                 "pnl": round(pnl, 2), "contracts": contracts}
+        if both_sides:                                     # what each no-skill bet made here
+            for s in ("yes", "no"):
+                p = min(round(fill[f"{s}_ask"] + slip, 4), 1.0)
+                trade[f"pnl_{s}"] = round(contracts * ((1.0 if result == s else 0.0) - p)
+                                          - order_fee(p, contracts, fee_rate, broker_fee), 2)
         counts["traded"] += 1
-        trades.append({"ticker": ticker, "day": fill["ts"][:10], "side": side, "decided": rows[at]["ts"],
-                       "filled": fill["ts"], "price": px, "fee": round(fee, 2), "won": won,
-                       "pnl": round(pnl, 2), "contracts": contracts})
+        trades.append(trade)
     return trades, counts
 
 
@@ -124,9 +153,31 @@ def always(side: str, minute: float):
     return rule
 
 
+def favourite(minute: float):
+    """Buy whichever side the market itself has above 50 cents when `minute` minutes have gone.
+
+    It looks once, at the first poll in the 30 seconds after that moment. The side is read off
+    the middle of the yes bid and ask; a middle of exactly 50 cents, a one-sided or a bad book
+    is no trade. No other number is in the rule."""
+    def rule(seen):
+        now = seen[-1]
+        at = (now.get("secs_in") or 0) - minute * 60.0
+        if not 0.0 <= at < 30.0:
+            return None
+        if len(seen) > 1 and (seen[-2].get("secs_in") or 0) >= minute * 60.0:
+            return None                                    # not the first look: it had its chance
+        bid, ask = now.get("yes_bid"), now.get("yes_ask")
+        if bid is None or ask is None or any(f in BAD_FLAGS for f in now.get("flags") or []):
+            return None
+        both = round(bid + ask, 6)
+        return "yes" if both > 1.0 else "no" if both < 1.0 else None
+    return rule
+
+
 RULES = {
     "always_yes": lambda a: always("yes", a.minute),
     "always_no": lambda a: always("no", a.minute),
+    "favourite": lambda a: favourite(a.minute),
 }
 
 
@@ -167,6 +218,9 @@ def main(argv=None) -> int:
                     help="your broker's flat fee in dollars per contract. No default")
     ap.add_argument("--contracts", type=int, default=100)
     a = ap.parse_args(argv)
+    if a.rule == "favourite":
+        ap.error("favourite is the frozen rule: its result is read through "
+                 "`python -m trade_analysis.btc15.frozen`, at the checkpoint")
     quotes, results, conflicts = load(a.data)
     trades, counts = replay(quotes, results, RULES[a.rule](a), a.fee_rate, a.broker_fee, a.contracts)
     print(f"rule: {a.rule} at minute {a.minute:g}   fee rate {a.fee_rate:g}, broker "
