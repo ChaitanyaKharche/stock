@@ -14679,3 +14679,9 @@
 {"seq":947113,"ts":"2026-12-21T14:16:02.823370","kind":"degraded_bar","detail":"1m gap before 14:15","symbol":"DIA"}
 {"seq":948170,"ts":"2026-12-21T14:41:05.072786","kind":"stale_quote","detail":"XLF age=5.7s"}
 {"seq":951774,"ts":"2026-12-21T16:00:00.166175","kind":"flatten_after_close","detail":"XLP VWAP_Reclaim closed at 16:00 on the last in-session NBBO from 2026-12-21 15:59:14.284000"}
+{"seq":952871,"ts":"2026-12-22T10:58:05.467032","kind":"degraded_bar","detail":"1m gap before 10:57","symbol":"XLY"}
+{"seq":955113,"ts":"2026-12-22T12:30:06.527884","kind":"degraded_bar","detail":"1m gap before 12:29","symbol":"XLY"}
+{"seq":956137,"ts":"2026-12-22T13:01:03.689888","kind":"stale_quote","detail":"XLP age=7.6s"}
+{"seq":959999,"ts":"2026-12-22T14:57:06.731945","kind":"degraded_bar","detail":"1m gap before 14:56","symbol":"DIA"}
+{"seq":960521,"ts":"2026-12-22T15:12:04.336905","kind":"stale_quote","detail":"XLP age=7.3s"}
+{"seq":960750,"ts":"2026-12-22T15:19:04.284897","kind":"stale_quote","detail":"XLP age=5.5s"}
