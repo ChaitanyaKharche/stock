@@ -62,10 +62,14 @@ def load(data_dir):
     return quotes, results, conflicts
 
 
-def order_fee(price: float, contracts: int, fee_rate: float, broker_fee: float) -> float:
+def order_fee(price: float, contracts: int, fee_rate: float, broker_fee: float,
+              fee_cap: float | None = None) -> float:
     """Dollars for one order: rate x contracts x price x (1 - price), rounded UP to the cent,
-    plus a flat broker fee per contract. Both numbers are the caller's to state and check."""
+    plus a flat fee per contract. `fee_cap`, if given, is the most the first part may be per
+    contract. The numbers are the caller's to state and check."""
     exchange = math.ceil(fee_rate * contracts * price * (1.0 - price) * 100.0 - 1e-9) / 100.0
+    if fee_cap is not None:
+        exchange = min(exchange, round(fee_cap * contracts, 2))
     return exchange + broker_fee * contracts
 
 
@@ -80,7 +84,7 @@ def _usable(row, side, contracts):
 
 def replay(quotes: dict, results: dict, rule, fee_rate: float, broker_fee: float,
            contracts: int = 100, delay_rows: int = 1, slip: float = 0.0, since: str | None = None,
-           both_sides: bool = False):
+           both_sides: bool = False, fee_cap: float | None = None):
     """Returns (trades, counts). Every market lands in exactly one count.
 
     `slip` is added to the price paid (a worse fill). `since` leaves out every market that
@@ -119,7 +123,7 @@ def replay(quotes: dict, results: dict, rule, fee_rate: float, broker_fee: float
             counts[why] += 1
             continue
         px = round(fill[f"{side}_ask"] + slip, 4)
-        fee = order_fee(min(px, 1.0), contracts, fee_rate, broker_fee)
+        fee = order_fee(min(px, 1.0), contracts, fee_rate, broker_fee, fee_cap)
         if contracts * (1.0 - px) - fee <= 0:              # right or wrong, this cannot make money
             counts["no_room"] += 1
             continue
@@ -136,7 +140,7 @@ def replay(quotes: dict, results: dict, rule, fee_rate: float, broker_fee: float
             for s in ("yes", "no"):
                 p = min(round(fill[f"{s}_ask"] + slip, 4), 1.0)
                 trade[f"pnl_{s}"] = round(contracts * ((1.0 if result == s else 0.0) - p)
-                                          - order_fee(p, contracts, fee_rate, broker_fee), 2)
+                                          - order_fee(p, contracts, fee_rate, broker_fee, fee_cap), 2)
         counts["traded"] += 1
         trades.append(trade)
     return trades, counts

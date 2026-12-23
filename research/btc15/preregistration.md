@@ -84,4 +84,43 @@ labelled an early look and it is a bias: say so if it is ever quoted.
 
 ## Amendments
 
-None.
+None. The rule, the start, the size, the frozen fees and the requirements are unchanged.
+
+## Record of looks
+
+- **2026-12-22, about 70 trades: early reveal by the owner**, reported by him the same day.
+  The checkpoint is 400. What it showed is not recorded here: the tool kept no log of
+  reveals at the time, and the assistant did not run it again to find out, since that would
+  be a second look. Nothing was changed because of it. From 2026-12-22 every `--reveal`
+  appends a row to `btc15_data/reveals.jsonl` (time, trade count, the text shown).
+  What this costs: the review at 400 is no longer a first look. If the 70-trade reading
+  influences any later decision (stopping, continuing, a second rule), say so beside the
+  result.
+
+## Fees, added 2026-12-22 after the freeze (shown separately; the frozen test is not re-priced)
+
+Read from Robinhood's own documents on 2026-12-22: the Robinhood Derivatives "Standard
+Pricing Fee Schedule" (document stamp 20261204) and the help page "Event contracts
+overview".
+
+- Commission = k x price x (1 - price) x contracts, effective 2026-06-01. **k = 10% without
+  Gold, 5% with Gold.** Rounded up to the cent.
+- The help page says "a maximum commission rate of $0.01 per contract". The fee schedule
+  itself states no maximum. Both readings are shown.
+- **Exchange fee for KalshiEx products through Robinhood: 1 cent a contract, a side.**
+  Holding to the result is one side.
+- Robinhood's example: 100 contracts at $0.90 cost $0.45 commission with Gold, $0.90
+  without, plus $1.00 exchange fee. The code reproduces it.
+
+What the freeze got wrong: it took the exchange's own 0.07 formula and put Robinhood's
+1 cent on top. Through Robinhood the formula part is Robinhood's (0.10 or 0.05, capped) and
+the exchange part is a flat cent. At 10 contracts and 70 cents: frozen fee 25 cents,
+published 20 cents with or without Gold. With the maximum, Gold only matters outside
+roughly 28 to 72 cents. Which is higher depends on the price: between about 17 and 83 cents
+the frozen fee is the higher one; outside that, without Gold, the published fee is higher
+(10 contracts at 90 cents: frozen 17 cents, published 19 without Gold, 15 with). If the
+1 cent maximum does not apply, the published fee without Gold is higher at every price. So
+the frozen figure is not safely conservative, which is why all four readings are printed.
+
+Status: official and published, **still not seen on an order ticket**. The frozen result
+stays the test of record; the read-out prints these four readings under their own heading.

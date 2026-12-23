@@ -505,6 +505,18 @@ So:
     second rule on the same data is a new test with its own freeze. 33 tests; 12 more breaks
     caught. The recorder now takes a lock, one per folder: on 12-22 two ran side by side for 15
     seconds (before the freeze) because the process id noted for the first was its launcher's.
+  - **2026-12-22, later the same day.** (a) He revealed early at about 70 trades; recorded in the
+    prereg under "Record of looks", figures not recorded, the assistant did not re-run it. Every
+    `--reveal` now logs to `btc15_data/reveals.jsonl`. Continue unchanged to 400; do not
+    optimise. (b) The Windows task "BTC15 paper check" (root folder `\`) ran every 30 minutes
+    from 07:00 UTC to 02:00 UTC 12-23, then was gone; Task Scheduler history is off on the
+    laptop, so who removed it is not established (the assistant's previous reply carried an
+    Unregister command with a Run button). Re-created the same evening. The recorder itself
+    never stopped; one network gap of 65 minutes cost 4 windows. (c) Robinhood's official
+    schedule read: commission 10% (5% with Gold) x price x (1 - price), help page caps it at
+    1 cent a contract, KalshiEx exchange fee a flat 1 cent a contract a side. The frozen fees
+    (0.07 formula plus 1 cent) stay the test of record; the published ones print under their
+    own heading. Not yet seen on an order ticket. 35 tests.
 
 ## STILL OPEN
 

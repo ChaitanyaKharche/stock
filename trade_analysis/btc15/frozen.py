@@ -39,12 +39,27 @@ FROZEN = {
 }
 FEE_UNVERIFIED = ("FEES UNVERIFIED: published schedule (exchange 0.07 x price x (1 - price), "
                   "broker 1 cent a contract on top), not yet seen on a real order ticket.")
+# ADDED 2026-12-22, AFTER THE FREEZE. Not the frozen test; shown beside it, never instead of it.
+# Robinhood Derivatives "Standard Pricing Fee Schedule" (document stamp 20261204) and its help
+# page "Event contracts overview", both read 2026-12-22:
+#   commission = k x price x (1 - price) x contracts, k = 10% without Gold, 5% with Gold,
+#   rounded up to the cent; the help page adds "a maximum commission rate of $0.01 per
+#   contract", the schedule itself states no maximum;
+#   exchange fee for KalshiEx products through Robinhood: 1 cent a contract, a side.
+# Holding to the result is one side. Published, official; still not seen on an order ticket.
+PUBLISHED_FEES = (                       # label, k, exchange cents as dollars, commission cap
+    ("without Gold", 0.10, 0.01, 0.01),
+    ("with Gold", 0.05, 0.01, 0.01),
+    ("without Gold, if the 1 cent maximum did not apply", 0.10, 0.01, None),
+    ("with Gold, if the 1 cent maximum did not apply", 0.05, 0.01, None),
+)
 SEED = 20261222
 DRAWS = 10000
 
 
 def evaluate(data_dir=DEFAULT_OUT, delay_rows: int = 1, slip: float = 0.0,
-             fee_rate: float | None = None, broker_fee: float | None = None):
+             fee_rate: float | None = None, broker_fee: float | None = None,
+             fee_cap: float | None = None):
     """(trades, counts) for the frozen rule on the windows that closed after the freeze.
 
     Every trade carries what always-yes and always-no made on the same window at the same
@@ -60,7 +75,7 @@ def evaluate(data_dir=DEFAULT_OUT, delay_rows: int = 1, slip: float = 0.0,
         FROZEN["fee_rate"] if fee_rate is None else fee_rate,
         FROZEN["broker_fee"] if broker_fee is None else broker_fee,
         contracts=FROZEN["contracts"], delay_rows=delay_rows, slip=slip, since=FROZEN["from"],
-        both_sides=True)
+        both_sides=True, fee_cap=fee_cap)
     counts["conflicting_results"] = len(conflicts)
     return trades, counts
 
@@ -183,6 +198,15 @@ def reveal_report(data_dir=DEFAULT_OUT) -> str:
                                 ("broker 2 cents", 0.07, 0.02)):
         t, _ = evaluate(data_dir, fee_rate=rate, broker_fee=broker)
         lines.append(f"  {label}: {_money(sum(x['pnl'] for x in t))} ({len(t)} trades)")
+    lines += ["", "ADDED AFTER THE FREEZE, NOT THE FROZEN TEST: Robinhood's published schedule as read",
+              "2026-12-22 (commission 10% or 5% x price x (1 - price), exchange 1 cent a contract).",
+              "Official, not yet seen on an order ticket:"]
+    for label, k, exchange, cap in PUBLISHED_FEES:
+        t, _ = evaluate(data_dir, fee_rate=k, broker_fee=exchange, fee_cap=cap)
+        mine = sum(x["pnl"] for x in t)
+        lines.append(f"  {label}: {_money(mine)} ({len(t)} trades); always up "
+                     f"{_money(sum(x['pnl_yes'] for x in t))}, always down "
+                     f"{_money(sum(x['pnl_no'] for x in t))}")
     passed = sum(rule) > 0 and all(sum(rule) > sum(t[f"pnl_{s}"] for t in trades) for s in ("yes", "no"))
     lines += ["", "the two requirements (profit after costs; ahead of both no-skill bets): "
               + ("MET on this sample" if passed else "NOT MET on this sample"),
@@ -214,7 +238,12 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     data = Path(a.data)
     if a.reveal:
-        print(reveal_report(data))
+        text = reveal_report(data)
+        trades, _ = evaluate(data)                         # every look is written down
+        with open(data / "reveals.jsonl", "a", encoding="utf-8") as fh:
+            fh.write(json.dumps({"ts": feed.stamp(dt.datetime.now(feed.UTC)), "trades": len(trades),
+                                 "early": len(trades) < FROZEN["checkpoint"], "text": text}) + "\n")
+        print(text)
         return 0
     found = "recorder not checked" if a.no_start else ensure_recorder(data)
     now = dt.datetime.now(feed.UTC)

@@ -458,6 +458,31 @@ def test_the_scheduled_check_says_nothing_about_who_won(tmp_path):
     assert "NOT MET" in shown and "always up" in shown and "always down" in shown
 
 
+def test_the_published_fees_are_shown_beside_the_frozen_result_and_do_not_replace_it(tmp_path):
+    # Robinhood's own example: 100 contracts at $0.90, commission $0.45 with Gold, $0.90 without
+    assert paper.order_fee(0.90, 100, 0.05, 0.0, 0.01) == 0.45
+    assert paper.order_fee(0.90, 100, 0.10, 0.0, 0.01) == 0.90
+    assert paper.order_fee(0.50, 100, 0.10, 0.01, 0.01) == 2.00      # capped at 1 cent, + 1 cent
+    assert paper.order_fee(0.50, 100, 0.10, 0.01) == 3.50            # the same with no maximum
+    write(tmp_path, [half("A", [0.6, 0.62, 0.64, 0.64])], {"A": "yes"})
+    (t,), _ = frozen.evaluate(tmp_path)
+    assert (t["fee"], t["pnl"]) == (0.27, 3.33)                      # the frozen fee, untouched
+    (g,), _ = frozen.evaluate(tmp_path, fee_rate=0.05, broker_fee=0.01, fee_cap=0.01)
+    assert (g["fee"], g["pnl"]) == (0.20, 3.40)                      # 0.1152 -> 0.12, cap 0.10, + 0.10
+    text = frozen.reveal_report(tmp_path)
+    assert text.index("the rule: $3.33") < text.index("ADDED AFTER THE FREEZE")
+    assert "with Gold: $3.40" in text and "without Gold: $3.40" in text
+
+
+def test_every_reveal_is_written_down_and_the_check_is_not(tmp_path, capsys):
+    write(tmp_path, [half("A", [0.6, 0.62, 0.64, 0.64])], {"A": "yes"})
+    frozen.main(["--data", str(tmp_path), "--no-start"])
+    assert not (tmp_path / "reveals.jsonl").exists()
+    frozen.main(["--data", str(tmp_path), "--reveal"])
+    (row,) = rows(tmp_path / "reveals.jsonl")
+    assert (row["trades"], row["early"]) == (1, True) and "EARLY LOOK" in row["text"]
+
+
 def test_a_window_nobody_recorded_is_counted_as_never_seen(tmp_path):
     write(tmp_path, [half("A", [0.6, 0.62, 0.64, 0.64], 0), half("C", [0.6, 0.62, 0.64, 0.64], 2)],
           {"A": "yes", "C": "yes"})
