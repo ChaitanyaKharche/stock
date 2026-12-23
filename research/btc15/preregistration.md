@@ -97,6 +97,57 @@ None. The rule, the start, the size, the frozen fees and the requirements are un
   influences any later decision (stopping, continuing, a second rule), say so beside the
   result.
 
+  **Added 2026-12-23 (UTC): the output of that reveal, pasted by the owner from his own saved
+  copy.** A manually documented observation: copied word for word, not reproduced by the
+  tool, and no reveal was run to check it. The sentence above, "what it showed is not
+  recorded here", was true when written and is superseded by this block. Exact time of the
+  reveal unknown. Its own counts (75 windows should exist, 70 traded) sit between the
+  scheduled checks of 03:37 UTC (74, 70) and 04:26 UTC (77, 72) on 2026-12-23, which puts it
+  between about 03:45 and 04:00 UTC; that is an inference from the counts, not a timestamp.
+  Priced with the frozen fees only: the published Robinhood fees were added after it.
+
+  ```
+  frozen rule: favourite at minute 7.5, 10 contracts, windows from 2026-12-22T09:00:00Z
+  windows since the freeze: 75 should exist, 71 recorded, 4 never seen
+  traded: 70 of the 400 needed for the first read
+  recorded but not traded: {'started_late': 1}
+  whole recording: 82 windows complete, 2 with a silence over 60 s, 4 missing; network gaps 1 (3898.8 s); errors 0; clock warnings 0
+
+  FEES UNVERIFIED: published schedule (exchange 0.07 x price x (1 - price), broker 1 cent a contract on top), not yet seen on a real order ticket.
+  EARLY LOOK: 70 trades, the checkpoint is 400. This reading settles nothing and looking early is itself a bias.
+
+  the rule: -$9.20 after costs on 70 trades of 10 contracts
+    right 56 of 70 (80.0%); needed 81.3% to break even (average price $0.793, average fee $0.0206 a contract)
+    95% range, trades taken as independent: -$72.90 to $49.27
+    95% range, whole days resampled (2 days): -$36.24 to $17.84
+
+  against the two no-skill bets on the same windows at the same moment:
+    always up: -$5.40. The rule is -$3.80 ahead of it; 95% range -$100.16 to $85.36, by days -$7.00 to -$0.60
+    always down: -$29.03. The rule is $19.83 ahead of it; 95% range -$66.64 to $97.03, by days -$57.18 to $96.84
+
+  if the fill had been worse (rule total; trade counts change as late fills drop out):
+    filled 1 poll later, price +0c: -$9.20 (70)   +1c: -$15.83 (68)   +2c: -$22.28 (67)
+    filled 2 polls later, price +0c: -$8.42 (69)   +1c: -$14.89 (67)   +2c: -$21.30 (66)
+    filled 3 polls later, price +0c: -$7.83 (70)   +1c: -$14.42 (68)   +2c: -$20.92 (67)
+
+  under other readings of the fees (all unverified):
+    exchange fee only: -$2.20 (70 trades)
+    as frozen: -$9.20 (70 trades)
+    broker 2 cents: -$16.09 (68 trades)
+
+  the two requirements (profit after costs; ahead of both no-skill bets): NOT MET on this sample
+  Met is not proof: read the ranges above. A range that includes zero means luck alone could have produced it.
+  ```
+
+  How to read it, written 2026-12-23 without re-running anything:
+  - It settles nothing. Every range taken over trades includes zero by a wide margin.
+  - The two "by days" ranges rest on 2 days. Resampling 2 days can only give 3 different
+    totals, so those ranges are not usable, including the one that excludes zero
+    (-$7.00 to -$0.60). The tool prints a by-days range from 2 days up; that is a weakness
+    of the read-out, noted here and left as it is until the review.
+  - "-$3.80 ahead of it" means $3.80 behind always-up.
+  - The read-out and the evaluation are not changed because of this look.
+
 ## Fees, added 2026-12-22 after the freeze (shown separately; the frozen test is not re-priced)
 
 Read from Robinhood's own documents on 2026-12-22: the Robinhood Derivatives "Standard

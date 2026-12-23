@@ -506,7 +506,10 @@ So:
     caught. The recorder now takes a lock, one per folder: on 12-22 two ran side by side for 15
     seconds (before the freeze) because the process id noted for the first was its launcher's.
   - **2026-12-22, later the same day.** (a) He revealed early at about 70 trades; recorded in the
-    prereg under "Record of looks", figures not recorded, the assistant did not re-run it. Every
+    prereg under "Record of looks", figures not recorded, the assistant did not re-run it.
+    (Corrected 2026-12-23: he pasted his saved output and it is now in the prereg word for word:
+    70 trades, 56 right, 80.0% against 81.3% needed, -$9.20 after frozen costs, every usable
+    range includes zero. Settles nothing. Its "by days" ranges rest on 2 days and are not usable.) Every
     `--reveal` now logs to `btc15_data/reveals.jsonl`. Continue unchanged to 400; do not
     optimise. (b) The Windows task "BTC15 paper check" (root folder `\`) ran every 30 minutes
     from 07:00 UTC to 02:00 UTC 12-23, then was gone; Task Scheduler history is off on the
