@@ -1,0 +1,911 @@
+{
+ "session": "2026-12-24",
+ "fetched_at_et": "2026-12-24T07:30:16",
+ "query": "(Fed OR \"Federal Reserve\" OR inflation OR CPI OR jobs OR tariff OR tariffs OR war OR Treasury OR shutdown) AND (stocks OR markets OR economy)",
+ "window_from": "2026-12-23T16:00:00",
+ "window_to": "2026-12-24T07:30:16.972064",
+ "page_size": 100,
+ "n": 100,
+ "articles": [
+  {
+   "title": "US and China extend trade truce by 6 months, Trump administration says",
+   "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "publishDate": "2026-12-24T00:30:20+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's key services inflation stays elevated in November",
+   "link": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
+   "publishDate": "2026-12-24T00:25:43.358000+00:00",
+   "source": "www.reuters.com",
+   "summary": "A key gauge of Japan's service-sector inflation stayed elevated in November as firms continued ​to face rising freight and labour costs, data ‌showed on Thursday, keeping the central bank under pressure to keep raising interest rates.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's key services inflation stays elevated in November",
+   "link": "https://finance.yahoo.com/economy/policy/articles/japans-key-services-inflation-stays-002356092.html",
+   "publishDate": "2026-12-24T00:23:56+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TOKYO, Dec 24 (Reuters) - A key gauge of Japan's service-sector inflation stayed elevated in November as firms continued to face rising freight and labour costs, data showed on Thursday, keeping the",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Japan's key services inflation stays elevated in November",
+   "link": "https://www.channelnewsasia.com/business/japans-key-services-inflation-stays-elevated-in-november-6735121",
+   "publishDate": "2026-12-24T00:23:56+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "TOKYO, Dec 24 : A key gauge of Japan's service-sector inflation stayed elevated in November as firms continued to face rising freight and labour costs, data showed on Thursday, keeping the central bank under pressure to keep raising interest rates.The services producer price index, which tracks the prices tha",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "publishDate": "2026-12-24T00:16:57+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Stocks Linked To Rising Rate Demand For Short Term Bond ETFs",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-linked-rising-rate-001508568.html",
+   "publishDate": "2026-12-24T00:15:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Rising rate expectations, hotter PCE inflation, and talk of further Federal Reserve hikes into 2027 are pulling the rug from under long-term risk stories and shining a spotlight on short-duration bond and cash-focused ETFs. That shift creates a window where investors paying attention to balance sheet resilience and interest income may feel one step ahead. This article unpacks 3 stocks tied to that rate narrative and how they each respond to it. The three stocks below are just a sample of what...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Clint Eastwood, Dolly Parton, Michael Caine and more notable deaths 2026",
+   "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
+   "publishDate": "2026-12-24T00:09:06+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Reinvesting Valero Energy (VLO) Dividends Increased Quarterly Income by 16% Without a Dividend Hike",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/reinvesting-valero-energy-vlo-dividends-233930687.html",
+   "publishDate": "2026-12-23T23:39:30+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Valero Energy Corporation (NYSE:VLO) ranks tenth on our list of 10 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment. Valero paid 98 cents a share every quarter from the start of 2020 through the end of 2022. Yet an investor who put $10,000 into the refiner on December 16, 2016, could have […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Comfort Systems (FIX) Turned $10,000 Into $356,660. How Much Did Reinvesting Add?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-fix-turned-10-233855058.html",
+   "publishDate": "2026-12-23T23:38:55+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Comfort Systems USA, Inc. (NYSE:FIX) ranks ninth among the 10 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment. Suppose you invested $10,000 in Comfort Systems on December 16, 2016. Your first 12 dividend checks would have totaled just $297.38. Would it have mattered if you kept that money and started reinvesting with […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US-China trade truce extended by six months, Bessent says",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "publishDate": "2026-12-23T23:38:51+00:00",
+   "source": "www.bbc.co.uk",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ares (ARES) Raised Its Dividend per Share by 21%. Investors Who Reinvested Earned 25% More in Quarterly Dividends",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ares-ares-raised-dividend-per-233821627.html",
+   "publishDate": "2026-12-23T23:38:21+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Ares Management Corporation (NYSE:ARES) comes in sixth on our list of 10 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment. Suppose you put $10,000 into Ares Management on December 16, 2016, and used every distribution to buy more shares. In March 2026, your quarterly income would have reached $1,199. By September, it […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How One $43 Lam Research (LRCX) Dividend Grew to $673",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/one-43-lam-research-lrcx-233707224.html",
+   "publishDate": "2026-12-23T23:37:07+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Lam Research Corporation (NASDAQ:LRCX) holds seventh place on our list of 10 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment. In 2017, Lam Research kept its dividend at 45 cents a share for the first three quarters. Someone who put $10,000 into the company on December 16, 2016, could still have seen […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Reinvesting Marathon Petroleum (MPC) Dividends Added $17,923 in 10 Years",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/reinvesting-marathon-petroleum-mpc-dividends-233625425.html",
+   "publishDate": "2026-12-23T23:36:25+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Marathon Petroleum Corporation (NYSE:MPC) takes eighth place in 10 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment. What did it cost to keep the first 12 dividends from a $10,000 investment in Marathon Petroleum? An investor who bought the shares on December 16, 2016, and set those checks aside had $1,093.59 in […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html",
+   "publishDate": "2026-12-23T23:35:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Over a decade, reinvesting dividends added more than $15,000 to each of these five $10,000 investments. The winner paid 63 cents a share for 12 straight quarters. How did your dividend income rise 11 times in a row? On December 16, 2016, $10,000 bought just under 256 shares of a hard drive maker. Your first […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html",
+   "publishDate": "2026-12-23T23:32:27+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "UnitedHealth Group Incorporated (NYSE:UNH) ranks seventh on our list of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. A hedge fund can buy another million shares of a stock it already owns without moving the holder count at all. Take the ride-hailing company in third place. One fund held $2.35 […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How One Lab Order Can Lead to Years of Sales for Thermo Fisher (TMO)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/one-lab-order-lead-years-233226936.html",
+   "publishDate": "2026-12-23T23:32:26+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Thermo Fisher Scientific Inc. (NYSE:TMO) takes ninth place in our ranking of 10 stocks held by more hedge funds than a $1.49 trillion electric carmaker. In June 2026, a payments company led all ten stocks on our list with 158 hedge fund holders. Three months later, it had 176 and had slipped to second place. […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html",
+   "publishDate": "2026-12-23T23:32:01+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "ASML Holding N.V. (NASDAQ:ASML) ranks eighth among the 10 stocks more popular with hedge funds than a $1.49 trillion electric carmaker. At the end of September 2026, hedge funds held $21.9 billion in the electric carmaker and $9.1 billion in a ride-hailing company. Which stock showed up in more portfolios? The ride-hailing company led by […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html",
+   "publishDate": "2026-12-23T23:30:46+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Applied Materials, Inc. (NASDAQ:AMAT) ranks sixth on our list of 10 stocks more popular with hedge funds than a $1.49 trillion electric carmaker. The payments company at the top of our list in June 2026 picked up another 18 hedge fund holders over the next three months. It still lost first place. A chipmaker that […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Rare-Earth Stocks Give Up Rally on Trade Truce",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/u-s-rare-earth-stocks-give-up-rally-on-trade-truce-WIzxXETO8ajZjmQxNQ5B",
+   "publishDate": "2026-12-23T23:29:27.141000+00:00",
+   "source": "www.wsj.com",
+   "summary": "A surprise trade truce derailed a roaring rally for U.S. rare-earth miners.  American rare-earth stocks surged today on reports that China might curb rare-earth exports in retaliation for the advanced chip export restrictions passed by Congress.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Danaher (DHR) Gained 16 Hedge Fund Holders as Recurring Sales Hit $5.4 Billion",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/danaher-dhr-gained-16-hedge-232234005.html",
+   "publishDate": "2026-12-23T23:22:34+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Danaher Corporation (NYSE:DHR) ranks tenth on our list of 10 stocks more popular with hedge funds than a $1.49 trillion electric carmaker. How much is a $2.35 billion stake worth in our quarterly ranking of hedge funds’ favorite stocks? The same as a $1 million position. At the end of September 2026, one manager accounted […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+   "publishDate": "2026-12-23T23:21:20+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-nyse-penny-stocks-231838871.html",
+   "publishDate": "2026-12-23T23:18:38+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The term “Penny Stocks” carries a certain reputation. It is usually associated with thinly traded, over-the-counter names, which are mostly promoted by some dubious newsletters only to be abandoned just as quickly. These are shares that trade below $5. But such stigma is not attached to every low-priced stock out there. Do also check out […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Did Emergency Coal Plant Order Just Shift TransAlta Stock Investment Narrative?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/did-emergency-coal-plant-order-231458993.html",
+   "publishDate": "2026-12-23T23:14:58+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "TransAlta Corporation received another U.S. Department of Energy emergency order to keep its retired Centralia Unit 2 coal plant available for 90 more days, extending potential operation readiness until mid March 2027 despite the unit not generating power since its December 2025 shutdown. This repeated federal intervention highlights ongoing grid reliability pressures in the Pacific Northwest and could affect TransAlta's cost base, conversion timeline to natural gas and regulatory engagement...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Cattle Close Mixed on Wednesday",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/cattle-close-mixed-wednesday-231302171.html",
+   "publishDate": "2026-12-23T23:13:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Live cattle futures were steady to 50 cents higher on Wednesday, with nearby December down 75 cents. Cash trade has seen early southern sales at $216, up 2, with dressed trade un NE up $7 to $335. The Wednesday morning Fed Cattle Exhange online auction showed bids from $208.50 to...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Destination XL Group Board Continues to Recommend Against FullBeauty Merger",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427174/0/en/destination-xl-group-board-continues-to-recommend-against-fullbeauty-merger.html",
+   "publishDate": "2026-12-23T23:01:18+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Potential Partial Tender Offer by FullBeauty Lenders Does Not Affect Recommendation Potential Partial Tender Offer by FullBeauty Lenders Does Not Affect Recommendation",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+   "link": "https://finance.yahoo.com/energy/articles/320-billion-lng-investment-boom-230000654.html",
+   "publishDate": "2026-12-23T23:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Lower LNG prices could stimulate demand, particularly in Asia, potentially preventing the anticipated oversupply from materializing.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "CloudTrucks Burned $142M. Now What?",
+   "link": "https://finance.yahoo.com/small-business/articles/cloudtrucks-burned-142m-now-224902490.html",
+   "publishDate": "2026-12-23T22:49:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "CloudTrucks raised $142 million — and now its carrier authority is inactive. FreightWaves breaks down what we know, what we don’t, and what it means for owner-operators, safety oversight and venture-backed trucking models. Noi Mahoney reports on the federal registration change, the scale gap between the company’s ambitions and its actual fleet, and the unanswered […] The post CloudTrucks Burned $142M. Now What? appeared first on FreightWaves.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US and China agree to extend trade truce for another six months",
+   "link": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+   "publishDate": "2026-12-23T22:48:12+00:00",
+   "source": "www.theguardian.com",
+   "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire.The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products. Continue reading...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+   "link": "https://apnews.com/article/serbia-explosions-russia-sabotage-drones-f122a833fc614e47035dba7563c57685",
+   "publishDate": "2026-12-23T22:33:31+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Conifex Secures Additional Financing to Support Restart of Mackenzie Sawmill",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427167/0/en/conifex-secures-additional-financing-to-support-restart-of-mackenzie-sawmill.html",
+   "publishDate": "2026-12-23T22:30:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Agreements provide up to $15.5 million, with up to a further $7.5 million anticipated from BDC Agreements provide up to $15.5 million, with up to a further $7.5 million anticipated from BDC",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Much Upper-Middle-Class Retirees Have Saved, According to Fed Data",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/much-upper-middle-class-retirees-222916887.html",
+   "publishDate": "2026-12-23T22:29:16+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Upper-middle-class retirees typically hold about $334,000 in savings, far less than what typical financial advice suggests.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Howard Buffett Says 'I Have More Friends in Ukraine Than I Do Back Home' After 28 Trips and $1.33 Billion Committed by His Foundation",
+   "link": "https://www.benzinga.com/news/26/12/64423844/howard-buffett-says-i-have-more-friends-in-ukraine-than-i-do-back-home-after-28-trips-and-1-33-billion-committed-by-his-foundation",
+   "publishDate": "2026-12-23T22:15:05.399000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Howard Buffett says he has more friends in Ukraine than back home. His Berkshire job was supposed to keep him off the plane.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Vornado Completes Sale of 49% Interest in 90 Park Avenue",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427157/0/en/vornado-completes-sale-of-49-interest-in-90-park-avenue.html",
+   "publishDate": "2026-12-23T22:10:38+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "NEW YORK, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Vornado Realty Trust (NYSE:VNO) announced today that it has completed its previously announced sale of a 49% interest in 90 Park Avenue at a valuation of $722.5 million ($755 per square foot).",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Global Hiring Launch Might Change The Case For Investing In ADP Stock",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/global-hiring-launch-might-change-220942594.html",
+   "publishDate": "2026-12-23T22:09:42+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "ADP announced the launch of ADP Global EOR, powered by Remote, which lets Workforce Now clients hire in more than 90 countries without setting up local legal entities while Remote handles contracts, payroll, tax withholding and statutory benefits. The new Employer of Record solution ties global employee data back into ADP Workforce Now, which could influence client retention by keeping multinational HR, payroll and compliance in a single workflow. Given the existing ADP dividend focused...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Rare Earth Stocks Pull Back After the Bell — Here's Why",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64423687/rare-earth-stocks-pull-back-after-the-bell-heres-why",
+   "publishDate": "2026-12-23T22:06:53.743000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Rare earth stocks retreated after the U.S.-China trade truce was extended six months, easing export-ban fears.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Commentary: India, Canada's rapid thaw shows how middle powers are hedging against the US",
+   "link": "https://www.channelnewsasia.com/commentary/india-canada-trade-deal-tariffs-trump-6734011",
+   "publishDate": "2026-12-23T21:59:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "It took a powerful external shock to force New Delhi and Ottawa to overcome domestic political friction and forge a pragmatic partnership, says this writer.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The U.S.-China Trade Truce Has Been Extended. These Stocks Still Face Risks.",
+   "link": "https://www.barrons.com/articles/trump-china-trade-war-stocks-chip-export-controls-e30ca529",
+   "publishDate": "2026-12-23T21:53:00+00:00",
+   "source": "www.barrons.com",
+   "summary": "Semiconductor and rare-earth stocks have already reacted to Congress’s chip-export bill. A broader trade war could put other industries at risk.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US, China agree to extend trade truce for another 6 months, Treasury Sec. Bessent says",
+   "link": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html",
+   "publishDate": "2026-12-23T21:50:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The US and China have agreed to extend their current trade truce for another six months, Treasury Secretary Scott Bessent said Wednesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+   "publishDate": "2026-12-23T21:47:12+00:00",
+   "source": "abcnews.com",
+   "summary": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+   "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
+   "publishDate": "2026-12-23T21:34:45+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-finish-higher-positive-us-213344484.html",
+   "publishDate": "2026-12-23T21:33:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The S&P 500 Index ($SPX ) (SPY ) closed up +0.82% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.65%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.22%. March E-mini S&P futures (ESH27 ) rose +0.82%, and March E-mini Nasdaq futures...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
+   "publishDate": "2026-12-23T21:33:27+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
+   "link": "https://www.prnewswire.com/news-releases/boqii-announces-fiscal-2027-first-half-unaudited-financial-results-302974537.html",
+   "publishDate": "2026-12-23T21:30:00+00:00",
+   "source": "www.prnewswire.com",
+   "summary": "SHANGHAI, Dec. 23, 2026 /PRNewswire/ -- Boqii Holding Limited (\"we,\" \"Boqii\" or the \"Company\") (NYSE American: BQ), a leading pet-focused platform in China, today announced its unaudited financial results for the first half of fiscal 2027 (i.e., the six months ended September 30, 2026)....",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "link": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+   "publishDate": "2026-12-23T21:29:47+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chip Stocks Swing On Trump Question",
+   "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004",
+   "publishDate": "2026-12-23T21:26:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US and China agree on 6-month extension of Busan trade pact",
+   "link": "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
+   "publishDate": "2026-12-23T21:23:49+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "The US says the deal was designed to lift restrictions put in place in 2025 during a period of tariff escalations between the world's two largest economies.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US and China agree on 6-month extension of Busan trade pact",
+   "link": "https://www.channelnewsasia.com/world/us-china-extension-busan-trade-pact-6734941",
+   "publishDate": "2026-12-23T21:23:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "The US says the deal was designed to lift restrictions put in place in 2025 during a period of tariff escalations between the world's two largest economies.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US says China trade truce extended until Jul 10",
+   "link": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
+   "publishDate": "2026-12-23T21:23:00+00:00",
+   "source": "www.channelnewsasia.com",
+   "summary": "The US says the deal was designed to lift restrictions put in place in 2025 during a period of tariff escalations between the world's two largest economies.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. Stocks Rise as AI Optimism Returns",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+   "publishDate": "2026-12-23T21:20:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S. and China agree to six-month trade truce extension, Bessent says",
+   "link": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947",
+   "publishDate": "2026-12-23T21:19:55+00:00",
+   "source": "www.investing.com",
+   "summary": "- The United States and China have agreed to extend their bilateral trade truce by six months, pushing the expiration of the Busan Agreement to July 10, 2027, Treasury Secretary Scott Bessent announced Wednesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US, China extend trade truce by six months as talks continue",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-211900993.html",
+   "publishDate": "2026-12-23T21:19:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The two countries will extend the current trade truce to July 10, 2027, U.S. Treasury Secretary Scott Bessent said in a social media post.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US and China agree on 6-month extension of Busan trade pact",
+   "link": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+   "publishDate": "2026-12-23T21:18:58.468000+00:00",
+   "source": "www.reuters.com",
+   "summary": "The United States and China ​have agreed to a six-month extension ‌of the Busan trade agreement to July 10, US Treasury Secretary Scott Bessent said on Wednesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US and China agree on 6-month extension of Busan trade pact",
+   "link": "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html",
+   "publishDate": "2026-12-23T21:18:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Dec 23 () - The United States and China have agreed to a six-month ‌extension of the Busan trade agreement ‌to July 10, US Treasury Secretary Scott Bessent said ​on Wednesday. The extension of the trade pact agreed between Washington and Beijing in Busan, South Korea, in October 2025, “avoids unnecessary disruption to ‌the economy, while ⁠we intensify our efforts to restore critical industries,” Bessent said in a ⁠joint statement with US Trade Representative Jamieson Greer on social media.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "publishDate": "2026-12-23T21:15:48+00:00",
+   "source": "www.cnbc.com",
+   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "3 Consumer Staples Stocks for Steady Dividends as Rates Stay Higher",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-consumer-staples-stocks-steady-211224572.html",
+   "publishDate": "2026-12-23T21:12:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Inflation is stubborn, rates are climbing, and cash parked on the sidelines now faces a very different test than just a few years ago. When borrowing costs rise and money feels tighter, investors often rethink which stocks truly earn a place in their portfolios. This article looks at how that backdrop ties into defensive, dividend-paying consumer staples and reveals 3 stocks exposed to these macro shocks that could merit a closer look. The three stocks that follow are just a sample set,...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Australian Stock Market Today: ASX Futures Gain On Steady US Inflation Signal",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211208781.html",
+   "publishDate": "2026-12-23T21:12:08+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Morning Bull - Australian Market Morning Update Thursday, 24 Dec 2026 Australian shares are set for a positive open, with SPI futures up about 0.6%, and the mood driven mainly by fresh confirmation of steady US inflation. The focus is squarely on what that means for global interest rate expectations. US core PCE, the Federal Reserve’s preferred inflation gauge, rose 0.2% month on month in November, matching forecasts and easing from 0.3%. Q3 GDP held at 4.3% annualised, which signals firm...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "P&C insurance outlook and Allstate: peak profits as pricing softens",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/p-c-insurance-outlook-allstate-210514516.html",
+   "publishDate": "2026-12-23T21:05:14+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- P&C insurance is at peak profitability, and pricing power is starting to fade. The tension is between record earnings and a softening market.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story",
+   "link": "https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704",
+   "publishDate": "2026-12-23T21:03:39+00:00",
+   "source": "abcnews.com",
+   "summary": "Valle de Bravo, a scenic town in Mexico, has been shaken by the arrest of its former mayor, Michelle Núñez",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Wall Street climbs, but SA analyst urges investors to tread cautiously",
+   "link": "https://seekingalpha.com/news/4686477-wall-street-climbs-but-sa-analyst-urges-investors-to-tread-cautiously",
+   "publishDate": "2026-12-23T21:02:13+00:00",
+   "source": "seekingalpha.com",
+   "summary": "Wall Street extends its rally as Seeking Alpha analyst Daniel Jones warns of economic risks, with new home sales down 11.1% year over year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+   "link": "https://www.reuters.com/business/energy/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows-2026-12-23/",
+   "publishDate": "2026-12-23T21:01:05.812000+00:00",
+   "source": "www.reuters.com",
+   "summary": "US motorists are paying the highest December fuel prices in ​more than 25 years, a Reuters analysis showed, as the Iran war and attacks on Russian refineries continue to disrupt fuel markets.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+   "link": "https://finance.yahoo.com/energy/articles/lng-glut-pushed-back-qatar-210000359.html",
+   "publishDate": "2026-12-23T21:00:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Iran war and ongoing Hormuz disruptions have delayed the anticipated global LNG glut until at least 2028.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Uruguay’s central bank hikes key rate to 6.25% to anchor inflation expectations",
+   "link": "https://www.investing.com/news/world-news/uruguays-central-bank-hikes-key-rate-to-625-to-anchor-inflation-expectations-5102855",
+   "publishDate": "2026-12-23T20:56:30+00:00",
+   "source": "www.investing.com",
+   "summary": "- Uruguay’s central bank raised its benchmark interest rate by 25 basis points to 6.25% on Wednesday, lifting borrowing costs to a 10-month high as policymakers moved to keep inflation expectations anchored.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nike turnaround outlook: cheap valuation but estimates keep falling",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nike-turnaround-outlook-cheap-valuation-205524672.html",
+   "publishDate": "2026-12-23T20:55:24+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- Nike Inc (NKE) trades at $32.78 (as of Dec 23, 2026, 3:21 PM EST). That is -48.5% YTD and near its 52-week low of $31.33. The 52-week high was $68.49.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "KB Homes earnings analysis: questions answered and next catalysts",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kb-homes-earnings-analysis-questions-205428830.html",
+   "publishDate": "2026-12-23T20:54:28+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Investing.com -- KB Home (KBH) reported FY2026 Q4 on Dec 22, 2026 and missed on both lines. The stock still rose 1.63% to $39.33 (as of Dec 23, 2026, 3:21 PM EST). It had slipped after hours and in pre-market, so buyers appeared near the 52-week low of $37.38. The shares are down about 30% YTD.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Africa’s Mistakes Hold Lessons for Americans",
+   "link": "https://www.wsj.com/opinion/africas-mistakes-hold-lessons-for-americans-cd8a1749",
+   "publishDate": "2026-12-23T20:47:00+00:00",
+   "source": "www.wsj.com",
+   "summary": "Resentment of the wealthy and the productive made Nigeria, Zimbabwe and Uganda a lot poorer.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "US Economic Strength Lifts the Dollar",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-economic-strength-lifts-dollar-203210370.html",
+   "publishDate": "2026-12-23T20:32:10+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The dollar index (DXY00 ) rose by +0.25% on Wednesday. The dollar rose Wednesday on some strong US economic news that may keep the Fed tightening monetary policy after weekly jobless claims remained at a 57-year low, Nov personal spending rose more than expected, and the Nov core PCE price...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "SUNation Energy Closes Registered Direct Offering With Institutional Investment From Key Pending Merger Partner Stockholder Lion Point Capital",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+   "publishDate": "2026-12-23T20:30:00+00:00",
+   "source": "www.globenewswire.com",
+   "summary": "Clean Capital Structure: registered direct offering priced at-the-market",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+   "publishDate": "2026-12-23T20:23:56+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Binance, KGI Financial and BNB Chain sign agreement to explore tokenized banking and stablecoins",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/binance-kgi-financial-bnb-chain-201815847.html",
+   "publishDate": "2026-12-23T20:18:15+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Binance, KGI Financial and BNB Chain agree to explore tokenization, stablecoin infrastructure, digital asset banking and cross-border services together.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Workers embrace 'loud working' to boost visibility as job security fears rise",
+   "link": "https://abcnews.com/Business/wireStory/workers-embrace-loud-working-boost-visibility-job-security-139164701",
+   "publishDate": "2026-12-23T20:17:02+00:00",
+   "source": "abcnews.com",
+   "summary": "People are finding new ways to show dedication to their jobs amid concerns about job security",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "5 Next Generation Stocks to Buy According to Hedge Funds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-next-generation-stocks-buy-201550816.html",
+   "publishDate": "2026-12-23T20:15:50+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced chips behind them, and investors value them on what the technology could become rather than on the profit it earns today. That is the appeal, […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Contract Behind Oppenheimer’s Call on Planet Labs (PL)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/contract-behind-oppenheimer-call-planet-201549145.html",
+   "publishDate": "2026-12-23T20:15:49+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Planet Labs (NYSE:PL) ranked 6th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue?",
+   "link": "https://finance.yahoo.com/technology/articles/ast-spacemobile-asts-turn-carrier-201547253.html",
+   "publishDate": "2026-12-23T20:15:47+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and AST SpaceMobile (NASDAQ:ASTS) ranked 7th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why Bank of America Calls Quantinuum (QNT) “Current Performance Leader”",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-bank-america-calls-quantinuum-201546931.html",
+   "publishDate": "2026-12-23T20:15:46+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Quantinuum (NASDAQ:QNT) ranked 8th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-cut-oklo-oklo-201544178.html",
+   "publishDate": "2026-12-23T20:15:44+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Oklo (NYSE:OKLO) ranked 9th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "What Morgan Stanley Sees in Anthropic (ANT)",
+   "link": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-sees-anthropic-ant-201543163.html",
+   "publishDate": "2026-12-23T20:15:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Anthropic (NASDAQ:ANT) ranked 10th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The income needed to buy a home in 2027 – and how every state stacks up",
+   "link": "https://www.foxbusiness.com/economy/income-needed-buy-home-2027-how-every-state-stacks-up",
+   "publishDate": "2026-12-23T20:14:29+00:00",
+   "source": "www.foxbusiness.com",
+   "summary": "Realtor.com projects buyers will need $116,793 to afford a median-priced home in 2027, far above the $87,640 median household income reported in 2025.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Almonty Indus Stock Jumps as China Considers Export Restrictions Before Deadline",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64419356/almonty-indus-stock-jumps-as-china-considers-export-restrictions-before-deadline",
+   "publishDate": "2026-12-23T20:09:08.676000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Almonty Industries Inc (NASDAQ:ALM) shares are trading higher Wednesday on China export concerns following U.S. legislation.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Banco BBVA Argentina (BASE:BBAR) Fell While Profit Rose",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/banco-bbva-argentina-bbar-fell-200723270.html",
+   "publishDate": "2026-12-23T20:07:23+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "BBVA Argentina’s latest quarterly report did not make for easy reading, with inflation-adjusted net income down sharply from the prior quarter even as market share and capital levels held up. For Banco BBVA Argentina shareholders, the loss from the start of the year was 33.5%, including dividends. If you had been weighing a position back on 1 January 2026, how confident could you really have been in the bank’s earnings power through such swings? Banco BBVA Argentina has already moved. See...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nutrien Stock And 2 Canadian Exporters Shaped By Potash And Uranium Demand",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/nutrien-stock-2-canadian-exporters-200717153.html",
+   "publishDate": "2026-12-23T20:07:17+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Trade rules are being rewritten in real time, from China easing tariffs on Saskatchewan canola to India locking in long term uranium and potash supply, and that shift is quietly reshaping where capital flows next. Investors who wait for everything to feel comfortable often arrive late. This article walks through three Canadian commodity exporters exposed to this news, and why their stories matter for anyone tracking the next phase of resource demand. The few tickers covered below are only a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story",
+   "link": "https://apnews.com/article/cartel-mexico-arrests-valle-bravo-michelle-nunez-familia-michoacana-5ab2d73173c99de075136b2c6a626a43",
+   "publishDate": "2026-12-23T20:06:56+00:00",
+   "source": "apnews.com",
+   "summary": "",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-war-cryptography-threats-200102787.html",
+   "publishDate": "2026-12-23T20:01:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "GE Aerospace Stock Climbs: What's Going On?",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64418602/ge-aerospace-stock-climbs-whats-going-on",
+   "publishDate": "2026-12-23T19:51:00.319000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "GE Aerospace shares climb Wednesday as EVA Air discloses plans to buy four spare engines for up to $239 million alongside 16 Boeing Dreamliners.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Does iShares AOA Really Make Your Money Safer?",
+   "link": "https://finance.yahoo.com/markets/options/articles/does-ishares-aoa-really-money-195007405.html",
+   "publishDate": "2026-12-23T19:50:07+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Over the past week an S&P 500 fund, which holds the 500 largest US companies, gained about 6% while the iShares Core 80/20 Aggressive Allocation ETF (AOA) rose less than 4%. Whether you hold AOA as one part of your money beside an S&P 500 fund or as most of it, the fair question is whether it really makes your money safer. Its record says yes, but only a little when held as a tenth of your money. Owned on its own, it still lost more than a quarter of its value in 2020.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "How Would You Fix Take-Two's Profit Margin?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fix-twos-profit-margin-194839581.html",
+   "publishDate": "2026-12-23T19:48:39+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Take-Two Interactive Software, the maker of Grand Theft Auto, brought in about $6.4 billion in revenue over the twelve months to September, yet the stock has lagged for years. Counting dividends, the shares returned about 27% over the past five years, against about 70% for the S&P 500.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Chile’s mining regulator extends Anglo American’s copper mine shutdown",
+   "link": "https://www.yahoo.com/news/world/articles/chile-mining-regulator-extends-anglo-193803202.html",
+   "publishDate": "2026-12-23T19:38:03+00:00",
+   "source": "www.yahoo.com",
+   "summary": "Investing.com -- Chile’s mining regulator, Sernageomin, has ordered Anglo American’s Los Bronces copper mine to remain closed until the company meets safety requirements, after the company failed to fully comply with four corrective measures by a Tuesday midnight deadline.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+   "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats",
+   "publishDate": "2026-12-23T19:34:01+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ties-meta-stock-193300730.html",
+   "publishDate": "2026-12-23T19:33:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "An unusual credit gap highlights one massive test.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/ethereum-post-quantum-plan-heres-192002154.html",
+   "publishDate": "2026-12-23T19:20:02+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "The Ethereum Foundation has made quantum defense its top priority, with the first quantum upgrade planned for early 2027.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "IMF gives Ukraine until March to amend its crypto law",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/imf-gives-ukraine-until-march-191952282.html",
+   "publishDate": "2026-12-23T19:19:52+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Ukraine must revise its newly signed cryptocurrency law before it takes effect in July, under its IMF financing program.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Nvidia CEO sends clear message to stock investors on comeback",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-ceo-sends-clear-message-191700040.html",
+   "publishDate": "2026-12-23T19:17:00+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "A candid comeback interview just changed the playbook.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "McCormick Shows How Construction Estimating Can Help Contractors Vet Projects Before They Bid",
+   "link": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/mccormick-shows-how-construction-estimating-can-help-contractors-1563572",
+   "publishDate": "2026-12-23T19:15:00+00:00",
+   "source": "www.accessnewswire.com",
+   "summary": "McCormick Systems, a leading provider of MEP takeoff and estimating software and part of the Foundation Software business portfolio, has published a new blog on how contractors can use the estimating process to screen projects for risk before submitting a bid. Postponed and canceled projects remain a real risk for contractors. In AGC's 2026 Construction Hiring and Business Outlook, 63% of respondents said an owner had postponed or canceled a...",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Mortgage Scoring Policy Shift Weighed on Fair Isaac Corp. (FICO)",
+   "link": "https://finance.yahoo.com/real-estate/articles/mortgage-scoring-policy-shift-weighed-191443583.html",
+   "publishDate": "2026-12-23T19:14:43+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Platinum Asset Management, an investment management company, released its Q3 2026 investor letter for “Platinum International Brands Fund”. The letter can be downloaded here. The fund returned -7.3% in the quarter compared to 1.2% for the MSCI All Country World Net Index. This was a challenging quarter for the fund. Renewed tensions between the US […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Canada’s economy rebounds in October as oil and manufacturing offset trade lull",
+   "link": "https://www.investing.com/news/economy-news/canadas-economy-rebounds-in-october-as-oil-and-manufacturing-offset-trade-lull-5102764",
+   "publishDate": "2026-12-23T19:08:09+00:00",
+   "source": "www.investing.com",
+   "summary": "- Canada’s economy expanded modestly in October, matching analysts’ expectations, as a rebound in oil and gas extraction and manufacturing offset declines in wholesale and retail trade, data from Statistics Canada showed on Wednesday.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Former ‘Dupe’ Brand e.l.f. Beauty (ELF) Leverages Strategic Reinvestment to Outpace Competitors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/former-dupe-brand-e-l-190753063.html",
+   "publishDate": "2026-12-23T19:07:53+00:00",
+   "source": "finance.yahoo.com",
+   "summary": "Platinum Asset Management, an investment management company, released its Q3 2026 investor letter for “Platinum International Brands Fund”. The letter can be downloaded here. The fund returned -7.3% in the quarter compared to 1.2% for the MSCI All Country World Net Index. This was a challenging quarter for the fund. Renewed tensions between the US […]",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+   "link": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+   "publishDate": "2026-12-23T19:04:58+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Weekly jobless claims headline thin pre-Christmas trading Thursday",
+   "link": "https://www.investing.com/news/stock-market-news/weekly-jobless-claims-headline-thin-prechristmas-trading-thursday-93CH-5102757",
+   "publishDate": "2026-12-23T19:01:09+00:00",
+   "source": "www.investing.com",
+   "summary": "As traders approach another pivotal day for financial markets, a series of crucial decisions and economic data releases that could sway market dynamics are expected.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64416464/ethereum-rallies-10-in-a-week-as-3-major-catalysts-align-for-2027",
+   "publishDate": "2026-12-23T19:00:08.984000+00:00",
+   "source": "www.benzinga.com",
+   "summary": "Ethereum’s 2027 institutional adoption could accelerate via quantum readiness, tokenization growth and stablecoin regulation, says David Duong.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "Why the S&P 500 and Nvidia could be headed for new lows",
+   "link": "https://www.cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+   "publishDate": "2026-12-23T19:00:01+00:00",
+   "source": "www.cnbc.com",
+   "summary": "Recent rallies in the S&P 500 and Nvidia could be short-lived, with further downside ahead in early 2027, says investor Todd Gordon.",
+   "sentiment": null,
+   "confidence": null
+  },
+  {
+   "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+   "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026",
+   "publishDate": "2026-12-23T18:55:34+00:00",
+   "source": "www.aljazeera.com",
+   "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+   "sentiment": null,
+   "confidence": null
+  }
+ ]
+}

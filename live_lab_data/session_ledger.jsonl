@@ -221,3 +221,6 @@
 {"date": "2026-12-21", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-21T16:00:09", "utc_offset_hours": null, "supervisor_rc": 0}
 {"date": "2026-12-22", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-22T09:07:13", "utc_offset_hours": null, "started_et": "09:07:13", "late_start": false, "arms": ["options", "shares"]}
 {"date": "2026-12-22", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-22T16:00:14", "utc_offset_hours": null, "supervisor_rc": 0}
+{"date": "2026-12-23", "outcome": "MISSED", "reason": "no record written and no daily file; the lab did not run", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-24T07:30:15", "utc_offset_hours": null}
+{"date": "2026-12-24", "outcome": "OPENED", "reason": "", "attempts": 1, "is_session": true, "recorded_at_et": "2026-12-24T09:06:49", "utc_offset_hours": null, "started_et": "09:06:49", "late_start": false, "arms": ["options", "shares"]}
+{"date": "2026-12-24", "outcome": "COLLECTED", "reason": "", "attempts": 2, "is_session": true, "recorded_at_et": "2026-12-24T13:00:11", "utc_offset_hours": null, "supervisor_rc": 0}
